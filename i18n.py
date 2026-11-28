@@ -446,7 +446,7 @@ def _wrap_text_exprs(src: str) -> str:
     """Matn joyidagi (teg va <script> ichida emas) {{ ifoda }} larni {{ (ifoda)|lz_tr }} ga o'raydi."""
     out = []
     for kind, tok in S.tokenize(src):
-        if kind == "jexpr" and "lz_tr" not in tok:
+        if kind == "jexpr" and "lz_tr" not in tok and "lz_raw" not in tok:
             inner = tok[2:-2].strip()
             if inner.startswith("-") or inner.endswith("-"):
                 out.append(tok)
@@ -540,6 +540,7 @@ def install(templates) -> None:
     base.globals["lz_langs"] = [(c, META[c][0], META[c][1]) for c in LANGS]
     base.globals["lz_t"] = t
     base.filters["lz_tr"] = lz_filter
+    base.filters["lz_raw"] = lambda v: v      # tarjima qilinmasin (til nomlari)
 
     def get_template(name):
         lang = current.get()

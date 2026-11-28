@@ -2,12 +2,12 @@
 {% set _cur = lz_lang() %}
 <div class="lzl" data-lzl translate="no">
   <button type="button" class="lzl-btn" aria-haspopup="true" aria-expanded="false" aria-label="Til · Тил · Язык · Language · Dil">
-    {% for code, name, abbr in lz_langs %}{% if code == _cur %}<span class="lzl-flag lzl-f-{{ code }}">{{ abbr }}</span><span class="lzl-name">{{ name }}</span>{% endif %}{% endfor %}
+    {% for code, name, abbr in lz_langs %}{% if code == _cur %}<span class="lzl-flag lzl-f-{{ code }}">{{ abbr|lz_raw }}</span><span class="lzl-name">{{ name|lz_raw }}</span>{% endif %}{% endfor %}
     <svg class="lzl-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
   </button>
   <div class="lzl-menu" role="menu" hidden>
     {% for code, name, abbr in lz_langs %}
-    <a role="menuitemradio" aria-checked="{{ 'true' if code == _cur else 'false' }}" href="/lang/{{ code }}" data-lang="{{ code }}" class="lzl-item{% if code == _cur %} is-on{% endif %}"><span class="lzl-flag lzl-f-{{ code }}">{{ abbr }}</span><span class="lzl-item-name">{{ name }}</span><svg class="lzl-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg></a>
+    <a role="menuitemradio" aria-checked="{{ 'true' if code == _cur else 'false' }}" href="/lang/{{ code }}" data-lang="{{ code }}" class="lzl-item{% if code == _cur %} is-on{% endif %}"><span class="lzl-flag lzl-f-{{ code }}">{{ abbr|lz_raw }}</span><span class="lzl-item-name">{{ name|lz_raw }}</span><svg class="lzl-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg></a>
     {% endfor %}
   </div>
 </div>
