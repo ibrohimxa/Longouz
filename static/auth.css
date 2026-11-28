@@ -1,5 +1,5 @@
 /* Kirish va ro'yxatdan o'tish sahifalari (.au-*) — referens dizayn */
-body.auth-page{--a-bg:#03110a;--a-card:#08190f;--a-line:rgba(61,255,126,.16);--a-ink:#f0fbf4;--a-mute:#8fb1ab;--a-in:#05120a;--a-inbd:rgba(255,255,255,.13);--a-g:#15ff6b;--a-g2:#00ea55;--a-gtxt:#042610;--lg-uz:#15ff6b;
+body.auth-page{--a-bg:#03110a;--a-card:#08190f;--a-line:rgba(99, 241, 151,.16);--a-ink:#f0fbf4;--a-mute:#8fb1ab;--a-in:#05120a;--a-inbd:rgba(255,255,255,.13);--a-g:#15ff6b;--a-g2:#00ea55;--a-gtxt:#042610;--lg-uz:#15ff6b;
   background:radial-gradient(70% 50% at 50% 0%,rgba(0, 201, 74,.12),transparent 70%),linear-gradient(180deg,#05190d,#03120a 60%,#020d07);color:var(--a-ink);min-height:100vh;display:flex;flex-direction:column;font-family:Inter,system-ui,sans-serif}
 body.auth-login{--lg-uz:#15ff6b}
 html[data-theme="light"] body.auth-page{--a-bg:#f0f9f3;--a-card:#fff;--a-line:rgba(1, 129, 48,.2);--a-ink:#0b2a26;--a-mute:#4b6c66;--a-in:#fff;--a-inbd:rgba(5, 75, 31,.22);--a-g:#00d74f;--a-g2:#009537;--a-gtxt:#fff;--lg-uz:#00cd4c;
@@ -80,13 +80,7 @@ html[data-theme="light"] .au-card{background:#fff;box-shadow:0 24px 60px rgba(4,
 .au-reg-right img{position:relative}
 .au-reg-right img{display:block;width:min(100%,440px);height:auto;border-radius:24px;
   -webkit-mask-image:radial-gradient(ellipse 70% 68% at 50% 50%,#000 46%,transparent 96%);mask-image:radial-gradient(ellipse 70% 68% at 50% 50%,#000 46%,transparent 96%)}
-html[data-theme="light"] .au-reg-right img{border-radius:32px;-webkit-mask-image:radial-gradient(ellipse 60% 58% at 50% 50%,#000 38%,transparent 88%);mask-image:radial-gradient(ellipse 60% 58% at 50% 50%,#000 38%,transparent 88%);box-shadow:none}
-/* v267: katta ekranda boyqush atrofidagi chegara — keskin och yashil emas, yumshoq to'q yashil nur; ramka chizig'i yo'q */
-.au-reg-right img{border:0;outline:0;-webkit-mask-image:radial-gradient(ellipse 66% 64% at 50% 50%,#000 40%,transparent 92%);mask-image:radial-gradient(ellipse 66% 64% at 50% 50%,#000 40%,transparent 92%)}
-.au-reg-right::before{background:radial-gradient(closest-side,rgba(10,90,46,.26),rgba(6,50,26,.12) 55%,transparent 80%)}
-html[data-theme="light"] .au-reg-right::before{background:radial-gradient(closest-side,rgba(12,110,56,.16),rgba(12,110,56,.05) 60%,transparent 82%)}
-.au-card{border-color:rgba(61,255,126,.14)}
-html[data-theme="light"] .au-card{border-color:rgba(14,120,60,.16)}
+html[data-theme="light"] .au-reg-right img{border-radius:28px;-webkit-mask-image:none;mask-image:none;box-shadow:0 20px 50px rgba(5,40,40,.3)}
 
 /* KIRISH: katta bo'lingan karta */
 .au-log{position:relative;z-index:1;width:min(1142px,100%);display:grid;grid-template-columns:1fr 1fr;border:1px solid var(--a-line);border-radius:20px;overflow:hidden;

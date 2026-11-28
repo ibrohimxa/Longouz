@@ -1,24 +1,5 @@
-## v270 — 2026-11-28
-- Ochilish ekrani (87% da qotib qolish) tuzatildi: animatsiya to'liq CSS'da ishlaydi, og'ir filtr/soyalar olib tashlandi; telefon sekin bo'lsa ham, JS band bo'lsa ham 3 soniyadan so'ng albatta yopiladi, bosilganda ham yopiladi.
-- Header: 860–1180px kengliklarda menyu logotip ustiga chiqib, rejim tugmasi ekrandan chiqib ketardi — tuzatildi.
-
-## v269 — 2026-11-28
-- Barcha to'lqin (suv) effektlari olib tashlandi: fon to'lqini, progress va tugmalardagi suyuqlik. Faqat sayt ochilishidagi (splash) to'lqin qoldi.
-- Profil sozlamalaridan "Neon to'lqin effektlari" tugmasi olib tashlandi.
-- Och/xira yashil ranglar (tariflar oynasi, dashboard, hamkorlar, belgilar) qora fon bilan uyg'un neon yashil (#1DEF6A / #3DFF7E) ga almashtirildi. Yorug' rejim o'zgarmadi.
-- Telefonda header siqilib qolmasligi uchun til tugmasi faqat globus belgisi bo'ldi, brend biroz ixchamlashtirildi.
-
-## v268 — aniq baholash va ~820 ta yangi savol
-- Baholash: qisqa (to'liq bo'lmagan) testlarda ball endi bilim darajasi (Rash/IRT uslubi) va savollar qiyinligi bo'yicha haqiqiy imtihon tarkibida hisoblanadi — oson savollarni topish A/A+ bermaydi; 15 tadan kam savolda daraja berilmaydi ("taxminiy" deb ko'rsatiladi). To'liq mock rasmiy formula bo'yicha qoladi.
-- IELTS (Academic Reading jadvaliga yaqin) va CEFR chegaralari qattiqlashtirildi; tahlil sahifasidagi ball prognozi savol kam bo'lsa o'rtachaga yaqinlashtiriladi.
-- Eng kam savolli mavzularga ~820 ta yangi o'ylantiruvchi savol: matematika, fizika, kimyo, biologiya, ona tili va adabiyot, ingliz tili, tarix (hisob-kitoblar kod bilan tekshirilgan).
-
-## v267 — 5 til, Google orqali kirish, profil rasmi, Pro/Ultra ko'rinish, neon to'lqinlar
-- Google orqali kirgandan keyin qayta parol so'ralmaydi (tashqi qaytish redirect'i "yangi tashrif" deb sessiyani o'chirardi); ma'lumotlar email orqali bitta akkauntda saqlanadi.
-- Sayt tillari: O'zbekcha (lotin), Ўзбекча (кирилл), English, Русский, Türkçe — yuqorida til tanlagich; ~2000 ta matn lug'ati, lug'atda yo'q matnlar (yangi savollar, xabarlar) Gemini bilan tarjima qilinib bazada keshlanadi. Admin panel tarjima qilinmaydi. LongoAI javoblari tanlangan tilda.
-- Profil: rasm yuklash/o'chirish (256×256), ism tahriri; Pro — sayt rangi, avatar ramkasi, bio, katta shrift, effektlar; Ultra — eksklyuziv ranglar, jonli aurora/oltin ramka, profil muqovasi, ism nuri, belgi.
-- Neon suv to'lqini butun saytda: sahifa pastida, progress chiziqlarida, tugmalar ustiga kelganda; ochilish ekrani yorqinroq.
-- Ro'yxatdan o'tish: katta ekranda boyqush rasmi atrofidagi chegara yumshoq.
+## v271 — 2026-11-28
+- Egasining so'rovi bilan sayt v266 holatiga to'liq qaytarildi: v267–v270 (tillar, profil rasmi/ko'rinish, to'lqinlar, neon ranglar, yangi baholash, yangi savollar kodi, ochilish ekrani o'zgarishlari) bekor qilindi.
 
 ## v256 — hamkorlar qatori "Qanday ishlaydi" ustiga ko'chirildi; telefon/planshet/kompyuter uchun moslashtirildi
 
