@@ -73,14 +73,25 @@ async def _ensure() -> None:
 
 
 def card_brand(d: str) -> str:
+    """Karta turi raqam boshidan (BIN) aniqlanadi. Tartib muhim: 5614 (UzCard) Mastercard'dan oldin, 2200–2204 (Mir) undan oldin."""
     if d.startswith("8600") or d.startswith("5614"):
         return "UzCard"
     if d.startswith("9860"):
         return "HUMO"
+    if re.match(r"^220[0-4]", d):
+        return "Mir"
     if d.startswith("4"):
         return "Visa"
     if re.match(r"^(5[1-5]|2(2[2-9]|[3-6]\d|7[01]|720))", d):
         return "Mastercard"
+    if re.match(r"^3[47]", d):
+        return "American Express"
+    if re.match(r"^35(2[89]|[3-8]\d)", d):
+        return "JCB"
+    if d.startswith("62") or d.startswith("81"):
+        return "UnionPay"
+    if re.match(r"^(50|5[6-9]|6[0-9])", d):
+        return "Maestro"
     return "Karta"
 
 
@@ -100,8 +111,9 @@ def _luhn_ok(d: str) -> bool:
 def validate_card(number: str, exp: str) -> tuple[str, str, str]:
     """(raqam, OO/YY, xato). v245: faqat karta raqami (16 xona) va amal muddati (oy/yil) talab qilinadi; CVV ixtiyoriy."""
     d = re.sub(r"\D", "", number or "")
-    if len(d) != 16:
-        return d, "", "Karta raqamini to'liq kiriting (16 ta raqam)."
+    need = 15 if card_brand(d) == "American Express" else 16
+    if len(d) != need:
+        return d, "", f"Karta raqamini to'liq kiriting ({need} ta raqam)."
     m = re.match(r"^\s*(\d{1,2})\s*/\s*(\d{2})\s*$", exp or "")
     if not m or not 1 <= int(m.group(1)) <= 12:
         return d, "", "Amal muddatini OO/YY ko'rinishida kiriting (masalan 08/28)."

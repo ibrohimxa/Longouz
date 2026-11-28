@@ -1,3 +1,7 @@
+## v274 — 2026-11-28
+- Tarif oynasidagi karta: turi raqam boshidan jonli aniqlanadi va karta rangi/belgisi o'zgaradi. Boshida UzCard; 8600/5614 UzCard, 9860 HUMO, 4 Visa, 51–55 va 2221–2720 Mastercard, 2200–2204 Mir, 62 UnionPay, 34/37 American Express (15 xona), 35 JCB, 50/56–69 Maestro, boshqasi — "Karta".
+- Server ham shu turlarni taniydi (xarid yozuvida to'g'ri tur saqlanadi).
+
 ## v273 — 2026-11-28
 - Telefonda ruscha/aralash matn qolib ketishi tuzatildi: eski til cookie'si (lz_lang) va keshdagi lug'atlar avtomatik tozalanadi, eski keshlangan sahifa o'zini yangilaydi.
 - HTML sahifalar endi keshlanmaydi (Cache-Control: no-cache) — yangilanishlar telefonda darhol ko'rinadi.
