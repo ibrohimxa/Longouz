@@ -257,6 +257,10 @@ def _fresh_visit(request: Request) -> bool:
     boshqa sayt) ochilgan oddiy sahifa so'rovi bo'lsa True. Yangilash (F5) bunga kirmaydi."""
     if request.method != "GET" or COOKIE_NAME not in request.cookies:
         return False
+    # Google (yoki boshqa tashqi) kirishdan qaytilgan zahoti redirect zanjiri "cross-site" bo'lib qoladi,
+    # lekin bu yangi tashrif emas: foydalanuvchi hozirgina kirdi. 2 daqiqalik belgi bor bo'lsa chiqarib yubormaymiz.
+    if request.cookies.get("lz_just_in"):
+        return False
     h = request.headers
     if h.get("sec-fetch-dest", "document") != "document" or h.get("sec-fetch-mode", "navigate") != "navigate":
         return False

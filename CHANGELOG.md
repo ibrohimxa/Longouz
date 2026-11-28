@@ -1,3 +1,9 @@
+## v272 — 2026-11-28
+- Qaytarilgan uchta narsa qayta qo'yildi:
+  - Google orqali kirgandan keyin parol qayta so'ralmaydi (lz_just_in belgisi).
+  - Aniq baholash: IRT uslubidagi taxminiy ball, 15 tadan kam savolda daraja berilmaydi, qattiqroq IELTS/CEFR jadvallari.
+  - Ro'yxatdan o'tish sahifasi: boyqush atrofidagi keskin och yashil chegara o'rniga yumshoq nur.
+
 ## v271 — 2026-11-28
 - Egasining so'rovi bilan sayt v266 holatiga to'liq qaytarildi: v267–v270 (tillar, profil rasmi/ko'rinish, to'lqinlar, neon ranglar, yangi baholash, yangi savollar kodi, ochilish ekrani o'zgarishlari) bekor qilindi.
 
