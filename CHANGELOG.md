@@ -1,3 +1,8 @@
+## v273 — 2026-11-28
+- Telefonda ruscha/aralash matn qolib ketishi tuzatildi: eski til cookie'si (lz_lang) va keshdagi lug'atlar avtomatik tozalanadi, eski keshlangan sahifa o'zini yangilaydi.
+- HTML sahifalar endi keshlanmaydi (Cache-Control: no-cache) — yangilanishlar telefonda darhol ko'rinadi.
+- Moslashuvchanlik: 360px telefonda ham "LongoUZ" yozuvi ko'rinadi; 860–1180px da menyu logotip ustiga chiqmaydi.
+
 ## v272 — 2026-11-28
 - Qaytarilgan uchta narsa qayta qo'yildi:
   - Google orqali kirgandan keyin parol qayta so'ralmaydi (lz_just_in belgisi).

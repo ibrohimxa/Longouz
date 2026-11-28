@@ -335,6 +335,12 @@ async def security_headers_middleware(request: Request, call_next):
     # HSTS faqat HAQIQIY HTTPS ulanishida ma'noga ega (brauzer HTTP orqali
     # kelgan HSTS sarlavhasini e'tiborsiz qoldiradi, lekin lokal http://
     # rivojlantirishda chalkashtirmaslik uchun shart bo'lganda qo'shamiz).
+    # HTML sahifalar telefonda eskirib qolmasin: har ochilishda serverdan tekshiriladi
+    if "Cache-Control" not in response.headers and response.headers.get("content-type", "").startswith("text/html"):
+        response.headers["Cache-Control"] = "no-cache"
+    # v273: olib tashlangan til tizimidan qolgan cookie tozalanadi
+    if request.cookies.get("lz_lang"):
+        response.delete_cookie("lz_lang", path="/")
     if request.url.path.startswith("/static/") and "Cache-Control" not in response.headers:
         response.headers["Cache-Control"] = "public, max-age=300, stale-while-revalidate=604800"
     if request.url.scheme == "https":

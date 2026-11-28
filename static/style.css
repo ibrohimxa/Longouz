@@ -3951,7 +3951,7 @@ h1, h2, h3, p, li { overflow-wrap: break-word; }
   .app-sidebar.is-open { max-height: 100vh; overflow-y: auto; }
   .app-sidebar .sidebar-nav { flex: 1 1 100%; margin-top: 8px; }
 }
-@media (max-width: 360px) {
+@media (max-width: 350px) {
   .site-header .brand-name { display: none; }
   .site-nav { gap: 8px; }
 }
@@ -4319,7 +4319,7 @@ html[data-theme="light"] body.auth-page .site-header { background: rgba(242, 251
   .site-header .brand { gap: 5px !important; min-width: 0; flex: 0 1 auto; }
   .site-header .site-nav { flex: none; }
 }
-@media (max-width: 370px) {
+@media (max-width: 350px) {
   body.home .site-header .brand .lg-word, body.auth-page .site-header .brand .lg-word { display: none !important; }
 }
 
@@ -4476,3 +4476,10 @@ html:not([data-theme="light"]) .dash-hero h1 em,html:not([data-theme="light"]) .
 /* v246: chatda javob vaqti */
 .chat-msg-meta { align-self: flex-start; margin: -4px 0 6px 6px; font-size: .68rem; color: var(--ink-soft); opacity: .8; display: inline-flex; align-items: center; gap: 5px; }
 .chat-msg-meta::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: var(--accent-green); box-shadow: 0 0 6px var(--accent-green); }
+
+/* v273: header har qanday ekranda ustma-ust tushmasin */
+.site-header .brand{flex-shrink:0}
+.site-nav a,.site-nav-section-link{white-space:nowrap}
+.site-header .theme-toggle{flex-shrink:0}
+@media (max-width:1180px){.site-nav-section-link{display:none!important}}
+@media (max-width:380px){.site-header .brand .lg-word{font-size:.92rem!important}.site-header .brand{gap:5px}}
