@@ -1,3 +1,6 @@
+## v276 — 2026-11-29
+- Bosh sahifada (telefonda) til menyusi ochilganda tillar ko'rinmay qolardi — tuzatildi: UZ tugmasini bosganda 5 til pastga ochiladi va istalganini tanlash mumkin.
+
 ## v275 — 2026-11-28
 - **Til tanlash**: saytda 5 til — O'zbekcha (asosiy), Ўзбекча (kirill), Русский, English, Türkçe. Tepadagi menyuda bayroq rangli UZ · ЎЗ · RU · EN · TR tugmasi; tanlov eslab qolinadi. Admin panel o'zgarmaydi (doim o'zbekcha).
 - Saytdagi barcha matnlar tanlangan tilga o'giriladi: sahifalar, menyular, tugmalar, xabarlar, mavzu nomlari, formulalar varag'i, davriy jadval, brauzer oynalari.

@@ -136,3 +136,13 @@ html[lang="uz-Cyrl"] .app-sidebar .sidebar-nav .sidebar-burger::after { content:
 @media (max-width: 360px) {
   .app-sidebar .sidebar-nav .sb-lbl { font-size: .54rem !important; }
 }
+
+/* Bosh sahifa mobil menyusi `.site-nav a` havolalarini yashiradi — til menyusidagi
+   bandlar ham <a> bo'lgani uchun ular ham yashirinib qolardi. Kuchliroq selektor bilan qaytaramiz. */
+.lzl .lzl-menu a.lzl-item,
+body.home .site-header .site-nav .lzl .lzl-menu a.lzl-item { display: flex; color: var(--ink, #e6edf3); font-size: .9rem; }
+@media (max-width: 430px) {
+  .lzl .lzl-menu a.lzl-item,
+  body.home .site-header .site-nav .lzl .lzl-menu a.lzl-item { font-size: .86rem; }
+}
+[data-theme="light"] .lzl .lzl-menu a.lzl-item { color: var(--ink, #10231a); }
