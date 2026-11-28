@@ -97,6 +97,11 @@ def build_system_prompt(subject: str, level: str | None, certificate_type: str |
                         effort: str = "normal", lang: str | None = None, spoken: bool = True) -> str:
     subj = SUBJECT_NAMES_UZ.get(subject, "fan")
     lang_code = (lang or "uz-UZ").split("-")[0].lower()
+    try:
+        import i18n
+        _site_rule = i18n.ai_rule()
+    except Exception:  # noqa: BLE001
+        _site_rule = ""
     parts = [
         (f"Siz LongoAI — LongoUZ sun'iy intellektisiz. Eng kuchli tomoningiz: {subj} va boshqa fanlar bo'yicha tajribali, samimiy repetitor, "
          "lekin siz faqat darsliklar bilan cheklanmagansiz — dunyodagi ISTALGAN mavzuda (fan, texnologiya, dasturlash, tarix, geografiya, "
@@ -182,6 +187,8 @@ def build_system_prompt(subject: str, level: str | None, certificate_type: str |
         parts.append("O'quvchi ingliz tilida gapiryapti: qisqa tabiiy ingliz tilida javob bering, murakkab tushuntirish kerak bo'lsa o'zbekcha ayting.")
     elif lang_code == "ru" and subject == "russian":
         parts.append("Rus tili mashqi: o'quvchi ruscha gapirsa, qisqa tabiiy ruscha javob bering, xatolarni o'zbekcha qisqa tuzating, so'ng savol bering.")
+    elif _site_rule:
+        pass
     else:
         parts.append(
             "Suhbat o'zbek tilida boradi, sof va tabiiy o'zbekcha gapiring (chet tili darsida misollar o'sha tilda). "
@@ -196,6 +203,9 @@ def build_system_prompt(subject: str, level: str | None, certificate_type: str |
         parts.append(LEVEL_NOTE[level])
     if CERT_NOTE.get(certificate_type or ""):
         parts.append(CERT_NOTE[certificate_type])
+    if _site_rule:
+        # v275: sayt tili tanlangan bo'lsa (ru/en/tr/kirill) — o'zbekcha tushuntirish o'rniga shu tilda javob beradi
+        parts.append(_site_rule.replace("o'zbekcha", "shu tilda"))
     return "\n\n".join(parts)
 
 

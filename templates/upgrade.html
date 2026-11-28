@@ -133,8 +133,10 @@
         toggleBtns.forEach((b) => b.classList.toggle("active", b.dataset.cycle === cycle));
         priceEls.forEach((el) => {
           const label = cycle === "yearly" ? el.dataset.yearlyLabel : el.dataset.monthlyLabel;
-          const amount = label.split(" so'm")[0];
-          const rest = "so'm" + label.split(" so'm")[1];
+          // v275: narx va birlik (so'm/oy, сум/мес, soum/mo ...) — istalgan tilda ajratiladi
+          const mm = String(label).match(/^([\d\s.,]+)\s(.*)$/);
+          const amount = mm ? mm[1] : label;
+          const rest = mm ? mm[2] : "";
           el.innerHTML = amount + " <span>" + rest + "</span>";
         });
         checkoutBtns.forEach((btn) => {

@@ -1,0 +1,10233 @@
+{
+"! Kayfiyat yaxshimi? Xo'sh, bugun nimani ko'rib chiqamiz?": [
+"js"
+],
+"! Ko'rishganimdan xursandman. Qani, bugun nimani o'rganamiz?": [
+"js"
+],
+"! Qalaysiz? Bugun qaysi mavzudan boshlaymiz?": [
+"js"
+],
+"! Tayyormisiz? Qaysi mavzu qiynayapti, o'shandan boshlaylik.": [
+"js"
+],
+"\" deb javob berdim, lekin to'g'ri javob \"": [
+"js"
+],
+"\" dedim, to'g'risi \"": [
+"js"
+],
+"\"{{ verification_id }}\" ID'li sertifikat tizimda mavjud emas. ID'ni tekshirib qayta urinib ko'ring.": [
+"tpl"
+],
+"# AI uchun qisqa ma'lumot: {0}/llms.txt": [
+"py"
+],
+"# LongoUz": [
+"py"
+],
+"# LongoUz — DTM 2026, milliy sertifikat va IELTS'ga onlayn tayyorgarlik platformasi": [
+"py"
+],
+"## Asosiy imkoniyatlar": [
+"py"
+],
+"## Fanlar": [
+"py"
+],
+"## Mavzular (fan va sinf bo'yicha)": [
+"py"
+],
+"## Sahifalar": [
+"py"
+],
+"#{0} bilan bir xil": [
+"py"
+],
+"#{{ d.my_rank }} ({{ d.board_all.total }} ishtirokchidan)": [
+"tpl"
+],
+"${(fromLeft ? 1 : -1) * (220 + Math.random() * 260)}px": [
+"js"
+],
+"${260 + Math.random() * 300}px": [
+"js"
+],
+"${_tot - _empty} ta javob tekshirilmoqda · ${_empty} ta savol javobsiz qoldi": [
+"js"
+],
+"${correctCount} / ${total} to'g'ri javob (${percent}%)": [
+"js"
+],
+"${currentIndex + 1} / ${shownTotal} savol": [
+"js"
+],
+"${d.mock.total} savol · ${d.mock.time} daqiqa · rasmiy tuzilma va ball": [
+"js"
+],
+"${data.used}/${data.limit} ta savol ishlatildi.": [
+"js"
+],
+"${esc(cp.label)} (${g.grade}-sinf, ${cp.from}–${cp.to}-mavzular)": [
+"js"
+],
+"${esc(name)}<small>Z = ${z} · Ar = ${String(mass).replace(\".\", \",\")}</small>": [
+"js"
+],
+"${esc(t.tier_name)} tarifida ochiladi": [
+"js"
+],
+"${g.open} ta ochiq · ${g.total - g.open} ta yuqori tarifda": [
+"js"
+],
+"${g.open}/${g.total} ochiq": [
+"js"
+],
+"${groupNum}-amaliy sinov (${rangeStart + 1}—${idx + 1}-mavzular aralash)": [
+"js"
+],
+"${i + 1}-savol": [
+"js"
+],
+"${m.name} — ${m.variant}-variant · ${m.total} savol": [
+"js"
+],
+"${m.question_count} savol": [
+"js"
+],
+"${m.time_limit_minutes} daqiqa": [
+"js"
+],
+"${sym} ni formulaga qo'shish": [
+"js"
+],
+"${t.solved}/${t.total} savol yechilgan": [
+"js"
+],
+"&copy; 2026 LongoUz — DTM 2026, milliy sertifikat va IELTS'ga onlayn tayyorgarlik platformasi.": [
+"tpl"
+],
+"&copy; LongoUZ — Barcha huquqlar himoyalangan.": [
+"tpl"
+],
+"&copy; LongoUZ — Barcha huquqlar himoyalangan. · <a href=\"/terms\">Shartlar</a> · <a href=\"/privacy\">Maxfiylik</a>": [
+"tpl"
+],
+"&copy; LongoUZ — Barcha huquqlar himoyalangan. · <a href=\"/terms\">Shartlar</a> · <a href=\"/privacy\">Maxfiylik</a> · <a href=\"/verify\">Sertifikatni tekshirish</a>": [
+"tpl"
+],
+"&copy; {{ now_year if now_year else 2026 }} LongoUZ — Barcha huquqlar himoyalangan.": [
+"tpl"
+],
+"&larr; Mavzular": [
+"tpl"
+],
+"&larr; Rejimni o'zgartirish": [
+"tpl"
+],
+"(A, Z) → (A−4, Z−2) + ⁴₂He": [
+"js"
+],
+"(chizmani ekranda ko'ring)": [
+"js"
+],
+"(mashq — to'liq imtihon emas, ball 100/93 ga nisbatan hisoblangan)": [
+"js"
+],
+"(norasmiy, onlayn platforma sertifikati — davlat hujjati emas)": [
+"tpl"
+],
+"(qabul qilinadi: {{ q.accept|join(\", \") }})": [
+"tpl"
+],
+"(qiymat bering yoki tenglama yozing:": [
+"js"
+],
+"(siz)": [
+"tpl"
+],
+"(to'g'ri javob: \"": [
+"js"
+],
+"+ savol bazada": [
+"js"
+],
+"+{{ \"{:,}\".format(item.amount_som).replace(\",\", \" \") }} so'm": [
+"tpl"
+],
+", {{ m.time }} daqiqa": [
+"tpl"
+],
+"- AI repetitor (LongoAI): xatoni bosqichma-bosqich tushuntiradi, formulalar va chizmalar bilan javob beradi": [
+"py"
+],
+"- IELTS: Reading, Writing va Speaking mashqlari, AI baholash": [
+"py"
+],
+"- Mavzuli testlar: har bir fan sinflar (5–11) va mavzular bo'yicha tartiblangan, har bir savolda izoh bor": [
+"py"
+],
+"- Natijalar tahlili, kunlik reja, QR kodli sertifikat": [
+"py"
+],
+"- [Barcha fanlar]({0}/subjects)": [
+"py"
+],
+"- [Bosh sahifa]({0}/)": [
+"py"
+],
+"- [Platforma haqida]({0}/about)": [
+"py"
+],
+"- [Ro'yxatdan o'tish (bepul)]({0}/register)": [
+"py"
+],
+"- [Sertifikatni tekshirish]({0}/verify)": [
+"py"
+],
+". Har birini qisqacha tushuntirib, xatolarim naqadar tipik ekanini ayting.": [
+"js"
+],
+"/ {{ 189 }} ball (taxminiy)": [
+"tpl"
+],
+"0 <span>so'm / oy</span>": [
+"tpl"
+],
+"0 <span>so'm</span>": [
+"tpl"
+],
+"0.5 ? 1 : -1) * (360 + Math.random() * 540)}deg": [
+"js"
+],
+"00/YY": [
+"js",
+"tpl"
+],
+"0123456789abcdefABCDEF": [
+"py"
+],
+"1 daqiqadan kam vaqtdan keyin yana yozishingiz mumkin bo'ladi.": [
+"py"
+],
+"1 eV = 1,6·10⁻¹⁹": [
+"js"
+],
+"1 glyukoza → 2 PVK + 2 ATF (sitoplazma)": [
+"js"
+],
+"1-ixtisoslik": [
+"tpl"
+],
+"1-ixtisoslik (×3,1)": [
+"tpl"
+],
+"1-ixtisoslik fani": [
+"tpl"
+],
+"1-ixtisoslik fani (har biri ×3,1)": [
+"tpl"
+],
+"1-mutaxassislik fani": [
+"py"
+],
+"1-mutaxassislik fani (3.1 ball)": [
+"py",
+"tpl"
+],
+"1-testni yeching": [
+"py"
+],
+"1. Rejim": [
+"tpl"
+],
+"1. Umumiy qoidalar": [
+"tpl"
+],
+"1/R = 1/R₁ + 1/R₂, U = const": [
+"js"
+],
+"100 savol": [
+"py"
+],
+"100 ta savol yeching": [
+"py"
+],
+"100% natija": [
+"py"
+],
+"101325 Pa": [
+"js"
+],
+"1370-yil Balx qurultoyi": [
+"db"
+],
+"16 xonali karta raqami": [
+"tpl"
+],
+"180 daqiqa": [
+"tpl"
+],
+"1916-yil umumturkiston qo'zg'oloni": [
+"db"
+],
+"1917-yil oktyabr to'ntarishi va Toshkentda hokimiyatning bolsheviklarga o'tishi": [
+"db"
+],
+"1924-yilgi milliy-davlat chegaralanishi va O'zbekiston SSR": [
+"db"
+],
+"2+2 nechiga teng? Bir so'z bilan javob ber.": [
+"py"
+],
+"2-ixtisoslik": [
+"tpl"
+],
+"2-ixtisoslik (×2,1)": [
+"tpl"
+],
+"2-ixtisoslik fani": [
+"tpl"
+],
+"2-ixtisoslik fani (har biri ×2,1)": [
+"tpl"
+],
+"2-mutaxassislik fani": [
+"py"
+],
+"2-mutaxassislik fani (2.1 ball)": [
+"py",
+"tpl"
+],
+"2. Akkaunt": [
+"tpl"
+],
+"2. Mavzu": [
+"tpl"
+],
+"20 soniyada javob kelmadi (tarmoq/firewall/proxy yoki provayder sekin).": [
+"py"
+],
+"20 ta yopiq + 9 ta ochiq": [
+"py"
+],
+"2023-yil referendumi va yangi tahrirdagi Konstitutsiya": [
+"db"
+],
+"29 ta savol shaklida blok mashqi": [
+"js"
+],
+"2n → 2n (2 ta hujayra, genetik bir xil)": [
+"js"
+],
+"2n → 4n (xromatidlar ajraladi)": [
+"js"
+],
+"2n → n (4 ta gaploid hujayra)": [
+"js"
+],
+"2ⁿ (n — geterozigota genlar soni)": [
+"js"
+],
+"3 juftlikni to'liq topsangiz +2 ball": [
+"py"
+],
+"3 majburiy fan": [
+"tpl"
+],
+"3 majburiy fan + 2 ixtisoslik fani, 180 daqiqa, maksimal 189 ball": [
+"tpl"
+],
+"3 oddiy qadamda natijaga erishing": [
+"tpl"
+],
+"3 soat": [
+"tpl"
+],
+"3 va 9 ga bo'linish": [
+"js"
+],
+"3. Tariflar va to'lov": [
+"tpl"
+],
+"30 savol": [
+"tpl"
+],
+"30 ta savoldan 24 tasi yopiq (A–D), 3 tasi moslashtirish, 3 tasi ochiq (hisoblash natijasini yozish)": [
+"py"
+],
+"30 ta savoldan 24 tasi yopiq (A–D), 3 tasi moslashtirish, 3 tasi ochiq (so'z yoki ibora yozing)": [
+"py"
+],
+"30 ta savoldan 24 tasi yopiq (A–D), 3 tasi moslashtirish, 3 tasi ochiq (so'z yozing)": [
+"py"
+],
+"30 ta savoldan 24 tasi yopiq (A–D), 3 tasi moslashtirish, 3 tasi ochiq (so'z/ism yozing)": [
+"py"
+],
+"30 ta savoldan 24 tasi yopiq (A–D), 3 tasi moslashtirish, 3 tasi ochiq (son yozing)": [
+"py"
+],
+"30 ta savoldan 24 tasi yopiq (A–D), 3 tasi muvofiqlashtirish, 3 tasi ochiq/mantiqiy masala": [
+"py"
+],
+"4 ga bo'linish": [
+"js"
+],
+"4 ta imkoniyat — jonli": [
+"tpl"
+],
+"4 ta variant va to'g'ri javob kerak": [
+"py"
+],
+"4 ta variantli (A–D), har biri +1 xom ball": [
+"py"
+],
+"4 ta variantli (A–D): algebra, geometriya, trigonometriya, sonlar": [
+"py"
+],
+"4 ta variantli (A–D): hujayra, genetika, o'simlik va hayvonlar, odam, ekologiya": [
+"py"
+],
+"4 ta variantli (A–D): imlo, grammatika, matn tahlili": [
+"py"
+],
+"4 ta variantli (A–D): matn tahlili, imlo, asarlar g'oyasi": [
+"py"
+],
+"4 ta variantli (A–D): umumiy (13), anorganik (6), kimyoviy tahlil (3), organik (10)": [
+"py"
+],
+"4. Kontent": [
+"tpl"
+],
+"46.0 dan past": [
+"py"
+],
+"5 fan bo'yicha 90 savollik blok mock — real imtihondagidek tuzilma, vaqt va ball": [
+"tpl"
+],
+"5 fan bo'yicha 90 savollik blok mock: 3 ta majburiy fan va 2 ta ixtisoslik fani, rasmiy ball koeffitsientlari bilan. Shuningdek mavzuli testlar va milliy sertifikat formatidagi testlar — har biridan keyin batafsil tahlil.": [
+"tpl"
+],
+"5 ta test": [
+"py"
+],
+"5. Natijalar va sertifikatlar": [
+"tpl"
+],
+"6 ta yopiq + 1 ta ochiq": [
+"py"
+],
+"6,67·10⁻¹¹ N·m²/kg²": [
+"js"
+],
+"6. Cheklovlar": [
+"tpl"
+],
+"6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂ (yorug'lik, xlorofill)": [
+"js"
+],
+"7. O'zgarishlar": [
+"tpl"
+],
+"70.0 va undan yuqori": [
+"py"
+],
+"8 ta fan bo'yicha bazada tayyor": [
+"tpl"
+],
+"8 ta fan bo'yicha {0} dan ortiq bepul test savoli: ona tili, matematika, tarix, ingliz tili, rus tili, kimyo, biologiya, fizika. DTM 2026 va milliy sertifikatga onlayn tayyorgarlik.": [
+"py"
+],
+"8,31 J/(mol·K)": [
+"js"
+],
+"90 savol": [
+"tpl"
+],
+"90 ta savol: majburiy fanlar (ona tili, matematika, O'zbekiston tarixi) — har biri 10 tadan, ball ×1,1; 1-ixtisoslik fani 30 ta (×3,1); 2-ixtisoslik fani 30 ta (×2,1). Maksimal ball — 189.": [
+"tpl"
+],
+"90 ta savol: majburiy fanlar 3×10 (×1,1), 1-ixtisoslik 30 (×3,1), 2-ixtisoslik 30 (×2,1). Maksimal ball — 189.": [
+"tpl"
+],
+"93.0 / 93.0 ball": [
+"tpl"
+],
+": {{ m.total }} savol": [
+"tpl"
+],
+"<b>${esc(d.plan_name)}</b> tarifi: ${d.open_topics} / ${d.total_topics} mavzu ochiq": [
+"js"
+],
+"<b>AI yordamchi</b>Savolga javob beradi": [
+"tpl"
+],
+"<b>AI</b> repetitor": [
+"tpl"
+],
+"<b>Blok</b>${blockOf(group, cat)}-element": [
+"js"
+],
+"<b>DTM blok mock</b> — 90 savol, 189 ballik tizimda haqiqiy imtihon sinovi.": [
+"tpl"
+],
+"<b>Izohli</b> javoblar": [
+"tpl"
+],
+"<b>Mavzu tanlang</b> — sinf va mavzu bo'yicha tartiblangan testlar.": [
+"tpl"
+],
+"<b>Rasmiy sertifikat</b>QR kodli PDF": [
+"tpl"
+],
+"<b>Shaxsiy o'quv rejasi</b>Maqsadingizga mos": [
+"tpl"
+],
+"<b>Sizning maqsadingiz</b> bizning ustuvorligimiz": [
+"tpl"
+],
+"<b>Test yeching</b> — har bir savoldan so'ng to'g'ri javob va izoh.": [
+"tpl"
+],
+"<b>Xatolarni AI bilan tahlil qiling</b> — LongoAI bosqichma-bosqich tushuntiradi.": [
+"tpl"
+],
+"<b>Zamonaviy</b> ta'lim va qulay mashqlar": [
+"tpl"
+],
+"<b>{{ d.plan_done }}</b>/{{ d.plan|length }} bajarildi": [
+"tpl"
+],
+"<b>{{ q_total_label or \"Minglab\" }} savol</b>8 ta fan bazasi": [
+"tpl"
+],
+"<b>{{ s.q }}</b> savol": [
+"tpl"
+],
+"<b>{{ s.q }}</b> ta savol": [
+"tpl"
+],
+"<b>{{ s.t }}</b> mavzu": [
+"tpl"
+],
+"<b>{{ s.t }}</b> ta mavzu": [
+"tpl"
+],
+"<h1>Sahifa topilmadi</h1>": [
+"py"
+],
+"<h1>Sahifa topilmadi</h1><p><a href='/subjects'>Barcha fanlar</a></p>": [
+"py"
+],
+"<i class=\"lg-ans\"></i>Javob berilgan": [
+"tpl"
+],
+"<i class=\"lg-cur\"></i>Hozirgi": [
+"tpl"
+],
+"<i class=\"lg-emp\"></i>Javobsiz": [
+"tpl"
+],
+"<i style=\"width:7px;height:7px;border-radius:50%;background:currentColor\"></i>DTM · IELTS · va boshqa imtihonlar": [
+"tpl"
+],
+"<i></i><b id=\"qs-bad\">0</b> xato": [
+"tpl"
+],
+"<i></i><b id=\"qs-ok\">0</b> to'g'ri": [
+"tpl"
+],
+"<i></i><b id=\"qs-skip\">0</b> javobsiz": [
+"tpl"
+],
+"<i></i>Jonli natijalar": [
+"tpl"
+],
+"<i></i>hozir saytda": [
+"tpl"
+],
+"<span class=\"dash-h-ico\">▂▅▇</span> Zaif sohalar": [
+"tpl"
+],
+"<span class=\"dash-h-ico\">▣</span> Bugungi reja": [
+"tpl"
+],
+"<span class=\"dash-h-ico\">▤</span> Mock testlar": [
+"tpl"
+],
+"<span class=\"dash-h-ico\">▥</span> Natijalar tarixi": [
+"tpl"
+],
+"<span class=\"dash-h-ico\">◉</span> Mavzular bo'yicha o'zlashtirish": [
+"tpl"
+],
+"<span class=\"dash-h-ico\">◎</span> Maqsadli natijangiz": [
+"tpl"
+],
+"<span class=\"dash-h-ico\">♛</span> Reyting": [
+"tpl"
+],
+"<span class=\"dash-h-ico\">🏆︎</span> Yutuqlarim": [
+"tpl"
+],
+"<span class=\"dot g\"></span>3 majburiy fan <em>(×1,1)</em><b>30 savol</b>": [
+"tpl"
+],
+"<span class=\"dot p\"></span>1-ixtisoslik fani <em>(×3,1)</em><b>30 savol</b>": [
+"tpl"
+],
+"<span class=\"dot r\"></span>2-ixtisoslik fani <em>(×2,1)</em><b>30 savol</b>": [
+"tpl"
+],
+"<span class=\"ob-step-num\">1</span> Qaysi fanni o'rganasiz?": [
+"tpl"
+],
+"<span data-plock-feature>AI repetitor</span> — Pro va Ultra tariflarida": [
+"tpl"
+],
+"<span id=\"balance-amount\">{{ \"{:,}\".format(user.balance_som or 0).replace(\",\", \" \") }}</span> so'm": [
+"tpl"
+],
+"<span id=\"qs-missed-count\">0</span> ta savol kutmoqda — xohlasangiz avval o'shalarni qaytadan ko'rib chiqishingiz mumkin.": [
+"tpl"
+],
+"<span id=\"word-count\">0</span> so'z": [
+"tpl"
+],
+"<strong>Pro'ga o'ting</strong> Barcha fanlar, cheksiz AI va batafsil statistika": [
+"tpl"
+],
+"> LongoUz (longouz) — O'zbekistondagi o'quvchi va abituriyentlar uchun DTM 2026 test sinovlari, milliy sertifikat va IELTS imtihonlariga onlayn, bepul tayyorlanish platformasi. Sun'iy intellekt (AI) repetitor, 8 ta fan bo'yicha {0} dan ortiq test savoli va {1} ta mavzu, DTM blok mock (189 ball tizimi), xatolar tahlili va sertifikatlar.": [
+"py"
+],
+"A (adenin) %": [
+"js"
+],
+"A = Ek₂ − Ek₁": [
+"js"
+],
+"A = F*s*cos(alpha)": [
+"js"
+],
+"A = F·s·cosα": [
+"js"
+],
+"A = UIt": [
+"js"
+],
+"A burchak (°)": [
+"js"
+],
+"A ning n% i": [
+"js"
+],
+"A son": [
+"js"
+],
+"A soni B ning": [
+"js"
+],
+"A soni p% bo'lsa, butun": [
+"js"
+],
+"A va p (yoki A va B) ni kiriting": [
+"js"
+],
+"A yoki G ning foizini kiriting": [
+"js"
+],
+"A'lochi": [
+"py"
+],
+"A'zo bo'lgan sana: {{ user.joined_at.strftime(\"%d.%m.%Y\") }} · <span class=\"plan-badge plan-badge-{{ user.plan }}\">{{ user.plan|upper }}</span>": [
+"tpl"
+],
+"A(n,k) — o'rinlashtirish": [
+"js"
+],
+"AA = p²": [
+"js"
+],
+"AA × aa → barchasi Aa (F₁ bir xil)": [
+"js"
+],
+"AI": [
+"tpl"
+],
+"AI adaptiv test": [
+"tpl"
+],
+"AI limiti tugadi.": [
+"js"
+],
+"AI oyna vaqti": [
+"tpl"
+],
+"AI repetitor": [
+"jlit",
+"js",
+"tpl"
+],
+"AI repetitor bilan gaplashish": [
+"tpl"
+],
+"AI repetitor bilan jonli suhbat": [
+"tpl"
+],
+"AI repetitor bilan mashq qiling": [
+"tpl"
+],
+"AI repetitor endi faqat Pro va Ultra tarifda mavjud — davom etish uchun tarifni yangilang.": [
+"py"
+],
+"AI repetitor nima qiladi?": [
+"py",
+"tpl"
+],
+"AI repetitor — LongoAI": [
+"tpl"
+],
+"AI repetitor — LongoUZ": [
+"tpl"
+],
+"AI repetitor — Pro va Ultra tarif imtiyozi. Testlar va mavzular bepul qolaveradi.": [
+"py"
+],
+"AI repetitor — Pro/Ultra imtiyozi": [
+"tpl"
+],
+"AI repetitor — Pro/Ultra'da ochiladi": [
+"tpl"
+],
+"AI repetitor, barcha fanlar, batafsil statistika": [
+"tpl"
+],
+"AI repetitor, barcha mavzular, cheksiz mock testlar · {{ _pp.ultra.yearly_label }}": [
+"tpl"
+],
+"AI repetitorga savol bering": [
+"py"
+],
+"AI suhbat limiti tugadi": [
+"js"
+],
+"AI suhbatda kunlik/soatlik limit yo'q": [
+"tpl"
+],
+"AI test hozircha sozlanmagan yoki vaqtinchalik ishlamayapti.": [
+"py"
+],
+"AI yordamchisi": [
+"tpl"
+],
+"ALTER TABLE questions ADD COLUMN figure_json TEXT DEFAULT ''": [
+"py"
+],
+"ALTER TABLE questions ADD COLUMN is_final_test BOOLEAN DEFAULT FALSE": [
+"py"
+],
+"ALTER TABLE questions ADD COLUMN source_file VARCHAR(200) DEFAULT ''": [
+"py"
+],
+"ALTER TABLE questions ADD COLUMN source_no INTEGER DEFAULT 0": [
+"py"
+],
+"ALTER TABLE questions ADD COLUMN style_json VARCHAR(1000) DEFAULT ''": [
+"py"
+],
+"ALTER TABLE web_users ADD COLUMN ai_messages_date DATE": [
+"py"
+],
+"ALTER TABLE web_users ADD COLUMN ai_messages_today INTEGER DEFAULT 0": [
+"py"
+],
+"ALTER TABLE web_users ADD COLUMN last_login_at DATETIME": [
+"py"
+],
+"ALTER TABLE {0} ALTER COLUMN {1} TYPE TEXT": [
+"py"
+],
+"AMAL QILADI": [
+"tpl"
+],
+"AMERICAN<br>EXPRESS": [
+"js"
+],
+"ANTHROPIC_API_KEY": [
+"py"
+],
+"ATF gidrolizi": [
+"js"
+],
+"ATF sintezi (nafas olish)": [
+"js"
+],
+"ATF → ADF + F (≈ 40 kJ/mol energiya)": [
+"js"
+],
+"AUG (start); UAA, UAG, UGA (stop)": [
+"js"
+],
+"Aa": [
+"js"
+],
+"Aa = 2pq": [
+"js"
+],
+"Aa × Aa → 1:2:1 (fenotip ham)": [
+"js"
+],
+"Aa × Aa → fenotip 3:1, genotip 1:2:1": [
+"js"
+],
+"Aa × aa → 1:1; AA × aa → barchasi Aa": [
+"js"
+],
+"AaBb × AaBb → fenotip 9:3:3:1": [
+"js"
+],
+"Abdulla Qahhor: hikoyalar va «Sinchalak»": [
+"db"
+],
+"Abdulla Qodiriy va «O'tkan kunlar»": [
+"db"
+],
+"Abdullaxon II davrida markaziy hokimiyatning mustahkamlanishi": [
+"db"
+],
+"Abituriyent": [
+"py"
+],
+"Ac": [
+"js"
+],
+"Adabiyot nazariyasi: tur, janr va obraz": [
+"db"
+],
+"Adaptiv": [
+"py"
+],
+"Adaptiv sessiya topilmadi.": [
+"py"
+],
+"Adaptiv test": [
+"py"
+],
+"Adaptiv test uchun savollar yetarli emas.": [
+"py"
+],
+"Adashtiriladigan so'zlar": [
+"db"
+],
+"Adiabata, ikkinchi qonun va Karno sikli": [
+"db"
+],
+"Admin import": [
+"py"
+],
+"Admin kerak.": [
+"py"
+],
+"Admin sessiyasi topilmadi.": [
+"py"
+],
+"Admin sifatida kiring.": [
+"py"
+],
+"AdminLog": [
+"py"
+],
+"Ag": [
+"js"
+],
+"Ahamoniylar: Kir II, To'maris, Doro I va Shiroq jasorati": [
+"db"
+],
+"Ajoyib davom eting!": [
+"jlit"
+],
+"Ajoyib natija!": [
+"js"
+],
+"Akkaunt email va parol yoki Google akkaunti orqali ochiladi. Bitta odam — bitta akkaunt. Parolingizni boshqalarga bermang; akkauntingizdagi harakatlar uchun o'zingiz javobgarsiz.": [
+"tpl"
+],
+"Akkauntni butunlay o'chirish": [
+"tpl"
+],
+"Akkauntni o'chirish": [
+"tpl"
+],
+"Aksiya": [
+"py"
+],
+"Aktiniy": [
+"js"
+],
+"Aktinoidlar": [
+"js"
+],
+"Al": [
+"js"
+],
+"Ala": [
+"js"
+],
+"Alanin": [
+"js"
+],
+"Aldegidlar va ketonlar": [
+"db"
+],
+"Aleksandr Makedonskiy imperiyasi va uning Sharqqa yurishlari": [
+"db"
+],
+"Alfa-yemirilish": [
+"js"
+],
+"Algebra": [
+"tpl"
+],
+"Algebra, geometriya, funksiyalar, tenglama va tengsizliklar, trigonometriya, logarifm, hosila va integral — 5–11-sinf dasturi bo'yicha DTM va milliy sertifikat testlari, chizmali masalalar bilan.": [
+"py"
+],
+"Algebraik kasrlar va soddalashtirish": [
+"db"
+],
+"Alisher Navoiy hayoti va ijodi": [
+"db"
+],
+"Alisher Navoiy va Husayn Boyqaro: Hirotdagi madaniy yuksalish": [
+"db"
+],
+"Alkadienlar va kauchuklar": [
+"db"
+],
+"Alkanlar: nomenklatura va radikallar": [
+"db"
+],
+"Alkanlarning kimyoviy xossalari": [
+"db"
+],
+"Alkanlarning olinishi (Vyurs, Dyuma, Kolbe)": [
+"db"
+],
+"Alkenlar: olinishi va xossalari": [
+"db"
+],
+"Alkinlar (atsetilen qatori)": [
+"db"
+],
+"Allel bo'lmagan genlarning o'zaro ta'siri": [
+"db"
+],
+"Allow: /": [
+"py"
+],
+"Allow: /api/news": [
+"py"
+],
+"Allow: /api/public/": [
+"py"
+],
+"Allow: /api/site-stats": [
+"py"
+],
+"Alouddin Tekesh va Alouddin Muhammad: Xorazmshohlar cho'qqisi": [
+"db"
+],
+"Alyuminiy": [
+"js"
+],
+"Alyuminiy va uning birikmalari": [
+"db"
+],
+"Am": [
+"js"
+],
+"Amal muddati": [
+"tpl"
+],
+"Amal muddatini OO/YY ko'rinishida kiriting (masalan 08/28).": [
+"py"
+],
+"Amal muddatini OO/YY ko'rinishida kiriting.": [
+"js"
+],
+"Amaliy massa (g)": [
+"js"
+],
+"Amaliy sinov (aralash mavzular)": [
+"py"
+],
+"Amazonbot": [
+"py"
+],
+"American Express": [
+"py"
+],
+"Amerisiy": [
+"js"
+],
+"Amfibiyalar va reptiliyalar": [
+"db"
+],
+"Aminlar va anilin": [
+"db"
+],
+"Aminokislotalar": [
+"js"
+],
+"Aminokislotalar va oqsillar": [
+"db"
+],
+"Aminokislotaning o'rtacha massasi": [
+"js"
+],
+"Amir Haydar va Amir Nasrullo davri": [
+"db"
+],
+"Amir Shohmurod (Ma'sum) islohotlari": [
+"db"
+],
+"Amir Temurning Movarounnahrni birlashtirish yurishlari": [
+"db"
+],
+"Amir Temurning siyosiy maydonga chiqishi va Amir Husayn bilan ittifoqi": [
+"db"
+],
+"Amir Temurning xalqaro yurishlari va Anqara jangi (1402)": [
+"db"
+],
+"Amper kuchi": [
+"js"
+],
+"An'ana va zamonaviylik": [
+"py"
+],
+"Anafazada xromosomalar": [
+"js"
+],
+"Analogik a'zolar": [
+"js"
+],
+"Aniq, qisqa va amaliy javoblar": [
+"tpl"
+],
+"Ans": [
+"js"
+],
+"Answer": [
+"py"
+],
+"Anushteginiylar va Xorazmshohlar davlatining shakllanishi": [
+"db"
+],
+"Applebot": [
+"py"
+],
+"Applebot-Extended": [
+"py"
+],
+"Ar": [
+"js"
+],
+"Arab xalifaligi davrida soliqlar va majburiyatlar": [
+"db"
+],
+"Arab xalifaligining vujudga kelishi": [
+"db"
+],
+"Aralashma va qotishma masalalari": [
+"db"
+],
+"Aralashma, unum va tozalik bo'yicha masalalar": [
+"db"
+],
+"Arenlar: benzol va toluol": [
+"db"
+],
+"Arg": [
+"js"
+],
+"Arginin": [
+"js"
+],
+"Argon": [
+"js"
+],
+"Arifmetik progressiya: n-had": [
+"js"
+],
+"Arifmetik progressiya: yig'indi": [
+"js"
+],
+"Arifmetik va geometrik progressiyalar": [
+"db"
+],
+"Arifmetik: n-had": [
+"js"
+],
+"Arifmetik: o'rta had": [
+"js"
+],
+"Arifmetik: yig'indi": [
+"js"
+],
+"Aruz vazni": [
+"db"
+],
+"Arxaizm, istorizm, neologizm, tabu va evfemizm": [
+"db"
+],
+"Arxey va Proterozoy (kriptozoy)": [
+"db"
+],
+"Arximed kuchi": [
+"js"
+],
+"Arximed kuchi va jismlarning suzishi": [
+"db"
+],
+"As": [
+"js"
+],
+"Ashtarxoniylar davrida tarqoqlik: Subhonqulixon va Ubaydullaxon II": [
+"db"
+],
+"Ask LongoAI": [
+"tpl"
+],
+"Asn": [
+"js"
+],
+"Asos": [
+"js"
+],
+"Asosiy ayniyat": [
+"js"
+],
+"Asosiy menyu": [
+"tpl"
+],
+"Asosiy navigatsiya": [
+"tpl"
+],
+"Asosli (+)": [
+"js"
+],
+"Asp": [
+"js"
+],
+"Asparagin": [
+"js"
+],
+"Asparagin kislota": [
+"js"
+],
+"Assalomu alaykum,": [
+"js"
+],
+"Astat": [
+"js"
+],
+"At": [
+"js"
+],
+"Atom massasi": [
+"js"
+],
+"Atom modellari va Bor postulatlari": [
+"db"
+],
+"Atom tuzilishi va davriy qonun": [
+"db"
+],
+"Atom yadrosi va bog'lanish energiyasi": [
+"db"
+],
+"Atrof-muhit haqida muhokama": [
+"py"
+],
+"Atrof-muhit kimyosi: kislotali yomg'ir, issiqxona effekti": [
+"db"
+],
+"Au": [
+"js"
+],
+"Authorization": [
+"py"
+],
+"Avatar rangi": [
+"tpl"
+],
+"Avogadro soni": [
+"js"
+],
+"Avval javob tanlang — keyingi savol shunga qarab tanlanadi": [
+"js"
+],
+"Avval tizimga kiring.": [
+"py"
+],
+"Ayirish tizimi (buyrak, nefron)": [
+"db"
+],
+"Ayirma kvadrati": [
+"js"
+],
+"Aylana": [
+"js"
+],
+"Aylana bo'ylab tekis harakat": [
+"db"
+],
+"Aylana bo'ylab: markazga intilma tezlanish": [
+"js"
+],
+"Aylana tenglamasi": [
+"js"
+],
+"Aylana uzunligi": [
+"js"
+],
+"Aylana va doira: uzunlik va yuza": [
+"db"
+],
+"Aylana, urinma va ichki chizilgan burchak (chizma)": [
+"db"
+],
+"Aylanish davri / chastotasi": [
+"js"
+],
+"Aylanish davri va chastota": [
+"js"
+],
+"Ayol": [
+"tpl"
+],
+"Aziza Karimova": [
+"tpl"
+],
+"Azot": [
+"js"
+],
+"Azot va ammiak": [
+"db"
+],
+"A–T (2 ta H-bog'), G–C (3 ta H-bog')": [
+"js"
+],
+"A–U, G–C (timin o'rniga uratsil)": [
+"js"
+],
+"B burchak (°)": [
+"js"
+],
+"B son (A necha % B dan?)": [
+"js"
+],
+"BXSR va XXSR: tashkil topishi va tugatilishi": [
+"db"
+],
+"Ba": [
+"js"
+],
+"Badiiy san'atlar": [
+"db"
+],
+"Baholanmoqda...": [
+"js"
+],
+"Baholash tizimi hozircha sozlanmagan yoki vaqtinchalik ishlamayapti.": [
+"py"
+],
+"Baholash tizimi hozircha vaqtinchalik ishlamayapti.": [
+"py"
+],
+"Baholashga yuborish": [
+"js",
+"tpl"
+],
+"Balandlik": [
+"js"
+],
+"Balandlik (m)": [
+"js"
+],
+"Balans": [
+"jlit",
+"js"
+],
+"Balans — LongoUZ": [
+"tpl"
+],
+"Balansim": [
+"tpl"
+],
+"Balansni to'ldiring va kelajakda testlar/sertifikatlarni bir zumda sotib oling": [
+"tpl"
+],
+"Baliqlar sinfi": [
+"db"
+],
+"Ball": [
+"js"
+],
+"Ball = to'g'ri javoblar soni. Sizning o'rningiz:": [
+"tpl"
+],
+"Ball prognozi": [
+"tpl"
+],
+"Band: <span id=\"result-band\"></span>": [
+"tpl"
+],
+"Barcha fanlar": [
+"tpl"
+],
+"Barcha fanlar bo'yicha bepul onlayn testlar": [
+"tpl"
+],
+"Barcha fanlar to'liq savollar banki": [
+"tpl"
+],
+"Barcha fanlarda bir xil, kengaytirilgan limitlar": [
+"tpl"
+],
+"Barcha fanlarni ko'rish": [
+"tpl"
+],
+"Barcha koeffitsiyentlarni kiriting": [
+"js"
+],
+"Barcha mavzulardan aralash — haqiqiy imtihon sharoitida sinab ko'ring.": [
+"tpl"
+],
+"Barcha maydonlarni (fan, savol, 4 ta variant) to'ldiring.": [
+"py"
+],
+"Barcha savollar": [
+"tpl"
+],
+"Barcha shaxsiy ma'lumotlaringizni (profil, testlar, suhbatlar) JSON fayl sifatida yuklab oling.": [
+"tpl"
+],
+"Barcha tariflar o'quvchilarning real ehtiyojlariga mos ravishda tuzilgan.": [
+"tpl"
+],
+"Barcha yechilgan testlaringiz": [
+"tpl"
+],
+"Barcha yo'nalishlar": [
+"tpl"
+],
+"Barchasi →": [
+"js"
+],
+"Barchasini ko'rish →": [
+"tpl"
+],
+"Bariy": [
+"js"
+],
+"Barmoq vazni, qofiya va radif": [
+"db"
+],
+"Batafsil": [
+"js",
+"py"
+],
+"Batafsil statistika va diagrammalar": [
+"tpl"
+],
+"Batafsil yozing <small>(masalan: qaysi javob to'g'ri deb o'ylaysiz, nima uchun)</small>": [
+"js"
+],
+"Batafsil, misollar bilan": [
+"tpl"
+],
+"Bazaviy statistika": [
+"tpl"
+],
+"Be": [
+"js"
+],
+"Behbudiy va «Padarkush» dramasi": [
+"db"
+],
+"Bekor qilish": [
+"js",
+"tpl"
+],
+"Bekzod Yusupov": [
+"tpl"
+],
+"Bepul": [
+"py"
+],
+"Bepul boshlash": [
+"tpl"
+],
+"Bepul ro'yxatdan o'tish": [
+"tpl"
+],
+"Bepul tarif bor. Pro — 25 000 so'm/oy, Ultra — 40 000 so'm/oy; yillik to'lovda chegirma.": [
+"tpl"
+],
+"Bepul tarifda cheklangan imkoniyatlar mavjud. Pro va Ultra tariflari tanlangan muddatga amal qiladi. To'lov bo'yicha savollar «Yordam» bo'limi orqali ko'rib chiqiladi.": [
+"tpl"
+],
+"Berilgan sana: 03.02.2026": [
+"tpl"
+],
+"Berilgan sana: 12.01.2026": [
+"tpl"
+],
+"Berilgan sana: {{ cert.issued_at.strftime(\"%d.%m.%Y\") }}": [
+"tpl"
+],
+"Berilliy": [
+"js"
+],
+"Berkeliy": [
+"js"
+],
+"Bernulli tenglamasi": [
+"js"
+],
+"Beta-minus yemirilish": [
+"js"
+],
+"Bh": [
+"js"
+],
+"Bi": [
+"js"
+],
+"Bijg'ish (anaerob)": [
+"js"
+],
+"Bikrlik (N/m)": [
+"js"
+],
+"Bildirishnoma": [
+"js",
+"py"
+],
+"Bildirishnomalar": [
+"tpl"
+],
+"Bilim sari bir qadam oldinda!": [
+"tpl"
+],
+"Bilim sari keyingi <span>qadamingiz</span>": [
+"tpl"
+],
+"Bingbot": [
+"py"
+],
+"Biologiya": [
+"js",
+"py",
+"tpl"
+],
+"Biologiya yordamchisi": [
+"js"
+],
+"Biosfera va Vernadskiy ta'limoti": [
+"db"
+],
+"Biosintez: transkripsiya va translyatsiya": [
+"db"
+],
+"Bir atomli gaz ichki energiyasi": [
+"js"
+],
+"Bir hujayrali hayvonlar: amyoba va evglena": [
+"db"
+],
+"Bir nechta test yeching — shundan keyin bu yerda statistika va ball prognozi paydo bo'ladi.": [
+"tpl"
+],
+"Bir tarkibli gaplar": [
+"db"
+],
+"Birgalikda ishlash": [
+"js"
+],
+"Birikmalar turi va bog'lanishga qarab xossalari": [
+"db"
+],
+"Birinchi jahon urushi yillarida Turkiston": [
+"db"
+],
+"Birinchi natija": [
+"jlit"
+],
+"Birinchi qadam": [
+"py"
+],
+"Birinchi veb-sahifangizni yaratishni shu kursdan boshlang.": [
+"py"
+],
+"Birlashgan gaz qonuni": [
+"js"
+],
+"Birlik": [
+"js"
+],
+"Birliklar": [
+"js"
+],
+"Birozdan so'ng yana urinib ko'ring.": [
+"py"
+],
+"Bitta '=' belgisi bo'lsin": [
+"js"
+],
+"Bitta noma'lum bo'lsin (hozir:": [
+"js"
+],
+"Bitta nukleotid uzunligi": [
+"js"
+],
+"Bizning hamkorlarimiz": [
+"tpl"
+],
+"Bk": [
+"js"
+],
+"Blok": [
+"js",
+"tpl"
+],
+"Blok bo'yicha mashq Pro yoki Ultra tarifda mavjud.": [
+"py"
+],
+"Blok bo'yicha mashqlar va natija tahlili (blok / qiyinlik)": [
+"tpl"
+],
+"Blok mashqlari Pro yoki Ultra tarifda ochiladi.": [
+"js"
+],
+"Blok mock Pro va Ultra tariflarda ochiladi. Mavzu bo'yicha mashqlar bepul davom etadi.": [
+"tpl"
+],
+"Blok mock test": [
+"tpl"
+],
+"Blok mock yechish": [
+"tpl"
+],
+"Blok mockni boshlash": [
+"tpl"
+],
+"Blok mockni boshlash →": [
+"tpl"
+],
+"Blok uchun savollar hali yetarli emas.": [
+"py"
+],
+"Bloklar bo'yicha": [
+"js"
+],
+"Bloklar va bog'langan yuklar tizimi": [
+"db"
+],
+"Bo'g'imoyoqlilar tipi": [
+"db"
+],
+"Bo'g'in va urg'u": [
+"db"
+],
+"Bo'limlar bo'yicha natijalari": [
+"tpl"
+],
+"Bo'linma": [
+"js"
+],
+"Bo'sh variant": [
+"py"
+],
+"Bo'shliqichlilar: gidra va marjonlar": [
+"db"
+],
+"Bog'lanish": [
+"tpl"
+],
+"Bog'lanish energiyasi": [
+"js"
+],
+"Bog'lovchi so'zlar (linking words)": [
+"db"
+],
+"Bog'lovchisiz qo'shma gaplar va tinish belgilari": [
+"db"
+],
+"Boltsman doimiysi": [
+"js"
+],
+"Bor": [
+"js"
+],
+"Bor: vodorod sathlari": [
+"js"
+],
+"Borishni yoqtirgan joy (cue card)": [
+"py"
+],
+"Boriy": [
+"js"
+],
+"Bosh miya bo'limlari": [
+"db"
+],
+"Bosh sahifa": [
+"jlit",
+"js",
+"py",
+"tpl"
+],
+"Bosh sahifa — LongoUZ": [
+"tpl"
+],
+"Boshlang'ich": [
+"jlit",
+"js",
+"py"
+],
+"Boshlang'ich / to'xtash kodonlari": [
+"js"
+],
+"Boshlang'ich daraja uchun": [
+"tpl"
+],
+"Boshlang'ich funksiya va integral yuzasi": [
+"db"
+],
+"Boshlang'ich t (°C)": [
+"js"
+],
+"Boshlang'ich tezlik (m/s)": [
+"js"
+],
+"Boshlang'ich yadrolar": [
+"js"
+],
+"Boshlash": [
+"js",
+"tpl"
+],
+"Boshlash <span aria-hidden=\"true\">→</span>": [
+"js"
+],
+"Boshqa": [
+"js"
+],
+"Boshqa fanlar": [
+"tpl"
+],
+"Boshqa mavzu": [
+"tpl"
+],
+"Boshqa metallar": [
+"js"
+],
+"Bosim": [
+"js"
+],
+"Bosim (Pa)": [
+"js"
+],
+"Bosim (kPa)": [
+"js"
+],
+"Bosim va temperatura": [
+"js"
+],
+"Bosim, Paskal qonuni va gidrostatika": [
+"db"
+],
+"Bosing — hisoblash maydoniga qo'shiladi.": [
+"js"
+],
+"Bot tekshiruvi o'tmadi (yoki muddati tugadi). Sahifani yangilab, qayta urinib ko'ring.": [
+"py"
+],
+"Botanika, zoologiya, odam anatomiyasi, sitologiya, genetika, evolyutsiya va ekologiya — DTM va milliy sertifikat testlari.": [
+"py"
+],
+"Br": [
+"js"
+],
+"Brauzer avtomatik ovozni to'sdi — «Suhbatni boshlash» tugmasini bosing": [
+"js"
+],
+"Brauzer ovozli kiritishni qo'llamaydi — pastga yozing": [
+"js"
+],
+"Brauzer tekshiruvdan o'tolmadi.": [
+"js"
+],
+"BreadcrumbList": [
+"py"
+],
+"Brom": [
+"js"
+],
+"Bronza davri: Sopollitepa va Jarqo'ton yodgorliklari": [
+"db"
+],
+"Bu amalni qaytarib bo'lmaydi: barcha natijalar, sertifikatlar va suhbatlar o'chiriladi.": [
+"tpl"
+],
+"Bu bo'lim uchun savollar hali tayyorlanmagan.": [
+"py"
+],
+"Bu brauzer ovozli kiritishni qo'llamaydi. Chrome, Edge yoki Safari'dan foydalaning — yoki savolni yozing.": [
+"js"
+],
+"Bu brauzerda ovozli kiritish mavjud emas — javobingizni yozib kiriting.": [
+"js"
+],
+"Bu davrda hali natija yo'q — birinchi bo'ling!": [
+"tpl"
+],
+"Bu davrda test yechilmagan.": [
+"js"
+],
+"Bu domen Cloudflare Turnstile'da ruxsat etilmagan (admin: Cloudflare → Turnstile → Hostname ro'yxatiga shu domenni qo'shing).": [
+"js"
+],
+"Bu email bilan hisob allaqachon bor — parol mos kelmadi. To'g'ri parolni kiriting (avtomatik kirasiz) yoki hisob Google orqali ochilgan bo'lsa «Google bilan davom etish»ni bosing.": [
+"py"
+],
+"Bu email bilan hisob allaqachon bor, lekin parol mos kelmadi. Shu hisobga kiring — tarif oynasi o'zi ochiladi.": [
+"py"
+],
+"Bu email bilan hisob allaqachon bor. Parolingizni kiritsangiz avtomatik kirasiz yoki": [
+"js"
+],
+"Bu email bilan hisob bor — o'sha hisob parolini kiriting, tarif shu hisobga qo'shiladi.": [
+"js"
+],
+"Bu email bilan hisob topilmadi. Emailni tekshiring yoki «Ro'yxatdan o'tish»ni bosing.": [
+"py"
+],
+"Bu email bilan hisob yo'q.": [
+"js"
+],
+"Bu fan uchun bunday rejim mavjud emas.": [
+"py"
+],
+"Bu fan uchun mavzular topilmadi. Sahifani yangilab ko'ring yoki admin bilan bog'laning.": [
+"js"
+],
+"Bu imkoniyat qulflangan": [
+"js"
+],
+"Bu mavzu ${b.dataset.lockTopic} tarifida ochiladi. Tarifni yangilab, barcha ${d.total_topics} mavzuga va qiyinroq savollarga ega bo'lasizmi?": [
+"js"
+],
+"Bu mavzu Pro tarifida ochiladi — davom etish uchun Pro'ga o'ting.": [
+"py"
+],
+"Bu mavzu Ultra tarifida ochiladi — davom etish uchun Ultra'ga o'ting.": [
+"py"
+],
+"Bu mavzu yuqori tarifda ochiladi": [
+"js"
+],
+"Bu mavzu yuqori tarifda ochiladi. Tarifni yangilang.": [
+"py"
+],
+"Bu mavzu {0} tarifida ochiladi. Tarifni yangilang.": [
+"py"
+],
+"Bu mavzular uchun savollar hali tayyorlanmagan.": [
+"py"
+],
+"Bu mock yuqoriroq tarifda ochiladi.": [
+"py"
+],
+"Bu moddalardan tenglama tuzib bo'lmaydi": [
+"js"
+],
+"Bu oraliqda siz uchun ochiq mavzu yo'q.": [
+"py"
+],
+"Bu savol haqida AI'dan so'rash": [
+"tpl"
+],
+"Bu savol matni shu fan va rejimda allaqachon mavjud.": [
+"py"
+],
+"Bu savol shu fan va rejimda allaqachon mavjud.": [
+"py"
+],
+"Bu test natijasi allaqachon saqlangan bo'lishi mumkin. Kabinetdagi natijalar tarixidan tekshiring.": [
+"js"
+],
+"Bu test uchun batafsil ma'lumot saqlanmagan.": [
+"tpl"
+],
+"Bu test uchun rasmiy sertifikat bor": [
+"tpl"
+],
+"Bug'lanish issiqligi": [
+"js"
+],
+"Bugun boshlang!": [
+"jlit"
+],
+"Bugun ham o'zingizning eng yaxshi versiyangiz sari bir qadam tashlang.": [
+"tpl"
+],
+"Bugun kamida 1 ta test yeching": [
+"py"
+],
+"Bugun {0} ta savolga javob bering": [
+"py"
+],
+"Bugungi 10 ta savol, ertangi 10 ball.": [
+"py"
+],
+"Bugungi rejani ochish": [
+"tpl"
+],
+"Bunday raqamli sertifikat topilmadi. Raqamni tekshirib qayta kiriting.": [
+"tpl"
+],
+"Bunday savol matni shu fan va rejimda allaqachon mavjud.": [
+"py"
+],
+"Burchak (°)": [
+"js"
+],
+"Burchak birligi": [
+"js"
+],
+"Burchak ostida: maks. balandlik": [
+"js"
+],
+"Burchak ostida: uchish uzoqligi": [
+"js"
+],
+"Burchak tezlik": [
+"js"
+],
+"Burchak tezlik (rad/s)": [
+"js"
+],
+"Burchaklar qiymati": [
+"js"
+],
+"Butlerov nazariyasi va gibridlanish": [
+"db"
+],
+"Butun fan bo'yicha adaptiv test Pro yoki Ultra tarifda. Mavzu bo'yicha bepul.": [
+"py"
+],
+"Butun olam tortishish": [
+"js"
+],
+"Butun olam tortishish va kosmik tezliklar": [
+"db"
+],
+"Butunlay dominant fenotip ulushi (3/4)ⁿ": [
+"js"
+],
+"Butunlay retsessiv ulushi (1/4)ⁿ": [
+"js"
+],
+"Buxoro amirligi va Mang'itlar sulolasi": [
+"db"
+],
+"Buxoro amirligi va Xiva xonligining ag'darilishi (1920)": [
+"db"
+],
+"Buxoro amirligiga qarshi urush: Zirabuloq (1868) va shartnoma": [
+"db"
+],
+"Buyuk Ipak yo'li": [
+"db"
+],
+"Buyumgacha masofa (m)": [
+"js"
+],
+"Buzilgan variantlar": [
+"py"
+],
+"C + D' ko'rinishida yozing": [
+"js"
+],
+"C = 2*pi*r": [
+"js"
+],
+"C = m(modda) ÷ m(eritma) × 100%": [
+"js"
+],
+"C burchak (°)": [
+"js"
+],
+"C(n,k) — guruhlash": [
+"js"
+],
+"CCBot": [
+"py"
+],
+"CEFR (A1–C2) darajalash mezonlariga mos savollar.": [
+"py"
+],
+"CEFR rejimi": [
+"py"
+],
+"CLAUDE_MODEL": [
+"py"
+],
+"CSS HTML elementlariga rang, o'lcham, joylashuv va animatsiya beradi. Bir CSS fayli orqali butun saytning ko'rinishini boshqarish mumkin.": [
+"py"
+],
+"CSS — dizayn va uslub": [
+"py"
+],
+"CVV": [
+"tpl"
+],
+"Ca": [
+"js"
+],
+"Cache-Control": [
+"py"
+],
+"Causative: have / get something done": [
+"db"
+],
+"Cd": [
+"js"
+],
+"Ce": [
+"js"
+],
+"Cf": [
+"js"
+],
+"Ch": [
+"jlit"
+],
+"Chargaff": [
+"js"
+],
+"Chargaff qoidasi": [
+"js"
+],
+"Chargaff qoidasi: A = T, G = C, A+G = 50%.": [
+"js"
+],
+"Chastota (Hz)": [
+"js"
+],
+"Chastota va davr": [
+"js"
+],
+"ChatGPT-User": [
+"py"
+],
+"Cheklangan savollar banki": [
+"tpl"
+],
+"Cheksiz": [
+"jlit"
+],
+"Cheksiz AI suhbat — {{ user.plan|upper }} tarifida limit yo'q": [
+"tpl"
+],
+"Cheksiz kamayuvchi": [
+"js"
+],
+"Cheksiz ko'p yechim": [
+"js"
+],
+"Cheksiz mavzu va savollar — barcha fanlar bo'yicha to'liq bank": [
+"tpl"
+],
+"Chernyayev yurishi va Toshkentning bosib olinishi (1865)": [
+"db"
+],
+"Chet tilini o'rganish": [
+"py"
+],
+"Chingizxonning Movarounnahrga yurishi: Buxoro va Samarqand": [
+"db"
+],
+"Chiqish": [
+"tpl"
+],
+"Chiqish ishi (J)": [
+"js"
+],
+"Chiziqli kattalashtirish": [
+"js"
+],
+"Chiziqli tenglama": [
+"js"
+],
+"Chiziqli tenglamalar tizimi": [
+"db"
+],
+"Chiziqli tengsizliklar va modul": [
+"db"
+],
+"Chiziqli tezlik": [
+"js"
+],
+"Chiziqli tezlik (m/s)": [
+"js"
+],
+"Chiziqli va burchak tezlik": [
+"js"
+],
+"Chiziqli va kvadrat funksiya grafiklari (chizma)": [
+"db"
+],
+"Chizish": [
+"js"
+],
+"Chizma": [
+"js"
+],
+"Chizma / rasm xato yoki ko'rinmayapti": [
+"js"
+],
+"Chizma tayyorlanmoqda…": [
+"js"
+],
+"Cho": [
+"py"
+],
+"Cho'lpon: lirikasi va «Kecha va kunduz»": [
+"db"
+],
+"Cho'zilish (m)": [
+"js"
+],
+"Chuqur analitika va prognoz": [
+"tpl"
+],
+"Chuqur o'ylab": [
+"tpl"
+],
+"Chuqur tahlil va ball prognozi": [
+"tpl"
+],
+"Chuqur tushuntirish va testlar": [
+"tpl"
+],
+"Chuqurlik (m)": [
+"js"
+],
+"Chuvalchanglar: gijjalar rivojlanish sikllari": [
+"db"
+],
+"Cl": [
+"js"
+],
+"Claude (Anthropic)": [
+"py"
+],
+"Claude (zaxira AI)": [
+"py"
+],
+"Claude-SearchBot": [
+"py"
+],
+"Claude-User": [
+"py"
+],
+"ClaudeBot": [
+"py"
+],
+"Click orqali to'ldirish": [
+"tpl"
+],
+"Client ID yoki Client Secret noto'g'ri.": [
+"py"
+],
+"Client ID/Secret to'g'ri. Endi Google Cloud Console → Credentials → Authorized redirect URIs ga aynan shu manzilni qo'shing:": [
+"py"
+],
+"Cloudflare Turnstile": [
+"py"
+],
+"Cloudflare akkaunti secret key'ni qabul qildi (kalit haqiqiy). Site key domeni: dash.cloudflare.com → Turnstile → Hostname Management'da saytingiz domeni bo'lishi kerak.": [
+"py"
+],
+"Cloudflare tekshiruvi javob bermadi.": [
+"js"
+],
+"Cloudflare tekshiruvi tugashini kutyapmiz (bir necha soniya)…": [
+"js"
+],
+"Cloudflare tekshiruvi yuklanmadi (tarmoq yoki reklama-bloker).": [
+"js"
+],
+"Cloudflare tekshiruvi yuklanmadi.": [
+"js"
+],
+"Cm": [
+"js"
+],
+"Cm = n/V": [
+"js"
+],
+"Cn": [
+"js"
+],
+"Co": [
+"js"
+],
+"Comparatives va superlatives": [
+"db"
+],
+"Conditionals 0, 1, 2": [
+"db"
+],
+"Conditionals 3 va mixed": [
+"db"
+],
+"Content-Disposition": [
+"py"
+],
+"Content-Security-Policy": [
+"py"
+],
+"Content-Type": [
+"py"
+],
+"Country": [
+"py"
+],
+"Course": [
+"py"
+],
+"Cr": [
+"js"
+],
+"Cross-Origin-Opener-Policy": [
+"py"
+],
+"Cs": [
+"js"
+],
+"Ctrl K": [
+"tpl"
+],
+"Cu": [
+"js"
+],
+"C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O + 38 ATF (darslik)": [
+"js"
+],
+"C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂ + 2 ATF": [
+"js"
+],
+"Cₘ (mol/l)": [
+"js"
+],
+"D = b² − 4ac": [
+"js"
+],
+"D = b²−4ac": [
+"js"
+],
+"DNK / RNK": [
+"js"
+],
+"DNK spirali bir burami": [
+"js"
+],
+"DNK uzunligi (0,34 nm × n)": [
+"js"
+],
+"DTM": [
+"tpl"
+],
+"DTM (BMBA) biologiya: 30 ta savol — 24 yopiq, 3 moslashtirish, 3 ochiq. 1-fan: har biri 3.1 ball (93), 2-fan: 2.1 ball (63).": [
+"py"
+],
+"DTM (BMBA) kimyo: 30 ta savol — 24 yopiq, 3 moslashtirish, 3 ochiq (hisoblash). 1-fan: har biri 3.1 ball (93), 2-fan: 2.1 ball (63).": [
+"py"
+],
+"DTM (BMBA) tarix: majburiy blok 10 ta × 1.1 = 11 ball (15 daq) + mutaxassislik bloki 30 ta × 3.1 = 93 ball (45 daq).": [
+"py"
+],
+"DTM (BMBA) {0}: 30 ta savol — 24 yopiq, 3 moslashtirish, 3 ochiq. 1-fan: har biri 3.1 ball (93), 2-fan: 2.1 ball (63).": [
+"py"
+],
+"DTM (BMBA) — Biologiya": [
+"py"
+],
+"DTM (BMBA) — Fizika": [
+"py"
+],
+"DTM (BMBA) — Ingliz tili": [
+"py"
+],
+"DTM (BMBA) — Kimyo": [
+"py"
+],
+"DTM (BMBA) — Matematika": [
+"py"
+],
+"DTM (BMBA) — Ona tili va adabiyot": [
+"py"
+],
+"DTM (BMBA) — Rus tili": [
+"py"
+],
+"DTM (BMBA) — Tarix": [
+"py"
+],
+"DTM (kirish imtihoni) — 2025/2026": [
+"tpl"
+],
+"DTM 2026 · Milliy sertifikat": [
+"tpl"
+],
+"DTM 2026 · Milliy sertifikat · IELTS": [
+"tpl"
+],
+"DTM 2026, milliy sertifikat va IELTS'ga AI yordamida bepul onlayn tayyorgarlik: 8 fan, {0} dan ortiq test savoli, {1} mavzu.": [
+"py"
+],
+"DTM REJIMI": [
+"tpl"
+],
+"DTM bahosi": [
+"tpl"
+],
+"DTM ball prognozi": [
+"tpl"
+],
+"DTM blok mock": [
+"jlit",
+"py",
+"tpl"
+],
+"DTM blok mock faqat Pro yoki Ultra tarifda mavjud.": [
+"py"
+],
+"DTM blok mock qanday hisoblanadi?": [
+"py",
+"tpl"
+],
+"DTM blok mock yechish": [
+"tpl"
+],
+"DTM blok mock — LongoUZ": [
+"tpl"
+],
+"DTM blok mock%": [
+"py"
+],
+"DTM darajasidagi murakkab masalalar (11-sinf)": [
+"db"
+],
+"DTM haqiqiy format": [
+"tpl"
+],
+"DTM haqiqiy format — 90 savollik blok mock": [
+"tpl"
+],
+"DTM rejimi": [
+"py",
+"tpl"
+],
+"DTM va Milliy sertifikat: tuzilma, vaqt, ball va qaysi sinf mavzularini o'rganish kerak": [
+"tpl"
+],
+"DTM yoki Sertifikat rejimida testni muvaffaqiyatli yakunlagan har bir o'quvchimizga tekshirish QR kodi bilan rasmiy PDF sertifikat beriladi. Namuna sifatida ikkita sertifikatni to'liq ko'rishingiz mumkin.": [
+"tpl"
+],
+"DTM'ga tayyorgarlik strategiyasi": [
+"py"
+],
+"DTM'ga tayyorlan.": [
+"js"
+],
+"DTM'ning haqiqiy formati": [
+"tpl"
+],
+"DTM, IELTS va boshqa imtihonlarga tayyorlanadigan, AI yordamchi bilan ishlaydigan platforma. Har kuni bir qadam, natija esa aniq.": [
+"tpl"
+],
+"DTM, milliy sertifikat va IELTS'ga sun'iy intellekt yordamida tayyorlanish platformasi. Har bir o'quvchi uchun sifatli va zamonaviy ta'lim.": [
+"tpl"
+],
+"Daraja": [
+"js",
+"tpl"
+],
+"Daraja darajasi": [
+"js"
+],
+"Daraja va ildiz": [
+"js"
+],
+"Daraja va uning xossalari": [
+"db"
+],
+"Daraja yo'q": [
+"py"
+],
+"Daraja: B2": [
+"tpl"
+],
+"Darajani pasaytirish": [
+"js"
+],
+"Darmshtatiy": [
+"js"
+],
+"Dars / savol-javob": [
+"tpl"
+],
+"Dastlabki 100 mavzu / fan, mavzu boshiga {{ plan_limits.pro.topic_question_count }} ta savol": [
+"tpl"
+],
+"Dastlabki 65 mavzu / fan, mavzu boshiga {{ plan_limits.free.topic_question_count }} ta savol": [
+"tpl"
+],
+"Dasturlash": [
+"py"
+],
+"Davlat imtihoni standarti — 30 ta savol, har to'g'ri javob 3.1 ball (maks. 93).": [
+"py"
+],
+"Davlat ramzlari va milliy valyuta «So'm»": [
+"db"
+],
+"Davlat tili qonuni, Mustaqillik Deklaratsiyasi va mustaqillikning e'lon qilinishi": [
+"db"
+],
+"Davom etmoqda": [
+"js"
+],
+"Davom ettirish": [
+"tpl"
+],
+"Davr": [
+"tpl"
+],
+"Davr (s)": [
+"js"
+],
+"Davriy jadval tuzilishi: davr va guruhlar": [
+"db"
+],
+"Db": [
+"js"
+],
+"Deformatsiya (m)": [
+"js"
+],
+"Diagrammalar va statistika (chizma)": [
+"db"
+],
+"Difraksion panjara": [
+"js"
+],
+"Digibrid chatishtirish": [
+"js"
+],
+"Dinamika": [
+"js"
+],
+"Direktor": [
+"tpl"
+],
+"Diskriminant": [
+"js"
+],
+"Dispersiya va qutblanish": [
+"db"
+],
+"Disproziy": [
+"js"
+],
+"Doimiy": [
+"js"
+],
+"Doimiylar": [
+"js"
+],
+"Doimiylar va ko'paytiruvchilar": [
+"js"
+],
+"Doira sektori": [
+"js"
+],
+"Doira yuzi": [
+"js"
+],
+"Ds": [
+"js"
+],
+"Du": [
+"jlit",
+"py"
+],
+"Dubniy": [
+"js"
+],
+"DuckDuckBot": [
+"py"
+],
+"Dy": [
+"js"
+],
+"E = B*l*v*sin(alpha)": [
+"js"
+],
+"E = F / q = kq / r²": [
+"js"
+],
+"E = hν = hc / λ, h = 6,63·10⁻³⁴": [
+"js"
+],
+"E = mc², c = 3·10⁸": [
+"js"
+],
+"E'lon": [
+"py"
+],
+"EKB, EKU va bo'linuvchanlik belgilari": [
+"db"
+],
+"EKUB va EKUK": [
+"js"
+],
+"EKUB(a,b) · EKUK(a,b) = a · b": [
+"js"
+],
+"ETag": [
+"py"
+],
+"EYuK (V)": [
+"js"
+],
+"EducationalApplication": [
+"py"
+],
+"EducationalOrganization": [
+"py"
+],
+"Eftaliylar davlati": [
+"db"
+],
+"Eftaliylarning parchalanishi: Nemis jangi, Turk–Sosoniy ittifoqi": [
+"db"
+],
+"Ega va kesim moslashuvi": [
+"db"
+],
+"Ega, kesim va ular orasidagi tire": [
+"db"
+],
+"Egri trapetsiya yuzi": [
+"js"
+],
+"Ehtimollik": [
+"js"
+],
+"Ehtimollik asoslari va klassik formula": [
+"db"
+],
+"Ehtimollik: klassik va ko'p bosqichli": [
+"db"
+],
+"Ek + Ep = const": [
+"js"
+],
+"Ek = m*v^2/2": [
+"js"
+],
+"Ek = mv² / 2": [
+"js"
+],
+"Ekotizim va ozuqa zanjirlari": [
+"db"
+],
+"Elastik deformatsiya energiyasi": [
+"js"
+],
+"Elektr doimiysi ε₀": [
+"js"
+],
+"Elektr maydon kuchlanganligi": [
+"db",
+"js"
+],
+"Elektr quvvati": [
+"js"
+],
+"Elektr zaryadi va Kulon qonuni": [
+"db"
+],
+"Elektrolitik dissotsiatsiya nazariyasi": [
+"db"
+],
+"Elektromagnit induksiya": [
+"db"
+],
+"Elektromagnit tebranishlar (LC kontur)": [
+"db"
+],
+"Elektromagnit to'lqinlar": [
+"db"
+],
+"Elektron konfiguratsiya": [
+"js"
+],
+"Elektron massasi": [
+"js"
+],
+"Elektronlar (e⁻)": [
+"js"
+],
+"Elektrostatika": [
+"js"
+],
+"Element nomlari va belgilari": [
+"db"
+],
+"Element qidirish": [
+"js"
+],
+"Element qidirish (nomi, belgisi yoki raqami)…": [
+"js"
+],
+"Elementar zarralar va kvarklar": [
+"db"
+],
+"Elementar zaryad": [
+"js"
+],
+"Elementar zaryad e": [
+"js"
+],
+"Elementni bosib «+» ni bosing yoki yozing: H2SO4": [
+"js"
+],
+"Elementni bosing — tafsilotlari ko'rinadi": [
+"js"
+],
+"Email": [
+"tpl"
+],
+"Email (o'zgartirib bo'lmaydi)": [
+"tpl"
+],
+"Email manzil noto'g'ri yozilgan (masalan: ism@gmail.com).": [
+"py"
+],
+"Email manzilingiz": [
+"tpl"
+],
+"Email to'liq emas (masalan: ism@gmail.com)": [
+"js"
+],
+"Email to'liq emas — masalan: <b>ism@gmail.com</b>": [
+"js"
+],
+"Endokrin tizim va gormonlar": [
+"db"
+],
+"Eneolit davri: Zamonbobo va Sarazm yodgorliklari": [
+"db"
+],
+"Energiya (J)": [
+"js"
+],
+"Energiya almashinuvi": [
+"js"
+],
+"Energiya almashinuvi (glyukoza parchalanishi)": [
+"db"
+],
+"Energiya birligi": [
+"js"
+],
+"Energiya piramidasi": [
+"js"
+],
+"Energiyaning saqlanishi": [
+"js"
+],
+"Eng chuqur tahlil — Pro/Ultra": [
+"tpl"
+],
+"Eng qadimgi davlat birlashmalari: Katta Xorazm": [
+"db"
+],
+"Eng to'liq": [
+"tpl"
+],
+"Eng yaxshi vaqt — hozir. Bitta testdan boshlang.": [
+"py"
+],
+"English": [
+"tpl"
+],
+"Ep = k*x^2/2": [
+"js"
+],
+"Ep = kx² / 2": [
+"js"
+],
+"Ep = m*g*h": [
+"js"
+],
+"Ep = mgh": [
+"js"
+],
+"Er": [
+"js"
+],
+"Erbiy": [
+"js"
+],
+"Ergash gapli qo'shma gaplar": [
+"db"
+],
+"Erigan modda (g)": [
+"js"
+],
+"Erigan modda massasi (g)": [
+"js"
+],
+"Erish issiqligi": [
+"js"
+],
+"Erishgan yutuq (cue card)": [
+"py"
+],
+"Eritma hajmi (l)": [
+"js"
+],
+"Eritma konsentratsiyasi": [
+"js"
+],
+"Eritma massasi": [
+"js"
+],
+"Eritma massasi (g)": [
+"js"
+],
+"Eritmalar: eruvchanlik va massa ulush": [
+"db"
+],
+"Erituvchi (g)": [
+"js"
+],
+"Erkak": [
+"tpl"
+],
+"Erkin Vohidov va Abdulla Oripov ijodi": [
+"db"
+],
+"Erkin tushish balandligi": [
+"js"
+],
+"Erkin tushish tezlanishi": [
+"js"
+],
+"Erkin tushish tezligi": [
+"js"
+],
+"Erkin tushish va vertikal otilish": [
+"db"
+],
+"Erkin tushish: balandlik": [
+"js"
+],
+"Es": [
+"js"
+],
+"Eshityapman — gapiring": [
+"js"
+],
+"Eshityapman, davom eting…": [
+"js"
+],
+"Eu": [
+"js"
+],
+"Evakuatsiya va etim bolalarni asrab olish": [
+"db"
+],
+"Evolyutsiya omillari": [
+"js"
+],
+"Evolyutsiya va ekologiya": [
+"js"
+],
+"Evolyutsiyaning harakatlantiruvchi kuchlari": [
+"db"
+],
+"Eynshteyn: massa–energiya": [
+"js"
+],
+"Eynshteyniy": [
+"js"
+],
+"F = B*I*l*sin(alpha)": [
+"js"
+],
+"F = B·I·l·sinα": [
+"js"
+],
+"F = kx": [
+"js"
+],
+"F = ma": [
+"js"
+],
+"F = q*v*B*sin(alpha)": [
+"js"
+],
+"F = q·v·B·sinα": [
+"js"
+],
+"F.I.Sh.:": [
+"tpl"
+],
+"FAQPage": [
+"py"
+],
+"FFLLSSSSYY**CC*WLLLLPPPPHHQQRRRRIIIMTTTTNNKKSSRRVVVVAAAADDEEGGGG": [
+"js"
+],
+"FIK (%)": [
+"js"
+],
+"FREE": [
+"tpl"
+],
+"Fa = rho*g*V": [
+"js"
+],
+"Fa = ρ(suyuq)·g·V": [
+"js"
+],
+"Faktorial": [
+"js"
+],
+"Fan": [
+"py",
+"tpl"
+],
+"Fan bo'yicha qiyinlashtirilgan mock imtihon, milliy sertifikat bahosi (A+ dan C gacha, 100 ballik).": [
+"py"
+],
+"Fan statistikasi": [
+"tpl"
+],
+"Fan tanlash — LongoUZ": [
+"tpl"
+],
+"Fan va darajani o'zgartirish": [
+"tpl"
+],
+"Fan va darajani pastdagi bo'limda tanlang": [
+"jlit"
+],
+"Fan va mavzu bo'yicha batafsil statistika: kuchsiz tomonlaringiz aniqlanadi, natijalaringiz asosida taxminiy imtihon bali hisoblanadi, rivojlanishingiz grafikda ko'rinadi.": [
+"tpl"
+],
+"Fan va mavzu bo'yicha statistika, kuchsiz tomonlar va DTM ball prognozi": [
+"tpl"
+],
+"Fan yoki rejim noto'g'ri.": [
+"py"
+],
+"Fan, rejim yoki mavzu noto'g'ri.": [
+"py"
+],
+"Fanga mos kalkulyator": [
+"js"
+],
+"Fanlar": [
+"py",
+"tpl"
+],
+"Fanlar <small>Qiziqishga qarab va imtihon talablari asosida o'zingizga mos fanni tanlang.</small>": [
+"tpl"
+],
+"Fanlar bo'yicha": [
+"tpl"
+],
+"Fanlar bo'yicha natijalar": [
+"tpl"
+],
+"Fanlar bo'yicha: qaysi sinf mavzulari kerak": [
+"tpl"
+],
+"Fanlar | LongoUz": [
+"py"
+],
+"Fanlarni ko'rish": [
+"tpl"
+],
+"Fanni bosing — darhol boshlaysiz. Keyin istalgan vaqtda profilda almashtirish mumkin.": [
+"tpl"
+],
+"Fanni tanlang": [
+"tpl"
+],
+"Faol o'quvchi": [
+"py"
+],
+"Faqat III daraja — eng murakkab savollar": [
+"js"
+],
+"Faqat bitta so'z bilan javob ber: salom": [
+"py"
+],
+"Faqat javobni yozing (son, kasr yoki ifoda). Vergul va nuqta farqi yo'q.": [
+"js"
+],
+"Faqat xizmatni ko'rsatish uchun: natijalaringizni saqlash, tahlil va ball prognozini hisoblash, shaxsiy o'quv rejasini tuzish, xavfsizlik va sayt sifatini yaxshilash.": [
+"tpl"
+],
+"Fayl tanlang yoki matnni joylashtiring.": [
+"py"
+],
+"Fayl tanlang.": [
+"py"
+],
+"Fazoviy jismlar: hajm va sirt (chizma)": [
+"db"
+],
+"Fe": [
+"js"
+],
+"Fe'l mayllari va zamonlari": [
+"db"
+],
+"Fe'l turkumi va fe'l nisbatlari": [
+"db"
+],
+"Fe'lning vazifa shakllari: harakat nomi, sifatdosh, ravishdosh": [
+"db"
+],
+"Fen": [
+"js"
+],
+"Fenilalanin": [
+"js"
+],
+"Fenotiplar soni (F₂, to'liq dominant.)": [
+"js"
+],
+"Fermentlar va ularning xususiyatlari": [
+"db"
+],
+"Fermiy": [
+"js"
+],
+"Fevral inqilobi va uning Turkistondagi aks-sadosi (1917)": [
+"db"
+],
+"Fi = mu*N": [
+"js"
+],
+"Fikrlash darajasi: Maksimal + ustuvor javob sifati": [
+"tpl"
+],
+"Fikrlash darajasi: Past / Odatiy / Yuqori": [
+"tpl"
+],
+"Fikrlash darajasi: shu jumladan <strong>Maksimal</strong>": [
+"tpl"
+],
+"Fishq = μN": [
+"js"
+],
+"Fitrat, Fayzulla Xo'jayev; «Yosh buxoroliklar» va «Yosh xivaliklar»": [
+"db"
+],
+"Fizik kattaliklar, SI birliklari va o'lchash": [
+"db"
+],
+"Fizika": [
+"js",
+"py",
+"tpl"
+],
+"Fizika formulalari va birliklari": [
+"js"
+],
+"Fl": [
+"js"
+],
+"Flerovyum": [
+"js"
+],
+"Flexbox bilan joylashuv": [
+"py"
+],
+"Flexbox — elementlarni qator yoki ustun shaklida, teng yoki moslashuvchan o'lchamda joylashtirish uchun zamonaviy CSS usuli.": [
+"py"
+],
+"Fm": [
+"js"
+],
+"Foiz": [
+"js"
+],
+"Foiz (%)": [
+"js"
+],
+"Foiz hisoblari.": [
+"js"
+],
+"Foizga kamaytirish": [
+"js"
+],
+"Foizga oshirish": [
+"js"
+],
+"Foizlar va foiz masalalari": [
+"db"
+],
+"Foizlar va nisbatlar": [
+"js"
+],
+"Fokus masofasi (m)": [
+"js"
+],
+"Fonetik hodisalar: eliziya, epenteza, assimilyatsiya": [
+"db"
+],
+"Fonetika, leksika, morfologiya, sintaksis, imlo va tinish belgilari hamda o'zbek mumtoz va zamonaviy adabiyoti — DTM va milliy sertifikat uchun testlar.": [
+"py"
+],
+"Fonetika, orfoepiya, morfologiya, sintaksis, punktuatsiya va rus adabiyoti — DTM va milliy sertifikat testlari.": [
+"py"
+],
+"Formula": [
+"js"
+],
+"Formula bo'sh": [
+"js"
+],
+"Formula: Ca(OH)2, CuSO4·5H2O": [
+"js"
+],
+"Formulada noto'g'ri belgi:": [
+"js"
+],
+"Formulalar": [
+"js"
+],
+"Formulani o'qib bo'lmadi": [
+"js"
+],
+"Formulani qidiring (masalan: tezlik, bosim, F=ma)…": [
+"js"
+],
+"Formulani qidirish": [
+"js"
+],
+"Formulani qidirish…": [
+"js"
+],
+"Formulani tekshiring": [
+"js"
+],
+"Fosfor": [
+"js"
+],
+"Fosfor va fosforli o'g'itlar": [
+"db"
+],
+"Fotoeffekt": [
+"db"
+],
+"Fotoeffekt (Eynshteyn)": [
+"js"
+],
+"Fotoeffektning qizil chegarasi": [
+"js"
+],
+"Foton energiyasi": [
+"js"
+],
+"Foton impulsi": [
+"js"
+],
+"Foton nurlanishi": [
+"js"
+],
+"Foton, Kompton effekti va de Broyl to'lqinlari": [
+"db"
+],
+"Fotosintez": [
+"js"
+],
+"Fotosintez (o'simliklarda)": [
+"db"
+],
+"Fotosintez fazalari (yorug'lik va qorong'ilik)": [
+"db"
+],
+"Foydalanish shartlari": [
+"py",
+"tpl"
+],
+"Foydalanuvchi": [
+"jlit",
+"py"
+],
+"Foydalanuvchi o'chirildi.": [
+"py"
+],
+"Foydalanuvchi topilmadi yoki tarif noto'g'ri.": [
+"py"
+],
+"Foydalanuvchi topilmadi.": [
+"py"
+],
+"Foydali ish (J)": [
+"js"
+],
+"Fr": [
+"js"
+],
+"Fransiy": [
+"js"
+],
+"Frazeologizmlar va maqollar": [
+"db"
+],
+"Free": [
+"py",
+"tpl"
+],
+"Free'ga qaytish": [
+"tpl"
+],
+"Ftor": [
+"js"
+],
+"Funksiya tadqiqi: ekstremum va burilish nuqtasi": [
+"db"
+],
+"Funksiya xossalari: aniqlanish sohasi, juft-toqlik": [
+"db"
+],
+"Funksiyalar: chiziqli va kvadrat funksiya": [
+"db"
+],
+"Future: will / going to / Present Continuous": [
+"db"
+],
+"F·t = Δp = mv − mv₀": [
+"js"
+],
+"F₂ fenotip sinflari 2ⁿ (to'liq dominantlik)": [
+"js"
+],
+"F₂ genotip sinflari 3ⁿ": [
+"js"
+],
+"F₂ zigota kombinatsiyalari 4ⁿ": [
+"js"
+],
+"G (guanin) % (ixtiyoriy)": [
+"js"
+],
+"G'arbiy Qoraxoniylar va Qoraxitoylarning bostirib kirishi": [
+"db"
+],
+"G'arbiy Turk xoqonligi": [
+"db"
+],
+"G'aznaviylar davlati: Alp Tegin va Mahmud G'aznaviy": [
+"db"
+],
+"GEMINI_API_KEY": [
+"py"
+],
+"GEMINI_MODEL": [
+"py"
+],
+"GOOGLE_CLIENT_ID": [
+"py"
+],
+"GOOGLE_CLIENT_ID / GOOGLE_CLIENT_SECRET .env da yo'q.": [
+"py"
+],
+"GOOGLE_CLIENT_SECRET": [
+"py"
+],
+"GOOGLE_ENABLED": [
+"py"
+],
+"GPTBot": [
+"py"
+],
+"Ga": [
+"js"
+],
+"Gadoliniy": [
+"js"
+],
+"Gafniy": [
+"js"
+],
+"Galliy": [
+"js"
+],
+"Galogenlar": [
+"js"
+],
+"Galogenlar va xlor": [
+"db"
+],
+"Gameta turlari 2ⁿ": [
+"js"
+],
+"Gametalar xili": [
+"js"
+],
+"Gap to'ldirish: zamon tanlash (matn)": [
+"db"
+],
+"Gap turlari: maqsad va ohangga ko'ra": [
+"db"
+],
+"Gapini kesish": [
+"tpl"
+],
+"Gapirish tili": [
+"tpl"
+],
+"Gapiryapman...": [
+"js"
+],
+"Garmonik tebranish": [
+"js"
+],
+"Gaz": [
+"js"
+],
+"Gaz bajargan ish": [
+"js"
+],
+"Gaz hajmi (n.sh.)": [
+"js"
+],
+"Gaz qonunlari va molyar hajm": [
+"db"
+],
+"Gazlar aralashmasi va Dalton qonuni": [
+"db"
+],
+"Gazning M (g/mol)": [
+"js"
+],
+"Gazning molyar hajmi (n.sh.)": [
+"js"
+],
+"Gd": [
+"js"
+],
+"Ge": [
+"js"
+],
+"Geliy": [
+"js"
+],
+"Gemini (Google)": [
+"py"
+],
+"Gemini (asosiy AI)": [
+"py"
+],
+"Genetik bog'lanish va ketma-ket o'zgarishlar": [
+"db"
+],
+"Genetik kod": [
+"js"
+],
+"Genetika (Mendel qonunlari)": [
+"js"
+],
+"Genotiplar soni (F₂, n juft gen)": [
+"js"
+],
+"Geometrik optika: qaytish va sinish": [
+"db"
+],
+"Geometrik progressiya: n-had": [
+"js"
+],
+"Geometrik progressiya: yig'indi": [
+"js"
+],
+"Geometrik: n-had": [
+"js"
+],
+"Geometrik: yig'indi (q≠1)": [
+"js"
+],
+"Geometriya": [
+"tpl"
+],
+"German": [
+"js"
+],
+"Geron formulasi": [
+"js"
+],
+"Geron: uchburchak yuzi": [
+"js"
+],
+"Gerund va Infinitive": [
+"db"
+],
+"Geterozigota juft genlar soni (n)": [
+"js"
+],
+"Geterozigotalar soni": [
+"js"
+],
+"Gidrodinamika: uzluksizlik va Bernulli tenglamasi": [
+"db"
+],
+"Gipotenuza": [
+"js"
+],
+"Gis": [
+"js"
+],
+"Gistidin": [
+"js"
+],
+"GitHub": [
+"tpl"
+],
+"Gli": [
+"js"
+],
+"Glikoliz": [
+"js"
+],
+"Glitsin": [
+"js"
+],
+"Gln": [
+"js"
+],
+"Glu": [
+"js"
+],
+"Glutamin": [
+"js"
+],
+"Glutamin kislota": [
+"js"
+],
+"Golmiy": [
+"js"
+],
+"Gomologik a'zolar": [
+"js"
+],
+"Google Client ID yoki Client Secret noto'g'ri (.env ni tekshiring).": [
+"py"
+],
+"Google Cloud Console'dagi 'Authorized redirect URI' ro'yxatida bu sayt manzili yo'q. Admin panelda (Tizim holati) aynan qo'shilishi kerak bo'lgan manzil ko'rsatilgan.": [
+"py"
+],
+"Google Cloud'da 'Authorized redirect URI' ga qo'shing:": [
+"py"
+],
+"Google bilan davom etish": [
+"tpl"
+],
+"Google bilan kirib bo'lmadi. Qayta urinib ko'ring.": [
+"py"
+],
+"Google bilan kirish": [
+"py"
+],
+"Google bilan kirish bekor qilindi yoki Google xato qaytardi. Qayta urinib ko'ring.": [
+"py"
+],
+"Google bilan kirish sozlanmagan (.env da GOOGLE_CLIENT_ID / GOOGLE_CLIENT_SECRET yo'q).": [
+"py"
+],
+"Google hisobidan email olinmadi.": [
+"py"
+],
+"Google hisobingizdagi email tasdiqlanmagan.": [
+"py"
+],
+"Google kodi eskirgan yoki bir marta ishlatilgan. Qaytadan urinib ko'ring.": [
+"py"
+],
+"Google orqali kirish amalga oshmadi. Qaytadan urinib ko'ring.": [
+"tpl"
+],
+"Google orqali kirish bekor qilindi.": [
+"tpl"
+],
+"Google orqali kirish hozircha sozlanmagan.": [
+"tpl"
+],
+"Google orqali kirsam, alohida akkaunt ochiladimi?": [
+"tpl"
+],
+"Google-Extended": [
+"py"
+],
+"Googlebot": [
+"py"
+],
+"Gorizontal otilgan jism uchish masofasi": [
+"js"
+],
+"Gorizontal va burchak ostida otilgan jism": [
+"db"
+],
+"Grafik": [
+"js"
+],
+"Grafik uchun funksiya topilmadi.": [
+"js"
+],
+"Grafik yuklanmoqda…": [
+"js"
+],
+"Grafik:": [
+"js"
+],
+"Grammatika (zamonlar, modal fe'llar, shart gaplar, passive voice), lug'at, reading va CEFR/milliy sertifikat, DTM va IELTS Reading, Writing, Speaking tayyorgarligi.": [
+"py"
+],
+"Gravitatsiya doimiysi": [
+"js"
+],
+"Guk qonuni": [
+"js"
+],
+"Gul va qo'sh urug'lanish": [
+"db"
+],
+"Gurganj mudofaasi va Najmiddin Kubro": [
+"db"
+],
+"Guruhlash": [
+"js"
+],
+"G₁ → S (DNK ikkilanadi) → G₂": [
+"js"
+],
+"H = v₀² sin²α / 2g": [
+"js"
+],
+"HTML veb-sahifaning tuzilishini belgilaydi: sarlavhalar, paragraflar, rasmlar va havolalar — barchasi HTML teglari orqali yoziladi.": [
+"py"
+],
+"HTML — sahifa skeleti": [
+"py"
+],
+"Ha": [
+"jlit"
+],
+"Ha — ro'yxatdan o'tib, har bir mavzu bo'yicha bepul testlarni yechishingiz mumkin. Pro va Ultra tariflarida savollar soni ko'payadi, AI repetitor, blok mock va batafsil tahlil ochiladi.": [
+"tpl"
+],
+"Ha, tuzatish": [
+"js"
+],
+"Ha. Ro'yxatdan o'tib, har bir mavzu bo'yicha bepul testlarni yechish mumkin. Pro (25 000 so'm/oy) va Ultra (40 000 so'm/oy) tariflarida savollar soni ko'payadi, AI repetitor va to'liq blok mock ochiladi.": [
+"py"
+],
+"Hafta": [
+"tpl"
+],
+"Haftalik natija": [
+"tpl"
+],
+"Haftalik progress": [
+"tpl"
+],
+"Haftalik seriya": [
+"py"
+],
+"Hajm": [
+"js"
+],
+"Hajm (l)": [
+"js"
+],
+"Hajm (ml)": [
+"js"
+],
+"Hajm (m³)": [
+"js"
+],
+"Hali Speaking yoki Writing mashqi bajarmagansiz.": [
+"tpl"
+],
+"Hali ma'lumot yo'q": [
+"tpl"
+],
+"Hali test yechilmagan": [
+"jlit"
+],
+"Hali test yechilmagan — birinchi testdan keyin grafik shu yerda paydo bo'ladi.": [
+"js",
+"tpl"
+],
+"Hali test yechilmagan. <a href=\"/dashboard\" style=\"color: var(--accent-green);\">Kabinetga qaytib</a> birinchi testni boshlang.": [
+"tpl"
+],
+"Hali to'ldirish tarixi yo'q.": [
+"tpl"
+],
+"Hali xabar yubormagansiz.": [
+"tpl"
+],
+"Halqali chuvalchanglar": [
+"db"
+],
+"Hamkorlarimiz": [
+"tpl"
+],
+"Hammasi": [
+"tpl"
+],
+"Haqida": [
+"tpl"
+],
+"Haqida | LongoUz": [
+"py"
+],
+"Haqiqiy ildiz yo'q": [
+"js"
+],
+"Haqiqiy imtihonda 40 ta test topshirig'i (100 daqiqa) va 3 ta yozma masala (80 daqiqa) bor; yozma ishda yechim yo'li yozilmasa to'g'ri javob ham 0 ball oladi. Bu mock test qismini avtomatik baholaydi; test qismi Rash modeli bilan baholanadi — bu yerdagi ball taxminiy.": [
+"py"
+],
+"Har 10 mavzudan keyin nazorat testi (xatolar ustida ishlash) — ochiq": [
+"tpl"
+],
+"Har bir LongoUZ sertifikatida QR kod va raqam bor. <a href=\"/verify\">Tekshirish sahifasida</a> raqamni kiriting yoki QR kodni skaner qiling.": [
+"tpl"
+],
+"Har bir fan bo'yicha mavzular — boshidan oxirigacha tartibda, foiz ko'rsatkichi bilan.": [
+"tpl"
+],
+"Har bir fan bo'yicha to'g'rilik foizi": [
+"tpl"
+],
+"Har bir fan sinflar va mavzular bo'yicha tartiblangan, har bir savolda izoh bor. Chizmali va formulali masalalar ham mavjud.": [
+"tpl"
+],
+"Har bir noto'g'ri javobni alohida yozib boring: nima uchun xato qildingiz — bilim yetishmovchiligimi yoki e'tiborsizlikmi? Bu ikkisi butunlay boshqacha yechim talab qiladi.": [
+"py"
+],
+"Har bir savolga qancha vaqt ajratish kerakligini oldindan hisoblab qo'ying: umumiy vaqtni savollar soniga bo'ling va murakkab savollarga ko'proq vaqt qoldiring.": [
+"py"
+],
+"Har bir tarif nimalarni o'z ichiga oladi": [
+"tpl"
+],
+"Har bir to'g'ri javob 2,1 ball": [
+"tpl"
+],
+"Har bir to'g'ri javob 3,1 ball": [
+"tpl"
+],
+"Har biri": [
+"tpl"
+],
+"Har kuni bir qadam.": [
+"js"
+],
+"Har kuni oz-ozdan — katta natija shundan boshlanadi.": [
+"py"
+],
+"Har qatorga bitta funksiya: <code>y = x^2 - 4</code>, <code>y = 2x + 1</code>, <code>y = sin(x)</code>. Oraliq: <code>x: -5..5</code>. Nuqta ustiga barmoq/sichqoncha — koordinata.": [
+"js"
+],
+"Harakat grafiklari (v–t, x–t)": [
+"db"
+],
+"Harakat masalalari": [
+"db"
+],
+"Harakat, ish va aralashma masalalari": [
+"js"
+],
+"Harakatlanuvchi o'tkazgichda EYuK": [
+"js"
+],
+"Harakatlar strategiyasi va Taraqqiyot strategiyasi": [
+"db"
+],
+"Harakatning nisbiyligi (daryo va kema masalalari)": [
+"db"
+],
+"Harbiy kommunizm va NEP davrida O'zbekiston": [
+"db"
+],
+"Hardy–Weinberg": [
+"js"
+],
+"Harorat (K)": [
+"js"
+],
+"Harorat koeffitsiyenti γ": [
+"js"
+],
+"Hasharotlar sinfi": [
+"db"
+],
+"Hazm tizimi va fermentlar": [
+"db"
+],
+"He": [
+"js"
+],
+"Hech narsa topilmadi": [
+"js"
+],
+"Hech narsa topilmadi.": [
+"js"
+],
+"Hello,": [
+"js"
+],
+"Hf": [
+"js"
+],
+"Hg": [
+"js"
+],
+"Hi,": [
+"js"
+],
+"Himoya": [
+"tpl"
+],
+"Hindiston va Xitoyga yurishlar; O'trorda vafot (1405)": [
+"db"
+],
+"Hisob": [
+"js"
+],
+"Hisobga →": [
+"js"
+],
+"Hisobingiz bormi? <a href=\"/login{% if next %}?next={{ next | urlencode }}{% endif %}\">Kirish</a>": [
+"tpl"
+],
+"Hisobingiz yo'qmi? <a href=\"/register{% if next %}?next={{ next | urlencode }}{% endif %}\">Ro'yxatdan o'tish</a>": [
+"tpl"
+],
+"Hisoblab bo'lmadi": [
+"js"
+],
+"Hisoblagich yuklanmadi": [
+"js"
+],
+"Hisoblash": [
+"js"
+],
+"Ho": [
+"js"
+],
+"Hosila": [
+"js"
+],
+"Hosila va differentsial hisoblash qoidalari": [
+"db"
+],
+"Hosilaning geometrik va fizik ma'nosi": [
+"db"
+],
+"Hozir emas": [
+"js"
+],
+"Hozir qayta urinib ko'ring.": [
+"py"
+],
+"Hozircha bildirishnoma yo'q.": [
+"js"
+],
+"Hozircha ma'lumot yetarli emas.": [
+"js"
+],
+"Hozircha xato qilingan savollaringiz yo'q — ajoyib natija!": [
+"py"
+],
+"Hozircha yangilik yo'q. Tez orada qo'shiladi!": [
+"tpl"
+],
+"Hs": [
+"js"
+],
+"Hujayra bo'linishi va organoidlar": [
+"db"
+],
+"Hujayra tuzilishi va mikroskopik kashfiyotlar": [
+"db"
+],
+"Hujayra va bo'linish": [
+"js"
+],
+"Huquqiy": [
+"tpl"
+],
+"Hz": [
+"js"
+],
+"Hz, rad/s": [
+"js"
+],
+"I daraja (oson) — asosiy grammatika va lug'at": [
+"py"
+],
+"I daraja (oson) — faktik ma'lumot va ta'riflar": [
+"py"
+],
+"I daraja (oson) — fonetika, orfografiya asoslari": [
+"py"
+],
+"I daraja (oson) — ta'rif, atamalar, asar muallifi": [
+"py"
+],
+"I daraja (oson) — ta'rif, formula va birliklar": [
+"py"
+],
+"I daraja (oson) — ta'rif, formula va hisoblash": [
+"py"
+],
+"I daraja (oson) — ta'rif, formula, reaksiya mahsulotlari": [
+"py"
+],
+"I qonun (bir xillik)": [
+"js"
+],
+"I: ii · II: IᴬIᴬ, Iᴬi · III: IᴮIᴮ, Iᴮi · IV: IᴬIᴮ": [
+"js"
+],
+"IELTS": [
+"tpl"
+],
+"IELTS Academic uslubidagi savollar — Band 1.0–9.0 baholash.": [
+"py"
+],
+"IELTS Reading: Multiple choice": [
+"db"
+],
+"IELTS Reading: Sentence completion": [
+"db"
+],
+"IELTS Reading: True / False / Not Given": [
+"db"
+],
+"IELTS Speaking": [
+"tpl"
+],
+"IELTS Speaking (examiner)": [
+"tpl"
+],
+"IELTS Speaking Part {{ topic.part }} — savolni tinglang va ovozli yoki yozma javob bering": [
+"tpl"
+],
+"IELTS Speaking — examiner bilan mashq": [
+"js"
+],
+"IELTS Vocabulary: Academic Word List": [
+"db"
+],
+"IELTS Writing": [
+"tpl"
+],
+"IELTS Writing Task 2": [
+"tpl"
+],
+"IELTS Writing: collocations va grafik tili": [
+"db"
+],
+"IELTS rejimi": [
+"py"
+],
+"IELTS'da yuqori ball ol.": [
+"js"
+],
+"IELTS: TRUE / FALSE / NOT GIVEN yoki matndagi so'z(lar)ni yozing. Katta-kichik harf farqi yo'q.": [
+"js"
+],
+"II daraja (o'rta) — grafik, chizma va moslashtirish masalalari": [
+"py"
+],
+"II daraja (o'rta) — morfologiya va sintaksis": [
+"py"
+],
+"II daraja (o'rta) — muvofiqlashtirish, sxemalar, ko'p javobli": [
+"py"
+],
+"II daraja (o'rta) — reaksiya tenglamalari, moslashtirish, ketma-ket o'zgarishlar": [
+"py"
+],
+"II daraja (o'rta) — tahlil, moslashtirish, imlo va punktuatsiya": [
+"py"
+],
+"II daraja (o'rta) — tenglamalar, tengsizliklar, grafik": [
+"py"
+],
+"II daraja (o'rta) — zamonlar, shartli gaplar, o'qish": [
+"py"
+],
+"II qonun (ajralish)": [
+"js"
+],
+"III daraja (qiyin) — genetik, biokimyoviy, ekologik masalalar": [
+"py"
+],
+"III daraja (qiyin) — hisoblash masalalari, aralashma va eritma masalalari": [
+"py"
+],
+"III daraja (qiyin) — murakkab grammatika, inversiya, idioma": [
+"py"
+],
+"III daraja (qiyin) — murakkab hisoblash masalalari": [
+"py"
+],
+"III daraja (qiyin) — murakkab masalalar, trigonometriya, integral": [
+"py"
+],
+"III daraja (qiyin) — murakkab sintaktik va poetik tahlil": [
+"py"
+],
+"III daraja (qiyin) — tinish belgilari, murakkab gaplar, adabiyot": [
+"py"
+],
+"INTEGER DEFAULT 0": [
+"py"
+],
+"INTEGER DEFAULT 10": [
+"py"
+],
+"INTEGER DEFAULT 90": [
+"py"
+],
+"IV Umumturkiston qurultoyi va Turkiston Muxtoriyati (1917)": [
+"db"
+],
+"IX–X asrlarda Movarounnahr iqtisodiyoti, pul islohotlari va hunarmandchilik": [
+"db"
+],
+"IX–XV asrlardagi Sharq Renessansi olimlari": [
+"db"
+],
+"Ichki / tashqi aylana": [
+"js"
+],
+"Ichki burchaklar yig'indisi": [
+"js"
+],
+"Ichki energiya va termodinamikaning birinchi qonuni": [
+"db"
+],
+"Ichki qarshilik (Ω)": [
+"js"
+],
+"Ideal gaz holat tenglamasi": [
+"db"
+],
+"Idiomalar va kollokatsiyalar": [
+"db"
+],
+"Ifoda noto'g'ri: '": [
+"js"
+],
+"Ifoda tugallanmagan": [
+"js"
+],
+"Ifodaning oxirida ortiqcha belgi bor": [
+"js"
+],
+"Ijtimoiy tarmoqlar": [
+"py"
+],
+"Ijtimoiy-iqtisodiy tarix": [
+"py"
+],
+"Ikkala tomonda ham modda bo'lishi kerak": [
+"js"
+],
+"Ikki noma'lumli tizim": [
+"js"
+],
+"Ikki nuqta orasidagi masofa": [
+"js"
+],
+"Ikki xil AI — bir maqsad uchun": [
+"tpl"
+],
+"Ikki xil ixtisoslik fanini tanlang.": [
+"js",
+"py",
+"tpl"
+],
+"Ikkinchi darajali bo'laklar": [
+"db"
+],
+"Ikkinchi darajali tengsizliklar tizimi": [
+"db"
+],
+"Ikkinchi jahon urushi va O'zbekiston iqtisodiyotining harbiy izga solinishi": [
+"db"
+],
+"Ildiz": [
+"js"
+],
+"Ildiz ko'paytmasi": [
+"js"
+],
+"Ildiz tizimi va ildiz zonalari": [
+"db"
+],
+"Ildiz, daraja, kasr va boshqa belgilar": [
+"tpl"
+],
+"Ildizlar": [
+"js"
+],
+"Ile": [
+"js"
+],
+"Ilgari xato qilingan savollaringiz bor": [
+"tpl"
+],
+"Ilgari yechgan Speaking va Writing mashqlaringiz va olgan baholaringiz.": [
+"tpl"
+],
+"Ilk o'rta asrlarda ijtimoiy-siyosiy vaziyat: dehqonlar, kadivlar, chokarlar": [
+"db"
+],
+"Ilk paleolit davri: Selungur va Ko'lbuloq makonlari": [
+"db"
+],
+"Ilk temir davri: ishlab chiqarish kuchlari va ijtimoiy tabaqalanish": [
+"db"
+],
+"Iltimos, barcha bosqichlarni to'g'ri tanlang.": [
+"py"
+],
+"Iltimos, kamida 1 000 so'mlik summa kiriting.": [
+"js"
+],
+"Iltimos, nima xato ekanini yozing.": [
+"js"
+],
+"Iltimos, oynani yopmang va sahifani yangilamang. Bu bir necha soniya oladi.": [
+"tpl"
+],
+"Imkoniyatlar": [
+"tpl"
+],
+"Imlo / yozuv xatosi": [
+"js"
+],
+"Imlo va tinish belgilari": [
+"db"
+],
+"Imlo: bosh harf, qo'shib, ajratib va chiziqcha bilan yozish": [
+"db"
+],
+"Imlo: tutuq belgisi, h–x, o'–g' harflari": [
+"db"
+],
+"Immunitet va emlash": [
+"db"
+],
+"Imomqulixon va Nodir Muhammadxon; Registon ansambli": [
+"db"
+],
+"Import": [
+"py"
+],
+"Impuls": [
+"js"
+],
+"Impuls (kg·m/s)": [
+"js"
+],
+"Impuls va impulsning saqlanish qonuni": [
+"db"
+],
+"Impulsning saqlanishi": [
+"js"
+],
+"Imtihon haqida: ${esc(d.name)} · ${d.total} savol · ${d.time} daqiqa": [
+"js"
+],
+"Imtihon va maxsus mashqlar": [
+"js"
+],
+"Imtihon yo'riqnomasi": [
+"jlit",
+"tpl"
+],
+"Imtihon yo'riqnomasi — LongoUZ": [
+"tpl"
+],
+"Imtihonlar": [
+"tpl"
+],
+"Imtiyoz yo'q, to'plangan real foiz hisobga olinadi": [
+"py"
+],
+"In": [
+"js"
+],
+"Indirect questions va so'z tartibi": [
+"db"
+],
+"Indiy": [
+"js"
+],
+"Induksiya (T)": [
+"js"
+],
+"Induksiya EYuK (Faradey)": [
+"js"
+],
+"Induksiya EYuK (harakatdagi o'tkazgich)": [
+"js"
+],
+"Induktiv qarshilik": [
+"js"
+],
+"Industrializatsiya va beshyillik rejalar": [
+"db"
+],
+"Inert (zotli) gazlar": [
+"js"
+],
+"Infuzoriya-tufelka va kon'yugatsiya": [
+"db"
+],
+"Ingliz tili": [
+"py",
+"tpl"
+],
+"Ingliz tili · Daraja: B2": [
+"tpl"
+],
+"Ingliz tili, matematika, tarix — qaysi fan kerak bo'lsa, o'sha yerdan boshlaysiz.": [
+"tpl"
+],
+"Insho juda qisqa — kamida 20 so'z yozing.": [
+"js",
+"py"
+],
+"Inshoyingiz": [
+"tpl"
+],
+"Inshoyingiz noto'g'ri formatda.": [
+"py"
+],
+"Integral": [
+"js"
+],
+"Integral va aniqlangan integral": [
+"db"
+],
+"Interfaza": [
+"js"
+],
+"Interferensiya maksimumi": [
+"js"
+],
+"Interferensiya, difraksiya va panjara": [
+"db"
+],
+"Internet aloqasi uzildi. Javoblaringiz saqlanib turibdi — internet tiklangach «Qayta yuborish» tugmasini bosing.": [
+"js"
+],
+"Internet aloqasi uzildi. Qayta urinib ko'ring.": [
+"js"
+],
+"Internet aloqasida muammo bo'ldi. Qayta urinib ko'ring.": [
+"js"
+],
+"Internetga ulanishda muammo. Qayta urinib ko'ring.": [
+"js"
+],
+"IntersectionObserver": [
+"js"
+],
+"Intervallar usuli": [
+"db"
+],
+"Inversiya va ta'kid": [
+"db"
+],
+"Ion almashinish reaksiyalari": [
+"db"
+],
+"Iqtisodiy mustamlakachilik: paxta yakkahokimligi": [
+"db"
+],
+"Ir": [
+"js"
+],
+"Iridiy": [
+"js"
+],
+"Irratsional tenglamalar": [
+"db"
+],
+"Ish (J)": [
+"js"
+],
+"Ish va birgalikda ishlash masalalari": [
+"db"
+],
+"Ish va hayot muvozanati": [
+"py"
+],
+"Ish va kasb": [
+"py"
+],
+"Ish, quvvat, energiya": [
+"js"
+],
+"Ish-energiya teoremasi va energiyaning saqlanishi": [
+"db"
+],
+"Ishlamoqda ·": [
+"js"
+],
+"Ishqalanish koeffitsiyenti": [
+"js"
+],
+"Ishqalanish kuchi": [
+"js"
+],
+"Ishqalanish kuchi (N)": [
+"js"
+],
+"Ishqoriy metallar": [
+"js"
+],
+"Ishqoriy, ishqoriy-yer metallar va suv qattiqligi": [
+"db"
+],
+"Ishqoriy-yer metallar": [
+"js"
+],
+"Isitish / sovutish issiqligi": [
+"js"
+],
+"Isitkich T (K)": [
+"js"
+],
+"Ism Familiya": [
+"tpl"
+],
+"Ism bo'sh bo'lmasligi kerak.": [
+"py"
+],
+"Ismingiz": [
+"tpl"
+],
+"Ismingizni kiriting": [
+"tpl"
+],
+"Ismoil Somoniy davri va Balx jangi (900)": [
+"db"
+],
+"Issiqlik (J)": [
+"js"
+],
+"Issiqlik (kJ)": [
+"js"
+],
+"Issiqlik dvigatellari va FIK": [
+"db"
+],
+"Issiqlik mashinasi FIK": [
+"js"
+],
+"Issiqlik miqdori va issiqlik balansi": [
+"db"
+],
+"Issiqlik nurlanishi va Plank gipotezasi": [
+"db"
+],
+"Istalgan vaqt bekor qilish mumkin": [
+"tpl"
+],
+"Istalgan vaqtda asosiy fan yoki qiyinlik darajangizni yangilashingiz mumkin": [
+"tpl"
+],
+"ItemList": [
+"py"
+],
+"Itterbiy": [
+"js"
+],
+"Ittriy": [
+"js"
+],
+"Ixtisoslik fanlarini tanlang": [
+"tpl"
+],
+"Izobarik (Gey-Lyussak)": [
+"js"
+],
+"Izoh": [
+"js"
+],
+"Izoh (yechim) noto'g'ri": [
+"js"
+],
+"Izojarayonlar va gaz qonunlari": [
+"db"
+],
+"Izoleysin": [
+"js"
+],
+"Izomeriya turlari": [
+"db"
+],
+"Izotermik (Boyl–Mariott)": [
+"js"
+],
+"Izoxorik (Sharl)": [
+"js"
+],
+"J/(kg·°C)": [
+"js"
+],
+"JSON matni bo'sh.": [
+"py"
+],
+"JSON noto'g'ri.": [
+"py"
+],
+"Jaloliddin Manguberdi: Parvon, Sind daryosi va so'nggi yillari": [
+"db"
+],
+"Jami": [
+"tpl"
+],
+"Jami 90 savol": [
+"tpl"
+],
+"Jami testlar soni": [
+"tpl"
+],
+"Javob berilgan": [
+"jlit"
+],
+"Javob bo'sh bo'lishi mumkin emas.": [
+"js"
+],
+"Javob bo'sh qaytdi (server logiga qarang).": [
+"py"
+],
+"Javob kaliti diapazondan tashqari": [
+"py"
+],
+"Javobga →": [
+"js"
+],
+"Javobingiz noto'g'ri formatda.": [
+"py"
+],
+"Javobingiz noto'g'ri formatda. Iltimos, faqat savolga oid javob yozing.": [
+"py"
+],
+"Javobingizni shu yerga yozing (yoki yuqoridagi mikrofon tugmasi bilan gapiring)...": [
+"tpl"
+],
+"Javobingizni yozing (ochiq savol)": [
+"js"
+],
+"Javoblar xulosasi": [
+"tpl"
+],
+"Javoblaringiz tahlil qilinmoqda…": [
+"js"
+],
+"Javoblarni ko'rish": [
+"tpl"
+],
+"Javobni o'zingiz yozasiz — haqiqiy imtihondagidek": [
+"js"
+],
+"Javobni qisqa yozing": [
+"js"
+],
+"Javobni qisqa yozing. Katta-kichik harf va apostrof farqi hisobga olinmaydi.": [
+"js"
+],
+"Jiddiy tayyorgarlik uchun · yillikda −{{ _pp.pro.discount }}%": [
+"tpl"
+],
+"Jinsga birikkan irsiylanish": [
+"db"
+],
+"Jism impulsi": [
+"js"
+],
+"Jonli AI o'qituvchi xatolaringizni tushuntiradi, savollaringizga javob beradi va mavzuni bosqichma-bosqich o'rgatadi.": [
+"tpl"
+],
+"Jonli ovozli suhbat": [
+"tpl"
+],
+"Jonli ovozli suhbat — gapiring, men eshitaman": [
+"js"
+],
+"Jonli suhbatni boshlash": [
+"js"
+],
+"Joriy balans": [
+"tpl"
+],
+"Joriy o'rtacha": [
+"tpl"
+],
+"Joriy parol": [
+"tpl"
+],
+"Joriy parol noto'g'ri.": [
+"py"
+],
+"Joriy reja": [
+"tpl"
+],
+"Joriy tarifingiz": [
+"tpl"
+],
+"Joriy tarifingiz va AI suhbat limitidan qancha foydalanganingiz": [
+"tpl"
+],
+"Joriy tarifingiz: <strong>{{ user.plan|upper }}</strong>.": [
+"tpl"
+],
+"Joul–Lens": [
+"js"
+],
+"Joul–Lens qonuni": [
+"js"
+],
+"Joul–Lens qonuni va elektr quvvati": [
+"db"
+],
+"Joylashtirish": [
+"js"
+],
+"Ju": [
+"jlit",
+"py"
+],
+"Juda ko'p noto'g'ri urinish. {0} daqiqadan so'ng qayta urinib ko'ring.": [
+"py"
+],
+"Juda ko'p urinish bo'ldi. 10 daqiqadan so'ng qayta urinib ko'ring yoki «Google bilan davom etish»ni bosing.": [
+"py"
+],
+"Juda qisqa savol": [
+"py"
+],
+"Juft / toq son": [
+"js"
+],
+"KARTA EGASI": [
+"tpl"
+],
+"Kabinet": [
+"tpl"
+],
+"Kabinetdagi \"Balans\" yoki \"Tariflar\" bo'limidan. Savollar bo'lsa — <a href=\"/support\">Yordam</a> bo'limiga yozing, admin javob beradi.": [
+"tpl"
+],
+"Kabinetga qaytish": [
+"js",
+"tpl"
+],
+"Kadmiy": [
+"js"
+],
+"Kaliforniy": [
+"js"
+],
+"Kalit .env faylida sozlanmagan.": [
+"py"
+],
+"Kaliy": [
+"js"
+],
+"Kalkulyator": [
+"js"
+],
+"Kaltaminor va Joytun madaniyatlari": [
+"db"
+],
+"Kaltsiy": [
+"js"
+],
+"Kamchilik haqida qisqa yozing…": [
+"js"
+],
+"Kamida 20 so'z, ingliz tilida yozing. Tayyor bo'lgach \"Baholashga yuborish\" tugmasini bosing.": [
+"tpl"
+],
+"Kanishka I davrida Kushon imperiyasi, buddizm va san'at": [
+"db"
+],
+"Karbon kislotalar": [
+"db"
+],
+"Karno FIK": [
+"js"
+],
+"Karno sikli FIK": [
+"js"
+],
+"Karta": [
+"js",
+"py"
+],
+"Karta egasi": [
+"tpl"
+],
+"Karta raqami": [
+"tpl"
+],
+"Karta raqamini to'liq kiriting (": [
+"js"
+],
+"Karta raqamini to'liq kiriting ({0} ta raqam).": [
+"py"
+],
+"Kasr daraja": [
+"js"
+],
+"Katet a": [
+"js"
+],
+"Katet b": [
+"js"
+],
+"Katta maqsadlar<br>kichik qadamlar bilan!": [
+"tpl"
+],
+"Kattalik": [
+"js"
+],
+"Keling, darsimizga qaytaylik. Qaysi mavzuda yordam kerak?": [
+"py"
+],
+"Kelishik, egalik va son qo'shimchalari": [
+"db"
+],
+"Kengaytirilgan AI repetitor limiti": [
+"tpl"
+],
+"Kesik konus": [
+"js"
+],
+"Kesim yuzasi (m²)": [
+"js"
+],
+"Kesma o'rtasi": [
+"js"
+],
+"Ketma-ket / parallel kondensator": [
+"js"
+],
+"Ketma-ket 3 kun": [
+"py"
+],
+"Ketma-ket 3 oy obuna uzaytirilsa — keyingi oyga chegirma": [
+"tpl"
+],
+"Ketma-ket 7 kun": [
+"py"
+],
+"Ketma-ket faol kunlar": [
+"tpl"
+],
+"Ketma-ket ulash": [
+"js"
+],
+"Ketma-ketliklar va yig'indilar": [
+"db"
+],
+"Keyingi": [
+"tpl"
+],
+"Keyingi savol tanlanmoqda…": [
+"tpl"
+],
+"Keyingi savol yuklanmadi": [
+"js"
+],
+"Keyingisi": [
+"js",
+"tpl"
+],
+"Kimlar uchun: 9–11-sinf o'quvchilari, abituriyentlar, milliy sertifikat va IELTS topshiruvchilar": [
+"py"
+],
+"Kimyo": [
+"js",
+"py",
+"tpl"
+],
+"Kimyoviy bog'lanish turlari": [
+"db"
+],
+"Kimyoviy formulalar, valentlik va massa ulush": [
+"db"
+],
+"Kimyoviy tenglamalarni tenglashtirish": [
+"db"
+],
+"Kinematika": [
+"js"
+],
+"Kinetik energiya": [
+"js"
+],
+"Kinetik energiya (J)": [
+"js"
+],
+"Kinetik energiya teoremasi": [
+"js"
+],
+"Kirish": [
+"tpl"
+],
+"Kirish — LongoUZ": [
+"tpl"
+],
+"Kirish →": [
+"js"
+],
+"Kiriting:": [
+"js"
+],
+"Kirxgof qonunlari va Uitston ko'prigi": [
+"db"
+],
+"Kislorod": [
+"js"
+],
+"Kislorod, havo va yonish": [
+"db"
+],
+"Kislotali (−)": [
+"js"
+],
+"Klapeyron–Mendeleyev": [
+"js"
+],
+"Ko'chirish siyosati va mustamlaka sud tizimi": [
+"db"
+],
+"Ko'chirma va o'zlashtirma gap, nutq uslublari": [
+"db"
+],
+"Ko'chish (m)": [
+"js"
+],
+"Ko'makchi, bog'lovchi va yuklama": [
+"db"
+],
+"Ko'p beriladigan savollar": [
+"tpl"
+],
+"Ko'p hadlar va algebraik identikliklar": [
+"db"
+],
+"Ko'paytma": [
+"js"
+],
+"Ko'paytuvchilarga ajratish": [
+"db"
+],
+"Ko'pburchaklar va ichki burchaklar": [
+"db"
+],
+"Ko'proq mavzu va qiyin savollar →": [
+"js"
+],
+"Ko'rib chiqilmoqda": [
+"jlit"
+],
+"Ko'rinish": [
+"tpl"
+],
+"Ko'rish": [
+"tpl"
+],
+"Ko'rsatkichli": [
+"js"
+],
+"Ko'rsatkichli va logarifmik tenglamalar": [
+"db"
+],
+"Kobalt": [
+"js"
+],
+"Kodonlar": [
+"js"
+],
+"Kodonni tanlang": [
+"js"
+],
+"Kolxozlashtirish, yer-suv islohoti va quloqlashtirish": [
+"db"
+],
+"Kombinatorika": [
+"js"
+],
+"Kombinatorika va ehtimollik": [
+"js"
+],
+"Kombinatorika: faktorial, kombinatsiya, joylashtirma": [
+"db"
+],
+"Kombinatorika: n va k.": [
+"js"
+],
+"Kombinatsiya, Nyuton binomi va masalalar": [
+"db"
+],
+"Komplementar DNK": [
+"js"
+],
+"Komplementarlik": [
+"js"
+],
+"Kondensator energiyasi": [
+"js"
+],
+"Kondensator sig'imi": [
+"js"
+],
+"Kondensatorlar va ularni ulash": [
+"db"
+],
+"Konstitutsiyaning qabul qilinishi (1992)": [
+"db"
+],
+"Konus hajmi": [
+"js"
+],
+"Konus sirti": [
+"js"
+],
+"Koordinatalar tekisligi (chizma)": [
+"db"
+],
+"Koordinatalar va vektorlar": [
+"js"
+],
+"Koordinatali geometriya: to'g'ri chiziq va aylana": [
+"db"
+],
+"Kopernitsiy": [
+"js"
+],
+"Korroziya va himoya": [
+"db"
+],
+"Koshi tengsizligi": [
+"js"
+],
+"Kosinuslar teoremasi": [
+"js"
+],
+"Kr": [
+"js"
+],
+"Kremniy": [
+"js"
+],
+"Kripton": [
+"js"
+],
+"Kristall panjara turlari": [
+"db"
+],
+"Ksenon": [
+"js"
+],
+"Kub": [
+"js"
+],
+"Kublar ayirmasi": [
+"js"
+],
+"Kublar yig'indisi": [
+"js"
+],
+"Kuch (N)": [
+"js"
+],
+"Kuch impulsi": [
+"js"
+],
+"Kuch momenti": [
+"js"
+],
+"Kuch va teng ta'sir etuvchi kuch": [
+"db"
+],
+"Kuchlanganlik (N/C)": [
+"js"
+],
+"Kuchlanish (V)": [
+"js"
+],
+"Kuchlanish (potensiallar farqi)": [
+"js"
+],
+"Kuchli mavzular": [
+"tpl"
+],
+"Kuchli tomonlar:": [
+"js"
+],
+"Kuchsiz mavzular": [
+"tpl"
+],
+"Kulon doimiysi k": [
+"js"
+],
+"Kulon qonuni": [
+"js"
+],
+"Kumush": [
+"js"
+],
+"Kunduzgi": [
+"tpl"
+],
+"Kunduzgi / tungi rejim": [
+"tpl"
+],
+"Kunduzgi/tungi rejim": [
+"tpl"
+],
+"Kunlik maqsad": [
+"tpl"
+],
+"Kunlik maqsad: <b id=\"pf-goal-val\">{{ user.daily_goal or 10 }}</b> ta savol": [
+"tpl"
+],
+"Kushon imperiyasining tashkil topishi: Kujula Kadfiz va Vima Kadfiz": [
+"db"
+],
+"Kutilmagan belgi:": [
+"js"
+],
+"Kvadrat funksiya: uch, diskriminant, parametr": [
+"db"
+],
+"Kvadrat ildiz va haqiqiy sonlar": [
+"db"
+],
+"Kvadrat tenglama": [
+"js"
+],
+"Kvadrat tenglama ax²+bx+c=0": [
+"js"
+],
+"Kvadrat tenglama nima? Qisqa.": [
+"py"
+],
+"Kvadrat tenglama va diskriminant": [
+"db"
+],
+"Kvadratlar ayirmasi": [
+"js"
+],
+"Kvadratlar yig'indisi": [
+"js"
+],
+"Kvant va atom fizikasi": [
+"js"
+],
+"Kyuriy": [
+"js"
+],
+"L = v₀² sin2α / g": [
+"js"
+],
+"LLM ma'lumoti": [
+"tpl"
+],
+"LONGOUZ TA'LIM PLATFORMASI": [
+"tpl"
+],
+"LONGOUZ · {{ subject_name|upper }} · {{ (user.certificate_type or 'dtm')|upper }}": [
+"tpl"
+],
+"LUNAMUNACERT01": [
+"tpl"
+],
+"LUNAMUNADTM01": [
+"tpl"
+],
+"LU{{ cert.verification_id }}": [
+"tpl"
+],
+"LZ00000001": [
+"tpl"
+],
+"LZ00000002": [
+"tpl"
+],
+"LZQuiz": [
+"js"
+],
+"La": [
+"js"
+],
+"Lantan": [
+"js"
+],
+"Lantanoidlar": [
+"js"
+],
+"Leksika qatlamlari: o'z va o'zlashgan so'zlar": [
+"db"
+],
+"Ley": [
+"js"
+],
+"Leysin": [
+"js"
+],
+"Li": [
+"js"
+],
+"Limit asoslari va ajoyib limitlar": [
+"db"
+],
+"Limit tugadi": [
+"js"
+],
+"Linzaning optik kuchi": [
+"js"
+],
+"ListItem": [
+"py"
+],
+"Litiy": [
+"js"
+],
+"Livermoriy": [
+"js"
+],
+"Liz": [
+"js"
+],
+"Lizin": [
+"js"
+],
+"Location": [
+"py"
+],
+"Logarifm": [
+"js"
+],
+"Logarifm va ko'rsatkichli funksiyalar": [
+"db"
+],
+"Logarifmik": [
+"js"
+],
+"Logarifmik tengsizliklar": [
+"db"
+],
+"Login yoki parol noto'g'ri.": [
+"py"
+],
+"Longo": [
+"py"
+],
+"Longo UZ": [
+"py"
+],
+"Longo<b>UZ</b>": [
+"tpl"
+],
+"LongoAI o'ylamoqda": [
+"js"
+],
+"LongoAI o'ylamoqda...": [
+"js"
+],
+"LongoUZ": [
+"py",
+"tpl"
+],
+"LongoUZ (keyingi o'rinlarda — «Platforma») DTM test sinovlari, milliy sertifikat va IELTS imtihonlariga tayyorlanish uchun onlayn xizmat. Ro'yxatdan o'tish yoki Platformadan foydalanish orqali siz ushbu shartlarga rozilik bildirasiz.": [
+"tpl"
+],
+"LongoUZ <span id=\"pm-plan-name\">Pro</span> – sizning til va fanlardan tayyorlanishingiz uchun eng yaxshi tanlov.": [
+"tpl"
+],
+"LongoUZ balansi — hisobingizni to'ldiring.": [
+"tpl"
+],
+"LongoUZ bazasi": [
+"py"
+],
+"LongoUZ bepulmi?": [
+"tpl"
+],
+"LongoUZ foydalanuvchisi": [
+"py"
+],
+"LongoUZ ga <span>xush kelibsiz!</span>": [
+"tpl"
+],
+"LongoUZ haqida": [
+"tpl"
+],
+"LongoUZ javobi:": [
+"tpl"
+],
+"LongoUZ platformasida ro'yxatdan o'ting va o'rganishni boshlang.": [
+"tpl"
+],
+"LongoUZ platformasiga kiring va o'rganishni davom ettiring.": [
+"tpl"
+],
+"LongoUZ platformasiga xush kelibsiz!": [
+"py"
+],
+"LongoUZ platformasiga xush kelibsiz! O'rganishni hoziroq boshlang.": [
+"py"
+],
+"LongoUZ profili — statistika va natijalar.": [
+"tpl"
+],
+"LongoUZ raqamlarda": [
+"tpl"
+],
+"LongoUZ sertifikatini tekshirish.": [
+"tpl"
+],
+"LongoUZ shaxsiy kabineti — natijalar, reja, reyting va yutuqlar.": [
+"tpl"
+],
+"LongoUZ yangiliklari, e'lonlari va aksiyalari.": [
+"tpl"
+],
+"LongoUZ — AI repetitor bilan jonli suhbat.": [
+"tpl"
+],
+"LongoUZ — IELTS Speaking mashqi, mavzu tanlash.": [
+"tpl"
+],
+"LongoUZ — IELTS Speaking mashqi.": [
+"tpl"
+],
+"LongoUZ — IELTS Writing mashqi, mavzu tanlash.": [
+"tpl"
+],
+"LongoUZ — IELTS Writing mashqi.": [
+"tpl"
+],
+"LongoUZ — Speaking va Writing tarixi.": [
+"tpl"
+],
+"LongoUZ — bosh sahifa": [
+"tpl"
+],
+"LongoUZ — kabinet": [
+"tpl"
+],
+"LongoUZ — tarifni o'zgartirish.": [
+"tpl"
+],
+"LongoUZ — test rejimini tanlang.": [
+"tpl"
+],
+"LongoUZ — test yechish.": [
+"tpl"
+],
+"LongoUZ — yordam va aloqa.": [
+"tpl"
+],
+"LongoUZ'dagi yangi imkoniyatlar, savollar, aksiyalar va muhim e'lonlar.": [
+"tpl"
+],
+"LongoUz": [
+"py"
+],
+"LongoUz bepulmi?": [
+"py"
+],
+"LongoUz fanlari": [
+"py"
+],
+"LongoUz haqida": [
+"tpl"
+],
+"LongoUz nima, kimlar uchun, qanday ishlaydi: mavzuli testlar, DTM blok mock (189 ball), AI repetitor, IELTS, tariflar va savol-javoblar.": [
+"py"
+],
+"LongoUz nima?": [
+"py"
+],
+"LongoUz — DTM 2026 test sinovlari, milliy sertifikat va IELTS imtihonlariga onlayn tayyorlanish platformasi. 8 ta fan bo'yicha minglab test savollari, AI repetitor va DTM blok mock bor.": [
+"py"
+],
+"LongoUz — DTM 2026, milliy sertifikat va IELTS'ga sun'iy intellekt bilan bepul tayyorlanish platformasi: 8 fan, minglab izohli test savollari, DTM blok mock (189 ball), AI repetitor.": [
+"py"
+],
+"LongoUz — DTM, milliy sertifikat va IELTS'ga sun'iy intellekt bilan tayyorgarlik": [
+"tpl"
+],
+"LongoUz — O'zbekistondagi o'quvchilar va abituriyentlar uchun onlayn ta'lim platformasi. Bu yerda 8 ta fan bo'yicha <b>{{ \"{:,}\".format(q_total).replace(\",\", \" \") }}</b> dan ortiq test savoli, {{ t_total }} ta mavzu, DTM blok mock va AI repetitor bor. Ro'yxatdan o'tish va asosiy testlar bepul.": [
+"tpl"
+],
+"LongoUz'da 8 ta fan bo'yicha <b>{{ \"{:,}\".format(q_total).replace(\",\", \" \") }}</b> dan ortiq test savoli va <b>{{ t_total }}</b> ta mavzu bor. Savollar 5–11-sinf darsliklari va DTM, milliy sertifikat dasturi asosida tuzilgan, har birida izoh bor. Xatolaringizni sun'iy intellekt repetitor tushuntirib beradi.": [
+"tpl"
+],
+"Lorens kuchi": [
+"js"
+],
+"Lotin/kirill aralash so'z": [
+"py"
+],
+"Lourensiy": [
+"js"
+],
+"Lr": [
+"js"
+],
+"Lu": [
+"js"
+],
+"Lug'at: ekologiya": [
+"db"
+],
+"Lug'at: ish va iqtisod": [
+"db"
+],
+"Lug'at: oila va kundalik hayot": [
+"db"
+],
+"Lug'at: salomatlik va tana": [
+"db"
+],
+"Lug'at: sayohat va transport": [
+"db"
+],
+"Lug'at: ta'lim va kasblar": [
+"db"
+],
+"Lug'at: tabiat va hayvonlar": [
+"db"
+],
+"Lug'at: texnologiya": [
+"db"
+],
+"Lv": [
+"js"
+],
+"Lys": [
+"js"
+],
+"Lyutetsiy": [
+"js"
+],
+"M (g/mol)": [
+"js"
+],
+"M ni qo'yish": [
+"js"
+],
+"M ni yuqoridan oling; massa, mol yoki hajm (n.sh.) dan birini kiriting.": [
+"js"
+],
+"M(${pretty}) = ${String(Math.round(m.M * 1000) / 1000).replace(\".\", \",\")} g/mol": [
+"js"
+],
+"MKT asosiy tenglamasi": [
+"js"
+],
+"MKT asosiy tenglamasi va temperatura": [
+"db"
+],
+"MKT asoslari, mol va Avogadro doimiysi": [
+"db"
+],
+"Ma'lumot yo'q (0 deb olindi):": [
+"js"
+],
+"Ma'lumotlar bazasi": [
+"py"
+],
+"Ma'lumotlarim": [
+"tpl"
+],
+"Ma'lumotlarimni yuklab olish": [
+"tpl"
+],
+"Ma'lumotlaringizni ko'rish, tuzatish yoki akkauntni o'chirishni so'rash uchun <a href=\"/support\">Yordam</a> bo'limiga yozing.": [
+"tpl"
+],
+"Ma'lumotlarni yuklab bo'lmadi. Sahifani yangilang.": [
+"tpl"
+],
+"Ma'lumotni yuklab bo'lmadi.": [
+"js"
+],
+"Ma'no ko'chishi: metafora, metonimiya, sinekdoxa": [
+"db"
+],
+"Madaniyat va me'morchilik": [
+"js"
+],
+"Maestro": [
+"py"
+],
+"Magnetizm": [
+"js"
+],
+"Magnit doimiysi μ₀": [
+"js"
+],
+"Magnit maydon energiyasi": [
+"js"
+],
+"Magnit maydon: Amper va Lorens kuchlari": [
+"db"
+],
+"Magnit oqimi": [
+"js"
+],
+"Magniy": [
+"js"
+],
+"Mahmudxo'ja Behbudiy va «Padarkush»": [
+"db"
+],
+"Majburiy blok": [
+"py"
+],
+"Majburiy fanlar (ona tili, matematika, O'zbekiston tarixi) avtomatik qo'shiladi.": [
+"tpl"
+],
+"Majburiy: ona tili, matematika, O'zbekiston tarixi": [
+"tpl"
+],
+"Make / do va boshqa kollokatsiyalar": [
+"db"
+],
+"Maks. ball": [
+"tpl"
+],
+"Maksimal": [
+"tpl"
+],
+"Maksimal ball (imtihonsiz 100% — 93.0 ball)": [
+"py"
+],
+"Maksimal imkoniyatlar · yillikda −{{ _pp.ultra.discount }}%": [
+"tpl"
+],
+"Maksimal rejim faqat Pro/Ultra tarifida ochiladi.": [
+"js"
+],
+"Maksimal xom ball 68. Haqiqiy imtihonda xom ball respublika natijalari asosida IRT (Rash) modeli bilan 100 ballik shkalaga o'tkaziladi; bu yerda ball xom ballning 100 ballik proporsional ko'rinishi (taxminiy).": [
+"py"
+],
+"Maksimal {{ max_ball|int }} ball": [
+"tpl"
+],
+"Maktab massalari (Cl=35,5; Cu=64; yaxlitlangan)": [
+"js"
+],
+"Mamlakatlar madaniyati va me'morchiligi": [
+"py"
+],
+"Manfiy va nol daraja": [
+"js"
+],
+"Maqsad": [
+"tpl"
+],
+"Maqsadga erishdingiz!": [
+"js"
+],
+"Maqsadlarni saqlash": [
+"tpl"
+],
+"Maqsadli natija": [
+"tpl"
+],
+"Maqsadli o'rtacha natija (10–100 %):": [
+"js"
+],
+"Maqsadli o'rtacha natija: <b id=\"pf-target-val\">{{ user.target_percent or 90 }}</b>%": [
+"tpl"
+],
+"Maqsadni o'zgartirish": [
+"tpl"
+],
+"Maqsud Shayxzoda: «Mirzo Ulug'bek» fojiasi": [
+"db"
+],
+"Marganets": [
+"js"
+],
+"Markazga intilma tezlanish": [
+"js"
+],
+"Mas'udbek islohotlari va Mahmud Torobiy qo'zg'oloni (1238)": [
+"db"
+],
+"Masalan 08/28": [
+"tpl"
+],
+"Masalan: 12 yoki 3/4 yoki √2": [
+"js"
+],
+"Masalan: 1370 yoki Amir Temur": [
+"js"
+],
+"Masalan: 2,5 yoki 3·10⁸": [
+"js"
+],
+"Masalan: 22,4 yoki H₂SO₄": [
+"js"
+],
+"Masalan: 25 yoki Aa": [
+"js"
+],
+"Masalan: ko'chma yoki sifatdosh": [
+"js"
+],
+"Masalan: went yoki kidney": [
+"js"
+],
+"Mashhur": [
+"tpl"
+],
+"Masofa": [
+"js"
+],
+"Masofa (m)": [
+"js"
+],
+"Massa (g)": [
+"js"
+],
+"Massa (kg)": [
+"js"
+],
+"Massa defekti": [
+"js"
+],
+"Massa ulushi (%)": [
+"js"
+],
+"Massa va energiya": [
+"js"
+],
+"Massaning saqlanish qonuni va reaksiya turlari": [
+"db"
+],
+"Mastercard": [
+"py"
+],
+"Matematik belgilar": [
+"tpl"
+],
+"Matematik belgilar (ildiz, daraja, kasr)": [
+"tpl"
+],
+"Matematik mayatnik davri": [
+"js"
+],
+"Matematika": [
+"js",
+"py",
+"tpl"
+],
+"Matematika formulalar varag'i (test paytida)": [
+"tpl"
+],
+"Matematika formulalari": [
+"js"
+],
+"Matematika · 93.0 / 93.0 ball": [
+"tpl"
+],
+"Matematikani tushun.": [
+"js"
+],
+"Matn va uning bog'lanish vositalari": [
+"db"
+],
+"Matritsa (kodlovchi bo'lmagan) DNK zanjirini kiriting (A, T, G, C).": [
+"js"
+],
+"Mavzu (ixtiyoriy)": [
+"tpl"
+],
+"Mavzu bo'yicha amaliyot va 5-mavzulik aralash testlar": [
+"tpl"
+],
+"Mavzu bo'yicha kamida 5 ta savol ishlang — kuchsiz tomonlar shu yerda chiqadi.": [
+"js"
+],
+"Mavzu bo'yicha tayyorlaning — DTM/sertifikatda ko'p uchraydigan mavzular ketma-ket tartibda.": [
+"tpl"
+],
+"Mavzu topilmadi.": [
+"py"
+],
+"Mavzuda {{ plan_limits.pro.topic_question_count }} tagacha savol, ochiq (yozma javobli) savollar": [
+"tpl"
+],
+"Mavzuda {{ plan_limits.ultra.topic_question_count }} tagacha savol: eng qiyin va qo'shimcha savollar": [
+"tpl"
+],
+"Mavzular bo'yicha mashq": [
+"js"
+],
+"Mavzular yuklanmoqda…": [
+"tpl"
+],
+"Mavzulardan o'ting": [
+"tpl"
+],
+"Mavzularni yuklab bo'lmadi. Sahifani yangilang.": [
+"js"
+],
+"Mavzuli testlar": [
+"tpl"
+],
+"Mavzuni bosqichma-bosqich tushuntiradi, misollar va testlar bilan mustahkamlaydi.": [
+"tpl"
+],
+"Mavzuni tanlang — insho ingliz tilida yoziladi, natija o'zbek tilida baholanadi.": [
+"tpl"
+],
+"Mavzuni tanlang — ketma-ket ishlang": [
+"js"
+],
+"Mavzuni tanlang — savollar ingliz tilida o'qiladi, javobingiz yakunda o'zbek tilida baholanadi.": [
+"tpl"
+],
+"Mavzuni tushunish yodlashdan kuchliroq.": [
+"py"
+],
+"Mavzusiz": [
+"py"
+],
+"Mavzusiz test": [
+"py"
+],
+"Mavzusiz test (xatolaringiz)": [
+"py"
+],
+"Maxfiylik": [
+"tpl"
+],
+"Maxfiylik siyosati": [
+"py",
+"tpl"
+],
+"Maxsus nisbiylik nazariyasi": [
+"db"
+],
+"Maxsus qiymatlar": [
+"js"
+],
+"Maxsus taklif": [
+"tpl"
+],
+"Maydon potensiali": [
+"js"
+],
+"Mc": [
+"js"
+],
+"Md": [
+"js"
+],
+"MeV": [
+"js"
+],
+"Men \"": [
+"js"
+],
+"Mendel": [
+"js"
+],
+"Mendel qonunlari (n juft mustaqil gen, to'liq dominantlik).": [
+"js"
+],
+"Mendel qonunlari va chatishtirish masalalari": [
+"db"
+],
+"Mendeleviy": [
+"js"
+],
+"Mendeleyev": [
+"js"
+],
+"Mendeleyev davriy jadvali": [
+"js"
+],
+"Mendeleyev jadvali": [
+"js"
+],
+"Mendeleyev–Klapeyron": [
+"js"
+],
+"Mendeleyev–Klapeyron (kPa, l)": [
+"js"
+],
+"Menyu": [
+"js"
+],
+"Met": [
+"js"
+],
+"Meta-ExternalAgent": [
+"py"
+],
+"Metallarning faollik qatori": [
+"db"
+],
+"Metallarning umumiy xossalari va metallurgiya": [
+"db"
+],
+"Metionin (START)": [
+"js"
+],
+"Meva va urug'lar": [
+"db"
+],
+"Mexanik harakat: yo'l va ko'chish": [
+"db"
+],
+"Mexanik ish": [
+"js"
+],
+"Mexanik ish, quvvat va energiya": [
+"db"
+],
+"Mexanik tebranishlar va to'lqinlar": [
+"db"
+],
+"Mexanika, molekulyar fizika, termodinamika, elektr va magnetizm, optika, atom va yadro fizikasi — formulali va chizmali DTM va sertifikat masalalari.": [
+"py"
+],
+"Meyoz": [
+"js"
+],
+"Meytneriy": [
+"js"
+],
+"Mezolit davri: kamon va o'qning ixtiro qilinishi": [
+"db"
+],
+"Mezozoy va Kaynozoy": [
+"db"
+],
+"Mg": [
+"js"
+],
+"Mikrofon faqat HTTPS yoki localhost orqali ishlaydi. Telefonda ishlatish uchun saytni HTTPS bilan oching (README_ADMIN.md → HTTPS) — hozircha savolni yozishingiz mumkin.": [
+"js"
+],
+"Mikrofon ishlamasa, bu yerga yozing…": [
+"tpl"
+],
+"Mikrofon o'chiq": [
+"js"
+],
+"Mikrofon o'chiq — yozing yoki yoqing": [
+"js"
+],
+"Mikrofon topilmadi. Qurilmangizda mikrofon ulanganini tekshiring.": [
+"js"
+],
+"Mikrofon uchun sahifani HTTPS orqali oching (https://…:6600).": [
+"js"
+],
+"Mikrofon yoqiq": [
+"js",
+"tpl"
+],
+"Mikrofonda xatolik:": [
+"js"
+],
+"Mikrofondan gapiring": [
+"tpl"
+],
+"Mikrofonga ruxsat berilmadi.": [
+"js"
+],
+"Mikrofonga ruxsat berilmadi. Brauzer manzil qatoridagi qulf belgisidan ruxsat bering yoki pastga yozing.": [
+"js"
+],
+"Mikrofonga ruxsat berilmagan. Brauzer manzil satridagi qulf belgisidan mikrofonga ruxsat bering va qayta urining.": [
+"js"
+],
+"Mikrofonni ishga tushirib bo'lmadi:": [
+"js"
+],
+"Milliy ozodlik harakati va qo'rboshilar: Madaminbek, Shermuhammadbek": [
+"db"
+],
+"Milliy sertifikat": [
+"py",
+"tpl"
+],
+"Milliy sertifikat (UZBMB): 45 ta savol, 90 daqiqa, 100 ball — siyosiy tarix 29, ijtimoiy-iqtisodiy 7, moslashtirish 3, madaniyat va me'morchilik 6 ta. Daraja: A+ (70+), A, B+, B, C+, C (46+).": [
+"py"
+],
+"Milliy sertifikat (UzBMB, 2025/26): 40 ta test — №1–32 yopiq, №33–35 moslashtirish, №36–40 qisqa ochiq javob, 100 daqiqa (+ haqiqiy imtihonda 3 ta yozma masala). Daraja: A+ (70+), A, B+, B, C+, C (46+).": [
+"py"
+],
+"Milliy sertifikat darajalari va imtiyozi": [
+"js"
+],
+"Milliy sertifikat — Biologiya": [
+"py"
+],
+"Milliy sertifikat — Fizika": [
+"py"
+],
+"Milliy sertifikat — Kimyo": [
+"py"
+],
+"Milliy sertifikat — Matematika": [
+"py"
+],
+"Milliy sertifikat — Ona tili va adabiyot": [
+"py"
+],
+"Milliy sertifikat — Rus tili": [
+"py"
+],
+"Milliy sertifikat — Tarix": [
+"py"
+],
+"Milliy sertifikatga ega abituriyentga (A+, A, B+, B, C+, C — daraja qat'iy nazar) majburiy blokdagi 10 ta tarix savoli uchun to'liq 11 ball avtomatik beriladi.": [
+"py"
+],
+"Milliy ziyolilarning yo'q qilinishi: Cho'lpon, Qodiriy, Fitrat": [
+"db"
+],
+"Mineral o'g'itlar": [
+"db"
+],
+"Mineral oziqlanish va ildiz so'rishi": [
+"db"
+],
+"Minglab": [
+"jlit",
+"py"
+],
+"Minimal ball": [
+"tpl"
+],
+"Mir": [
+"py"
+],
+"Mirzo Ulug'bek va uning akademiyasi": [
+"db"
+],
+"Mis": [
+"js"
+],
+"Mishyak": [
+"js"
+],
+"Mitoxondriya vazifasi": [
+"js"
+],
+"Mitoz": [
+"js"
+],
+"Mitoz fazalari": [
+"js"
+],
+"Mitoz va meyoz bosqichlari": [
+"db"
+],
+"Mn": [
+"js"
+],
+"Mo": [
+"js"
+],
+"Mo'g'ul qabilalarining birlashishi va Chingizxon imperiyasi": [
+"db"
+],
+"Mo'g'ullar imperiyasining parchalanishi va Chig'atoy ulusi": [
+"db"
+],
+"Mock": [
+"py"
+],
+"Mock savollari topilmadi.": [
+"py"
+],
+"Mock testlar": [
+"js"
+],
+"Mock topilmadi.": [
+"py"
+],
+"MockTest": [
+"py"
+],
+"MockTest | None": [
+"py"
+],
+"Modal fe'llar": [
+"db"
+],
+"Modal, undov va taqlid so'zlar": [
+"db"
+],
+"Modda miqdori": [
+"js"
+],
+"Modda miqdori (massa orqali)": [
+"js"
+],
+"Modda miqdori (mol)": [
+"js"
+],
+"Modda miqdori hisobi": [
+"js"
+],
+"Moddaning tuzilishi, diffuziya va zichlik": [
+"db"
+],
+"Modulli tenglama": [
+"js"
+],
+"Modulli tenglama va tengsizliklar": [
+"db"
+],
+"Mol, molyar massa va molyar hajm": [
+"db"
+],
+"Molekula o'rtacha kinetik energiyasi": [
+"js"
+],
+"Molekulalar soni": [
+"js"
+],
+"Molekulyar biologiya": [
+"js"
+],
+"Molekulyar biologiya masalalari va formulalar": [
+"db"
+],
+"Molekulyar massa (≈345 × n)": [
+"js"
+],
+"Molekulyar-kinetik nazariya": [
+"js"
+],
+"Molibden": [
+"js"
+],
+"Mollyuskalar tipi": [
+"db"
+],
+"Molyar konsentratsiya": [
+"js"
+],
+"Molyar konsentratsiya, mol qism va kristallogidratlar": [
+"db"
+],
+"Molyar massa": [
+"js"
+],
+"Molyar massa (g/mol)": [
+"js"
+],
+"Molyar massa hisoblagich": [
+"js"
+],
+"Morfemika va so'z yasalishi": [
+"db"
+],
+"Moskoviy": [
+"js"
+],
+"Moslashtirish": [
+"py"
+],
+"Moslashtirish (+2)": [
+"py"
+],
+"Moslashtirish (№33–35)": [
+"py"
+],
+"Moslashtirishning har biri (xom ball)": [
+"py"
+],
+"Moslashuvchan (adaptiv) testlar": [
+"tpl"
+],
+"Moxlar, qirqbo'g'imlar va paporotniklar": [
+"db"
+],
+"Mr / M": [
+"js"
+],
+"Mt": [
+"js"
+],
+"Muammoingizni yoki savolingizni shu yerga yozing...": [
+"tpl"
+],
+"Mug' tog'i arxivi va Divashtich boshchiligidagi So'g'd harakati": [
+"db"
+],
+"Muhammad Shayboniyxon yurishlari: Saripul (1501) va Marv (1510) janglari": [
+"db"
+],
+"Mukammal": [
+"py"
+],
+"Munavvarqori Abdurashidxonov va «Turon» jamiyati": [
+"db"
+],
+"Muqanna qo'zg'oloni va «Oq kiyimlilar»": [
+"db"
+],
+"Murakkab efirlar, yog'lar va sovun": [
+"db"
+],
+"Murakkab foiz": [
+"js"
+],
+"Murakkab funksiya": [
+"js"
+],
+"Murakkab issiqlik balansi masalalari": [
+"db"
+],
+"Murakkab kombinatsion va analitik masalalar": [
+"db"
+],
+"Murakkablik darajasi": [
+"tpl"
+],
+"Mustamlaka ma'muriyati tuzilishi": [
+"db"
+],
+"Mustaqil hodisalar": [
+"js"
+],
+"Mustaqillik yillarida iqtisodiy modellar": [
+"db"
+],
+"Mustaqillikka intilish: Islom Karimov (1989)": [
+"db"
+],
+"Mutatsiya va modifikatsiya": [
+"db"
+],
+"Mutaxassislik bloki": [
+"py"
+],
+"Muvaffaqiyat — har kuni takrorlanadigan kichik ishlar yig'indisi.": [
+"py"
+],
+"Muvaffaqiyatli yakunlagan testlaringiz uchun berilgan rasmiy sertifikatlar": [
+"tpl"
+],
+"Muvaqqat hukumat va Sho'rolar: ikki hokimiyatchilik": [
+"db"
+],
+"Muvozanat sharti": [
+"js"
+],
+"Muxtoriyat hukumati tarkibi va uning tugatilishi (1918)": [
+"db"
+],
+"Mz": [
+"js"
+],
+"N (zarracha)": [
+"js"
+],
+"Na": [
+"js"
+],
+"Nafas olish (aerob)": [
+"js"
+],
+"Nafas tizimi va gaz almashinuvi": [
+"db"
+],
+"Namunani ko'rish": [
+"tpl"
+],
+"Natija": [
+"js",
+"tpl"
+],
+"Natijalar statistikasi, zaif mavzular va QR kod bilan tekshiriladigan sertifikatlar.": [
+"tpl"
+],
+"Natijani saqlab bo'lmadi.": [
+"js"
+],
+"Natijani saqlashda xatolik": [
+"js"
+],
+"Natriy": [
+"js"
+],
+"Natural sonlar yig'indisi": [
+"js"
+],
+"Navbat sizda — gapiring": [
+"js"
+],
+"Nazariy massa (g)": [
+"js"
+],
+"Nazorat": [
+"py"
+],
+"Nazorat testi: xatolar ustida ishlash": [
+"py"
+],
+"Nb": [
+"js"
+],
+"Nd": [
+"js"
+],
+"Ne": [
+"js"
+],
+"Necha foiz ekanini topish": [
+"js"
+],
+"Neft va tabiiy gaz": [
+"db"
+],
+"Nega mening javobim xato ekanini va to'g'ri javobga qanday kelish kerakligini tushuntirib bering.": [
+"js"
+],
+"Nega xato qildim — AI'dan so'rash": [
+"tpl"
+],
+"Neodim": [
+"js"
+],
+"Neolit davri: neolit inqilobi, dehqonchilik va chorvachilikka o'tish": [
+"db"
+],
+"Neon": [
+"js"
+],
+"Neptuniy": [
+"js"
+],
+"Neyron, sinaps va refleks yoyi": [
+"db"
+],
+"Neytronlar (n⁰)": [
+"js"
+],
+"Nh": [
+"js"
+],
+"Ni": [
+"js"
+],
+"Nihoniy": [
+"js"
+],
+"Nikel": [
+"js"
+],
+"Nima": [
+"js"
+],
+"Nima uchun LongoUZ?": [
+"tpl"
+],
+"Nima uchun ishlatiladi": [
+"tpl"
+],
+"Nima xato?": [
+"js"
+],
+"Nimani topamiz?": [
+"js"
+],
+"Niobiy": [
+"js"
+],
+"Nisbat, proporsiya va foiz masalalari": [
+"db"
+],
+"Nisbiy namlik": [
+"js"
+],
+"Nisbiy zichlik": [
+"js"
+],
+"Nitrat kislota va zar suvi": [
+"db"
+],
+"No": [
+"js"
+],
+"Nobeliy": [
+"js"
+],
+"Nodirshohning yurishi (1740) va Ashtarxoniylar inqirozi": [
+"db"
+],
+"Noma'lum (sintetik)": [
+"js"
+],
+"Noma'lum belgi:": [
+"js"
+],
+"Noma'lum element:": [
+"js"
+],
+"Noma'lum funksiya:": [
+"js"
+],
+"Noma'lum o'zgaruvchi:": [
+"js"
+],
+"Noma'lum:": [
+"js"
+],
+"Nometallar": [
+"js"
+],
+"Normal atmosfera bosimi": [
+"js"
+],
+"Not found": [
+"py"
+],
+"Noto'g'ri fan kodi.": [
+"py"
+],
+"Noto'g'ri fan.": [
+"py"
+],
+"Noto'g'ri mashq turi.": [
+"py"
+],
+"Noto'g'ri rang.": [
+"py"
+],
+"Noto'g'ri so'rov.": [
+"py"
+],
+"Noto'g'ri summa.": [
+"py"
+],
+"Noto'g'ri tarif.": [
+"py"
+],
+"Noto'g'ri:": [
+"js"
+],
+"Np": [
+"js"
+],
+"Nuklein kislotalar va komplementarlik": [
+"db"
+],
+"Nukleotidlar soni": [
+"js"
+],
+"Nukleotidning o'rtacha massasi": [
+"js"
+],
+"Nuqtadan to'g'ri chiziqqacha": [
+"js"
+],
+"Nuqtaviy zaryad maydoni": [
+"js"
+],
+"Nutqni tanish xizmatiga ulanib bo'lmadi (internet kerak). Savolni yozib yuborishingiz mumkin.": [
+"js"
+],
+"Nyuton binomi": [
+"js"
+],
+"Nyuton qonunlari": [
+"db"
+],
+"Nyutonning 2-qonuni": [
+"js"
+],
+"Nyuton–Leybnits": [
+"js"
+],
+"N·m²/kg²": [
+"js"
+],
+"O'CHIRISH": [
+"py"
+],
+"O'chirish": [
+"js"
+],
+"O'qish jarayonida: tanlangan fanlar, test natijalari, xatolar va faollik statistikasi.": [
+"tpl"
+],
+"O'qishni davom ettirish uchun tizimga kiring": [
+"tpl"
+],
+"O'quv maqsadlari": [
+"tpl"
+],
+"O'quv rejasi": [
+"jlit"
+],
+"O'quvchi": [
+"py"
+],
+"O'rganish yo'lingiz <span>shu yerdan boshlanadi</span>": [
+"tpl"
+],
+"O'rganmoqchi bo'lgan ko'nikma (cue card)": [
+"py"
+],
+"O'rin almashtirish": [
+"js"
+],
+"O'rta": [
+"jlit",
+"py"
+],
+"O'rta arifmetik": [
+"js"
+],
+"O'rta paleolit (Mustye) davri: Teshiktosh odami, olovning kashf etilishi": [
+"db"
+],
+"O'rtacha": [
+"jlit",
+"py",
+"tpl"
+],
+"O'rtacha (xronologiya va atamalar)": [
+"py"
+],
+"O'rtacha tezlik": [
+"js"
+],
+"O'simlik oilalari (taksonomiya)": [
+"db"
+],
+"O'simlik to'qimalari (gistologiya)": [
+"db"
+],
+"O'simliklarda nafas olish va transpiratsiya": [
+"db"
+],
+"O'simliklarning vegetativ ko'payishi": [
+"db"
+],
+"O'tgan 5 ta mavzudan aralash — ${data.practice_question_count || 10} ta savol": [
+"js"
+],
+"O'tish metallari": [
+"js"
+],
+"O'tkazgich qarshiligi": [
+"js"
+],
+"O'tror fojeasi (1218) va uning oqibatlari": [
+"db"
+],
+"O'yladi": [
+"js"
+],
+"O'ylayapman...": [
+"js"
+],
+"O'ylayapman…": [
+"js"
+],
+"O'zbek tilini mukammal bil.": [
+"js"
+],
+"O'zbekcha": [
+"tpl"
+],
+"O'zbekiston va jahon tarixi: qadimgi davrdan mustaqillik yillarigacha, 6–11-sinf darsliklari bo'yicha DTM va milliy sertifikat testlari.": [
+"py"
+],
+"O'zbekiston xalqaro maydonda: BMT, YUNESKO": [
+"db"
+],
+"O'zbekistonlik jangchilar frontda; qahramonlar": [
+"db"
+],
+"O'zgarmas tok": [
+"js"
+],
+"O'zgaruvchan tok": [
+"db"
+],
+"O'zgaruvchan tok: ta'sir qiymati": [
+"js"
+],
+"O'zgaruvchi — dasturda qiymatni saqlab turadigan nom. Python'da o'zgaruvchi e'lon qilish uchun maxsus kalit so'z kerak emas: masalan `ism = \"Aziz\"` yoki `yosh = 20`.": [
+"py"
+],
+"O'zgaruvchilar va turlari": [
+"py"
+],
+"O'zgaruvchilardan boshlab, birinchi dasturingizgacha — nol darajadan.": [
+"py"
+],
+"O'zinduksiya EYuK": [
+"js"
+],
+"O'zinduksiya va magnit maydon energiyasi": [
+"db"
+],
+"O'zingizga mos tarifni tanlang": [
+"tpl"
+],
+"OAI-SearchBot": [
+"py"
+],
+"OTMga kirishda": [
+"js"
+],
+"OTMga kirishda fandan maksimal ball, imtihondan ozod (o'qituvchiga 50% ustama)": [
+"py"
+],
+"Obidalar, me'morlar, mamlakatlar madaniyati": [
+"js"
+],
+"Ochiq (yozma javobli) savollar mashqi": [
+"py"
+],
+"Ochiq (yozma) savollar": [
+"js"
+],
+"Ochiq (yozma) savollar mashqi Pro yoki Ultra tarifda mavjud.": [
+"py"
+],
+"Ochiq format (+3)": [
+"py"
+],
+"Ochiq format (№36–45)": [
+"py"
+],
+"Ochiq savol": [
+"tpl"
+],
+"Ochiq savollar mashqi Pro yoki Ultra tarifda ochiladi.": [
+"js"
+],
+"Ochiq savolning har biri (xom ball)": [
+"py"
+],
+"Odatda bir daqiqa ichida javob keladi. Admin qarori kerak bo'lsa, admin ham ko'rib chiqadi.": [
+"tpl"
+],
+"Oddiy": [
+"js",
+"tpl"
+],
+"Oddiy foiz": [
+"js"
+],
+"Oddiy savollaringizga tezkor javob, murakkab mavzularga esa chuqur va aniq tushuntirish. IELTS Speaking'da esa AI haqiqiy imtihonchidek jonli suhbatlashadi — siz esa faqat natijani ko'rasiz.": [
+"tpl"
+],
+"Oddiy test to'plamidan farqli — LongoUZ har bir javobingizdan o'rganadi va tayyorgarlikni sizga moslaydi.": [
+"tpl"
+],
+"Odil Yoqubov: «Ulug'bek xazinasi»": [
+"db"
+],
+"Offer": [
+"py"
+],
+"Og": [
+"js"
+],
+"Og'irlik (N)": [
+"js"
+],
+"Og'irlik kuchi": [
+"js"
+],
+"Og'irlik, Guk qonuni va ishqalanish": [
+"db"
+],
+"Oganeson": [
+"js"
+],
+"Oila va uy": [
+"py"
+],
+"Oksidlanish darajasi": [
+"db"
+],
+"Oksidlanish-qaytarilish va elektroliz": [
+"db"
+],
+"Oksidlar, asoslar, kislotalar va tuzlar": [
+"db"
+],
+"Oldingi": [
+"tpl"
+],
+"Oldingi xabarlaringiz": [
+"tpl"
+],
+"Olimxon davrida Qo'qon xonligi": [
+"db"
+],
+"Olloqulixon va Muhammad Aminxon; Ichan Qal'a": [
+"db"
+],
+"Olmosh turkumi": [
+"db"
+],
+"Olmoshlar va egalik shakllari": [
+"db"
+],
+"Oltin": [
+"js"
+],
+"Oltin O'rda xoni To'xtamishga qarshi urushlar": [
+"db"
+],
+"Oltingugurt": [
+"js"
+],
+"Om qonuni": [
+"js"
+],
+"Om qonuni (qism)": [
+"js"
+],
+"Om qonuni va rezistorlarni ulash": [
+"db"
+],
+"Omonimlar, gomofonlar va gomograflar": [
+"db"
+],
+"Ona tili va adabiyot": [
+"py",
+"tpl"
+],
+"Ona tili va adabiyot, matematika, tarix, ingliz tili, rus tili, kimyo, biologiya va fizika. Ingliz tilida IELTS Reading, Writing va Speaking ham bor.": [
+"py"
+],
+"Ona tili · Matematika · O'zbekiston tarixi — 10 tadan": [
+"tpl"
+],
+"Onlayn ta'lim": [
+"py"
+],
+"Optika": [
+"js"
+],
+"Oqim (Wb)": [
+"js"
+],
+"Oqim bo'ylab / qarshi": [
+"js"
+],
+"Oqsil uzunligi": [
+"js"
+],
+"Oqsillar va ularning tuzilmalari": [
+"db"
+],
+"Organik moddalar nomenklaturasi": [
+"db"
+],
+"Orqaga": [
+"tpl"
+],
+"Orzularingizdagi natijalarga erishish uchun bugun boshlang!": [
+"tpl"
+],
+"Orzularingizga birga erishamiz": [
+"tpl"
+],
+"Orzularingizga<br>birga erishamiz!": [
+"tpl"
+],
+"Os": [
+"js"
+],
+"Osmiy": [
+"js"
+],
+"Oson": [
+"jlit",
+"py",
+"tpl"
+],
+"Oson (faktga oid yopiq testlar)": [
+"py"
+],
+"Oson va o'rta darajali savollar, mavzuda {{ plan_limits.free.topic_question_count }} tagacha": [
+"tpl"
+],
+"Ot turkumi": [
+"db"
+],
+"Ot yasovchi qo'shimchalar": [
+"db"
+],
+"Ovoz": [
+"tpl"
+],
+"Ovoz (edge-tts)": [
+"py"
+],
+"Ovoz (gapirish/eshitish)ni yoqish/o'chirish": [
+"tpl"
+],
+"Ovoz bloklangan — sahifada bir marta bosing": [
+"js"
+],
+"Ovoz hozircha generatsiya qilinmadi.": [
+"py"
+],
+"Ovoz tayyor ({0} bayt)": [
+"py"
+],
+"Ovozli savol": [
+"tpl"
+],
+"Ovozni matnga o'girish xizmatiga ulanib bo'lmadi. Pastga yozing yoki internetni tekshiring.": [
+"js"
+],
+"Ovozni o'chirish (gapirish va eshitish)": [
+"js"
+],
+"Ovozni tanib bo'lmadi — qayta urinib ko'ring yoki yozib kiriting.": [
+"js"
+],
+"Ovozni yoqish (gapirish va eshitish)": [
+"js"
+],
+"Ox bilan kesishmaydi (oraliqda)": [
+"js"
+],
+"Oxirgi 30 kun": [
+"tpl"
+],
+"Oxirgi 6 oy": [
+"tpl"
+],
+"Oxirgi 7 kun": [
+"tpl"
+],
+"Oxirgi natija": [
+"tpl"
+],
+"Oxirgi t (°C)": [
+"js"
+],
+"Oxirgi tezlik (m/s)": [
+"js"
+],
+"Oxirgi yangilanish: {{ updated }}": [
+"tpl"
+],
+"Oybek ijodi: «Navoiy» va «Qutlug' qon»": [
+"db"
+],
+"Oylik": [
+"tpl"
+],
+"Oziq zanjiri": [
+"js"
+],
+"P = UI = I²R = U²/R": [
+"js"
+],
+"P = mg": [
+"js"
+],
+"PDF": [
+"tpl"
+],
+"PDF yuklab olish": [
+"tpl"
+],
+"PRAGMA table_info(questions)": [
+"py"
+],
+"PRAGMA table_info(web_users)": [
+"py"
+],
+"PRO": [
+"tpl"
+],
+"Pa": [
+"jlit",
+"js",
+"py"
+],
+"Pa, J/K": [
+"js"
+],
+"Paleozoy: Devon, Toshko'mir, Perm": [
+"db"
+],
+"Paleozoy: Kembriy, Ordovik, Silur": [
+"db"
+],
+"Palladiy": [
+"js"
+],
+"Parabola uchi": [
+"js"
+],
+"Parallel / perpendikulyar": [
+"js"
+],
+"Parallel ulash": [
+"js"
+],
+"Parallelepiped": [
+"js"
+],
+"Parallelogramm, romb": [
+"js"
+],
+"Parametrli tenglamalar": [
+"db"
+],
+"Parol": [
+"tpl"
+],
+"Parol almashtirildi": [
+"js"
+],
+"Parol kamida 6 belgidan iborat bo'lishi kerak.": [
+"py"
+],
+"Parol noto'g'ri yoki juda qisqa": [
+"js"
+],
+"Parol noto'g'ri.": [
+"py"
+],
+"Parol noto'g'ri. Agar hisobni Google orqali ochgan bo'lsangiz, «Google bilan davom etish»ni bosing.": [
+"py"
+],
+"Parolingiz": [
+"tpl"
+],
+"Parolini takrorlang": [
+"tpl"
+],
+"Parollar bir xil emas": [
+"js"
+],
+"Parollar bir xil emas.": [
+"py"
+],
+"Parollar shifrlangan (hash) holda saqlanadi, ulanish HTTPS orqali. Ma'lumotlaringiz uchinchi shaxslarga sotilmaydi. AI repetitorga yuborilgan savollar faqat javob olish uchun AI xizmatiga uzatiladi.": [
+"tpl"
+],
+"Parolni almashtirish": [
+"tpl"
+],
+"Parolni kiriting": [
+"tpl"
+],
+"Parolni ko'rsatish": [
+"js",
+"tpl"
+],
+"Parolni qayta kiriting": [
+"tpl"
+],
+"Parolni takrorlang": [
+"tpl"
+],
+"Parolni yashirish": [
+"js"
+],
+"Paronimlar (talaffuzdosh so'zlar)": [
+"db"
+],
+"Participle clauses": [
+"db"
+],
+"Passive Voice": [
+"db"
+],
+"Past Perfect va Perfect Continuous": [
+"db"
+],
+"Past Simple va Past Continuous": [
+"db"
+],
+"Pay": [
+"js"
+],
+"Paynet": [
+"tpl"
+],
+"Paynet va SQB hamkorligi orqali ulanish — kam komissiya bilan qulay to'lov, tez orada faollashadi.": [
+"tpl"
+],
+"Pa·m³, J/(mol·K)": [
+"js"
+],
+"Pb": [
+"js"
+],
+"Pd": [
+"js"
+],
+"Permissions-Policy": [
+"py"
+],
+"Perplexity-User": [
+"py"
+],
+"PerplexityBot": [
+"py"
+],
+"Phi = B*S*cos(alpha)": [
+"js"
+],
+"Phrasal verbs": [
+"db"
+],
+"Pifagor teoremasi": [
+"js"
+],
+"Pifagor teoremasi va o'xshashlik": [
+"db"
+],
+"Piramida, konus hajmi": [
+"js"
+],
+"Pirimqul Qodirov: «Yulduzli tunlar»": [
+"db"
+],
+"Planimetriya": [
+"js"
+],
+"Planimetriya: uchburchak xossalari": [
+"db"
+],
+"Plank doimiysi": [
+"js"
+],
+"Plastidalar va vakuola": [
+"db"
+],
+"Platforma": [
+"tpl"
+],
+"Platforma haqida": [
+"py",
+"tpl"
+],
+"Platformadagi ball prognozi va sertifikatlar tayyorgarlik darajasini ko'rsatadi va rasmiy davlat hujjati hisoblanmaydi. Haqiqiy imtihon natijasi sizning tayyorgarligingizga bog'liq.": [
+"tpl"
+],
+"Platformani buzishga, avtomatlashtirilgan so'rovlar bilan yuklashga yoki boshqa foydalanuvchilarga zarar yetkazishga urinish akkauntni bloklashga sabab bo'ladi.": [
+"tpl"
+],
+"Platina": [
+"js"
+],
+"Plutoniy": [
+"js"
+],
+"Pm": [
+"js"
+],
+"Po": [
+"js"
+],
+"Polimerlar": [
+"db"
+],
+"Poloniy": [
+"js"
+],
+"Populyatsiya genetikasi (Xardi–Vaynberg)": [
+"db"
+],
+"Populyatsiya soni (ixtiyoriy)": [
+"js"
+],
+"PostgreSQL": [
+"py"
+],
+"Potensial energiya": [
+"js"
+],
+"Potensial, kuchlanish va maydon ishi": [
+"db"
+],
+"Poya, kurtak va barg": [
+"db"
+],
+"Pr": [
+"js"
+],
+"Praseodim": [
+"js"
+],
+"Predloglar: vaqt va joy": [
+"db"
+],
+"Prefikslar": [
+"js"
+],
+"Premium": [
+"tpl"
+],
+"Present Perfect va Past Simple": [
+"db"
+],
+"Present Simple va Present Continuous": [
+"db"
+],
+"Prizma va piramida": [
+"db"
+],
+"Prizma, silindr hajmi": [
+"js"
+],
+"Pro": [
+"js",
+"py",
+"tpl"
+],
+"Pro (oylik)": [
+"py"
+],
+"Pro + ustuvor AI, shaxsiy o'quv rejasi, cheksiz mock": [
+"tpl"
+],
+"Pro <small class=\"plan-yearly-off\">yillikda −{{ _pp.pro.discount }}%</small>": [
+"tpl"
+],
+"Pro tarif": [
+"js"
+],
+"Pro'dagi barcha imkoniyatlar": [
+"tpl"
+],
+"Pro'dagi barcha imkoniyatlar + {{ plan_limits.ultra.ai_daily }} ta AI savol": [
+"tpl"
+],
+"Pro'ga o'tish": [
+"js",
+"tpl"
+],
+"Pro/Ultra": [
+"tpl"
+],
+"Pro/Ultra tarifda ochiladi": [
+"js"
+],
+"Pro/Ultra'ga o'tish": [
+"js"
+],
+"Pro/Ultra'ni yoqish": [
+"tpl"
+],
+"Profil ma'lumotlari": [
+"tpl"
+],
+"Profil va sertifikatlar": [
+"js"
+],
+"Profil va sozlamalar": [
+"jlit",
+"tpl"
+],
+"Profil — LongoUZ": [
+"tpl"
+],
+"Profilda va sertifikatlarda PRO belgisi": [
+"tpl"
+],
+"Profilda va sertifikatlarda ULTRA (oltin) belgisi": [
+"tpl"
+],
+"Profilga qaytish": [
+"tpl"
+],
+"Prognoz tegishli fanlardagi so'nggi natijalaringizga asoslangan.": [
+"js"
+],
+"Progressiyalar": [
+"js"
+],
+"Prolin": [
+"js"
+],
+"Prometiy": [
+"js"
+],
+"Proporsional (tabaqalashtirilgan) ball": [
+"py"
+],
+"Proporsional ball (o'qituvchiga 20% ustama)": [
+"py"
+],
+"Proporsiya": [
+"js"
+],
+"Protaktiniy": [
+"js"
+],
+"Proton massasi": [
+"js"
+],
+"Prujina energiyasi": [
+"js"
+],
+"Prujinalar tizimi va statika": [
+"db"
+],
+"Prujinali mayatnik davri": [
+"js"
+],
+"Pt": [
+"js"
+],
+"Pu": [
+"js"
+],
+"Python bilan dasturlashga kirish": [
+"py"
+],
+"Python nima va nega o'rganish kerak": [
+"py"
+],
+"Python — o'qish va yozish oson bo'lgan, dunyoda eng ko'p ishlatiladigan dasturlash tillaridan biri. Veb-saytlar, sun'iy intellekt, ma'lumotlar tahlili va avtomatlashtirish — barchasi Python bilan yaratiladi.": [
+"py"
+],
+"Q = I²Rt": [
+"js"
+],
+"Q = Lm": [
+"js"
+],
+"Q = cmΔt": [
+"js"
+],
+"Q = lam*m": [
+"js"
+],
+"Q = n*dH": [
+"js"
+],
+"Q = qm": [
+"js"
+],
+"Qadimgi Baqtriya podsholigi": [
+"db"
+],
+"Qadimgi Davon (Farg'ona) davlati va Davon–Xitoy urushlari": [
+"db"
+],
+"Qadimgi Gretsiya": [
+"db"
+],
+"Qadimgi Hindiston": [
+"db"
+],
+"Qadimgi Mesopotamiya (Ikki daryo oralig'i)": [
+"db"
+],
+"Qadimgi Misr": [
+"db"
+],
+"Qadimgi Rim": [
+"db"
+],
+"Qadimgi Xitoy": [
+"db"
+],
+"Qadimgi Xorazm davlati: Tuproqqal'a": [
+"db"
+],
+"Qalay": [
+"js"
+],
+"Qanday ishlaydi": [
+"tpl"
+],
+"Qanday ishlaydi?": [
+"tpl"
+],
+"Qanday ma'lumot to'planadi": [
+"tpl"
+],
+"Qanday tayyorlanasiz?": [
+"tpl"
+],
+"Qang' davlati": [
+"db"
+],
+"Qarama-qarshi hodisa": [
+"js"
+],
+"Qarama-qarshilik: although / despite / unless": [
+"db"
+],
+"Qarshilik (Ω)": [
+"js"
+],
+"Qattiq": [
+"js"
+],
+"Qattiq jismlarning mexanik xossalari": [
+"db"
+],
+"Qavs yopilmagan": [
+"js"
+],
+"Qaysi fandan boshlashni tanlang.": [
+"tpl"
+],
+"Qaysi fanlar bor?": [
+"py"
+],
+"Qaysi rejimda tayyorlanasiz?": [
+"js",
+"tpl"
+],
+"Qayta ko'rish": [
+"tpl"
+],
+"Qayta mashq": [
+"tpl"
+],
+"Qayta yuborish": [
+"js"
+],
+"Qidirish…": [
+"tpl"
+],
+"Qidiruv": [
+"tpl"
+],
+"Qisqa ko'paytirish": [
+"js"
+],
+"Qisqa ochiq javob (№36–40)": [
+"py"
+],
+"Qisqa ochiq javobning har biri (xom ball)": [
+"py"
+],
+"Qisqacha ko'ring": [
+"tpl"
+],
+"Qiya tekislikdagi harakat dinamikasi": [
+"db"
+],
+"Qiyalikda tezlanish": [
+"js"
+],
+"Qiyin": [
+"jlit",
+"py",
+"tpl"
+],
+"Qiyin (ochiq yoziladigan va me'moriy tahlillar)": [
+"py"
+],
+"Qiyin savollar": [
+"js"
+],
+"Qiyin savollar mashqi": [
+"py"
+],
+"Qiyin savollar mashqi faqat Ultra tarifda mavjud.": [
+"py"
+],
+"Qiyin savollar mashqi faqat Ultra tarifida ochiladi.": [
+"js"
+],
+"Qiyinlik bo'yicha": [
+"js"
+],
+"Qiyinlik tarkibi": [
+"js"
+],
+"Qiyinlik:": [
+"py"
+],
+"Qiyinlik: o'rta": [
+"py"
+],
+"Qizish uchun issiqlik": [
+"js"
+],
+"Qo'ng'irotlar sulolasi: Eltuzarxon va Muhammad Rahimxon I": [
+"db"
+],
+"Qo'qon xonligining tashkil topishi: Shohruhbiy va Minglar": [
+"db"
+],
+"Qo'qon xonligining tugatilishi: Po'latxon qo'zg'oloni (1876)": [
+"db"
+],
+"Qo'rg'oshin": [
+"js"
+],
+"Qo'sh burchak kosinusi": [
+"js"
+],
+"Qo'sh burchak sinusi": [
+"js"
+],
+"Qo'shildi: {0} ({1}). Takror: {2}, javobsiz/yaroqsiz: {3}.": [
+"py"
+],
+"Qo'shimcha ayniyatlar": [
+"js"
+],
+"Qoida / formula": [
+"js"
+],
+"Qoidalar va formulalar": [
+"js"
+],
+"Qolgan vaqt": [
+"tpl"
+],
+"Qolgan yadrolar": [
+"js"
+],
+"Qon guruhlari": [
+"js"
+],
+"Qon tarkibi va qon hujayralari": [
+"db"
+],
+"Qoraxoniylar davlatining barpo etilishi": [
+"db"
+],
+"Qoraxoniylar davlatining bo'linishi va iqto tizimi": [
+"db"
+],
+"Question": [
+"py"
+],
+"Question | None": [
+"py"
+],
+"Qushlar sinfi": [
+"db"
+],
+"Qutayba ibn Muslim yurishlari: Paykend, Buxoro, Samarqandning bosib olinishi": [
+"db"
+],
+"Qutbiddin Muhammad va Atsiz davri": [
+"db"
+],
+"Qutbli": [
+"js"
+],
+"Qutbsiz": [
+"js"
+],
+"Quvvat": [
+"js"
+],
+"Quvvat (W)": [
+"js"
+],
+"Quvvat: kuch va tezlik": [
+"js"
+],
+"R = R₁ + R₂, I = const": [
+"js"
+],
+"R = mv / (qB)": [
+"js"
+],
+"R = rho*l/S": [
+"js"
+],
+"RLC zanjir, rezonans va transformator": [
+"db"
+],
+"RNKda": [
+"js"
+],
+"Ra": [
+"js"
+],
+"Radian": [
+"js"
+],
+"Radioaktiv yemirilish": [
+"js"
+],
+"Radioaktivlik va yemirilish qonuni": [
+"db"
+],
+"Radius": [
+"js"
+],
+"Radius (m)": [
+"js"
+],
+"Radiy": [
+"js"
+],
+"Radon": [
+"js"
+],
+"Rafi ibn Lays qo'zg'oloni": [
+"db"
+],
+"Rahmat!": [
+"js"
+],
+"Rang saqlandi": [
+"js"
+],
+"Rang {{ loop.index }}": [
+"tpl"
+],
+"Rasm 8 MB dan oshmasin.": [
+"py"
+],
+"Rasm buzilgan.": [
+"py"
+],
+"Rasm formati JPG, PNG, WebP yoki GIF bo'lsin.": [
+"py"
+],
+"Rasm formati yaroqsiz (PNG, JPG, WEBP, GIF yoki SVG).": [
+"py"
+],
+"Rasm juda katta (0,9 MB dan oshmasin).": [
+"py"
+],
+"Rasm tanlang.": [
+"py"
+],
+"Rasm topilmadi.": [
+"py"
+],
+"Rasmga qarab savolga javob bering.": [
+"py"
+],
+"Rasmiy sertifikat qo'lga kiriting": [
+"tpl"
+],
+"Ravish turkumi": [
+"db"
+],
+"Rb": [
+"js"
+],
+"Re": [
+"js"
+],
+"Reading, Writing va Speaking mashqlari, sun'iy intellekt baholashi bilan.": [
+"tpl"
+],
+"Reading: asosiy fikr va tafsilot (matn)": [
+"db"
+],
+"Reading: xulosa va kontekstdan ma'no (matn)": [
+"db"
+],
+"Reaksiya issiqlik effekti": [
+"js"
+],
+"Reaksiya kuchi (N)": [
+"js"
+],
+"Reaksiya tezligi (harorat)": [
+"js"
+],
+"Reaksiya tezligi va kimyoviy muvozanat": [
+"db"
+],
+"Reaksiyani koeffitsiyentsiz yozing (oksidlanish-qaytarilish ham, ionsiz).": [
+"js"
+],
+"Real imtihon sharoitida o'zingizni sinab ko'ring: vaqt chegarasi, savollar tartibi va natija tahlili bilan.": [
+"tpl"
+],
+"Referrer-Policy": [
+"py"
+],
+"Reja va AI limiti": [
+"tpl"
+],
+"Rejalar va imtiyozlar": [
+"tpl"
+],
+"Rejani davom ettirish →": [
+"tpl"
+],
+"Rejim": [
+"tpl"
+],
+"Rejimni almashtirish": [
+"tpl"
+],
+"Reklama": [
+"py"
+],
+"Relative clauses": [
+"db"
+],
+"Reniy": [
+"js"
+],
+"Rentgeniy": [
+"js"
+],
+"Repetitor": [
+"js"
+],
+"Repetitor gapiryapti…": [
+"js"
+],
+"Reported Speech": [
+"db"
+],
+"Reyting": [
+"jlit",
+"js"
+],
+"Rezerfordiy": [
+"js"
+],
+"Rf": [
+"js"
+],
+"Rg": [
+"js"
+],
+"Rh": [
+"js"
+],
+"Ribosoma / EPT / Golji": [
+"js"
+],
+"Richag": [
+"js"
+],
+"Richag, bloklar, qiya tekislik va FIK": [
+"db"
+],
+"Rn": [
+"js"
+],
+"Ro'yxatdan o'tib, savol bering...": [
+"js"
+],
+"Ro'yxatdan o'tish": [
+"tpl"
+],
+"Ro'yxatdan o'tish — LongoUZ": [
+"tpl"
+],
+"Ro'yxatdan o'tish →": [
+"js"
+],
+"Ro'yxatdan o'tishda: ism, email (Google orqali kirsangiz — Google bergan ism va email).": [
+"tpl"
+],
+"Rodiy": [
+"js"
+],
+"Rossiya va O'zbek xonliklari elchilik aloqalari": [
+"db"
+],
+"Ru": [
+"js"
+],
+"Rubidiy": [
+"js"
+],
+"Rus tili": [
+"py",
+"tpl"
+],
+"Ruteniy": [
+"js"
+],
+"Rux": [
+"js"
+],
+"Rz": [
+"js"
+],
+"S = 4*pi*r^2": [
+"js"
+],
+"S = pi*r^2": [
+"js"
+],
+"S = p·r, S = abc ⁄ 4R": [
+"js"
+],
+"S = sqrt(p*(p-a)*(p-b)*(p-c))": [
+"js"
+],
+"S = ½·a·h = ½ab·sinC": [
+"js"
+],
+"S = ∫ₐᵇ (f(x) − g(x)) dx": [
+"js"
+],
+"S(yon) = 2πrh, S(to'liq) = 2πr(r+h)": [
+"js"
+],
+"S(yon) = πrl, S(to'liq) = πr(r+l)": [
+"js"
+],
+"SAT by Usmon": [
+"tpl"
+],
+"SERTIFIKAT REJIMI": [
+"tpl"
+],
+"SITE_BASE_URL": [
+"py"
+],
+"SQB (Sanoat-qurilish bank)": [
+"tpl"
+],
+"SQLite": [
+"py"
+],
+"SVG yaroqsiz yoki ruxsat etilmagan elementlar bor.": [
+"py"
+],
+"Sabab, natija va maqsad": [
+"db"
+],
+"Sahifa yoki bo'lim nomi…": [
+"tpl"
+],
+"Sahifa yopiq — qaytganda mikrofonni yoqing": [
+"js"
+],
+"Sahifalar+qidiruv+tizimlariga+yuborildi.": [
+"py"
+],
+"Said Ahmad: «Ufq» trilogiyasi": [
+"db"
+],
+"Saidxonov Academy": [
+"tpl"
+],
+"Saljuqiylar imperiyasi va Dandanaqan jangi (1040)": [
+"db"
+],
+"Salom": [
+"js",
+"py"
+],
+"Salom! Bugun kvadrat tenglamalarni o'rganamiz.": [
+"py"
+],
+"Salom, {{ user.first_name or \"do'stim\" }}!": [
+"tpl"
+],
+"Samariy": [
+"js"
+],
+"Sanaladigan/sanalmaydigan otlar va quantifiers": [
+"db"
+],
+"Saqlandi": [
+"js"
+],
+"Saqlash": [
+"tpl"
+],
+"Sarbadorlar harakati (1365), Loy jangi va Samarqand mudofaasi": [
+"db"
+],
+"Sarlavha yoki matn yozing.": [
+"py"
+],
+"Savol": [
+"js",
+"py",
+"tpl"
+],
+"Savol bali (qiyinlikka qarab)": [
+"js"
+],
+"Savol berish uchun avval ro'yxatdan o'ting.": [
+"js"
+],
+"Savol bo'sh bo'lishi mumkin emas.": [
+"py"
+],
+"Savol bo'yicha shikoyat": [
+"js"
+],
+"Savol bu fan/mavzuga tegishli emas": [
+"js"
+],
+"Savol butunlay o'chirildi.": [
+"py"
+],
+"Savol matnida xato yoki tushunarsiz": [
+"js"
+],
+"Savol shakllari va question tags": [
+"db"
+],
+"Savol takrorlanyapti": [
+"js"
+],
+"Savol tartibi mos emas.": [
+"py"
+],
+"Savol topilmadi.": [
+"py"
+],
+"Savol yangilandi.": [
+"py"
+],
+"Savol yoki muammoingiz bo'lsa, shu yerdan yozing — admin ko'rib chiqib javob beradi.": [
+"tpl"
+],
+"Savol yoki variant topilmadi.": [
+"py"
+],
+"Savol yozish": [
+"tpl"
+],
+"Savol-javob": [
+"tpl"
+],
+"Savolingizni yozing yoki gapiring": [
+"js"
+],
+"Savolingizni yozing yoki mikrofondan gapiring.": [
+"tpl"
+],
+"Savolingizni yozing...": [
+"js",
+"tpl"
+],
+"Savollar": [
+"tpl"
+],
+"Savollar DTM test sinovlari va milliy sertifikat dasturi (5–11-sinf darsliklari) asosida tuzilgan, har bir savolda izoh bor. Fizika, matematika va kimyoda chizmali masalalar ham mavjud.": [
+"py"
+],
+"Savollar DTM test sinovlari va milliy sertifikat imtihonlari dasturi (6–11-sinf darsliklari) asosida tuzilgan. Fizika, matematika, kimyo va biologiyada chizmali savollar ham bor.": [
+"tpl"
+],
+"Savollar bazasi tayyorlanmoqda… bir necha soniya kuting.": [
+"js"
+],
+"Savollar haqiqiy imtihonga mosmi?": [
+"py",
+"tpl"
+],
+"Savollar o'chirildi": [
+"py"
+],
+"Savollar ro'yxati": [
+"tpl"
+],
+"Savollar ro'yxati topilmadi.": [
+"py"
+],
+"Savollar tayyorlanmoqda...": [
+"tpl"
+],
+"Savollar topilmadi.": [
+"js"
+],
+"Savollar va imtihon sessiyasi yuklanmoqda…": [
+"tpl"
+],
+"Savollar yangilandi": [
+"py"
+],
+"Savollar yuklangach ishlaydi": [
+"js"
+],
+"Savollar, izohlar, chizmalar va dizayn LongoUZ mulki hisoblanadi. Ularni ruxsatsiz nusxalash, tarqatish yoki tijorat maqsadida ishlatish taqiqlanadi.": [
+"tpl"
+],
+"Sayt ko'rsatkichlari (jonli)": [
+"tpl"
+],
+"Sb": [
+"js"
+],
+"Sc": [
+"js"
+],
+"Se": [
+"jlit",
+"js",
+"py"
+],
+"Secret key Cloudflare'da topilmadi — noto'g'ri kalit.": [
+"py"
+],
+"Seleksiya asoslari": [
+"db"
+],
+"Selen": [
+"js"
+],
+"Ser": [
+"js"
+],
+"Serin": [
+"js"
+],
+"Seriy": [
+"js"
+],
+"Sertifikat": [
+"py"
+],
+"Sertifikat (PDF) berilmadi: savollarning kamida yarmiga javob berish kerak (siz {0} / {1} ta savolga javob berdingiz).": [
+"py"
+],
+"Sertifikat (PDF) berilmadi: test juda tez yakunlandi — savollar to'liq ishlanmadi.": [
+"py"
+],
+"Sertifikat (PDF) hozircha yopiq": [
+"tpl"
+],
+"Sertifikat beriladi, imtiyoz kuchi yo'q (eng quyi o'tish chegarasi)": [
+"py"
+],
+"Sertifikat berilmaydi": [
+"py"
+],
+"Sertifikat berilmaydi (imtiyoz yo'q)": [
+"py"
+],
+"Sertifikat egasi": [
+"py"
+],
+"Sertifikat haqiqiyligini qanday tekshiraman?": [
+"tpl"
+],
+"Sertifikat haqiqiyligini tekshirish": [
+"py"
+],
+"Sertifikat kerak emas, shunchaki o'rganaman": [
+"py"
+],
+"Sertifikat oling": [
+"py"
+],
+"Sertifikat raqami:": [
+"tpl"
+],
+"Sertifikat rejimi": [
+"py",
+"tpl"
+],
+"Sertifikat topilmadi": [
+"tpl"
+],
+"Sertifikat topilmadi.": [
+"py"
+],
+"Sertifikat va natijalar": [
+"tpl"
+],
+"Sertifikatdagi tekshirish raqamini kiriting (QR kod ostida yozilgan) yoki QR kodni telefon kamerasi bilan skaner qiling.": [
+"tpl"
+],
+"Sertifikatlar QR kod orqali tekshiriladi · Ma'lumotlaringiz himoyalangan": [
+"tpl"
+],
+"Sertifikatlarim": [
+"tpl"
+],
+"Sertifikatni ko'rish": [
+"tpl"
+],
+"Sertifikatni tekshirish": [
+"tpl"
+],
+"Sertifikatni tekshirish — LongoUZ": [
+"tpl"
+],
+"Server Google bilan bog'lana olmadi (tarmoq). Birozdan so'ng urinib ko'ring.": [
+"py"
+],
+"Server xatosi. Birozdan keyin qayta urinib ko'ring.": [
+"js"
+],
+"Serverda kutilmagan xatolik yuz berdi. Iltimos, birozdan so'ng qayta urinib ko'ring.": [
+"py"
+],
+"Sessiya tugagan. Iltimos, qayta kiring.": [
+"js"
+],
+"Sezgi organlari: ko'rish va eshitish": [
+"db"
+],
+"Seziy": [
+"js"
+],
+"Sg": [
+"js"
+],
+"Sh": [
+"jlit"
+],
+"ShHT va Turkiy Davlatlar Tashkiloti": [
+"db"
+],
+"Sha": [
+"py"
+],
+"Shaharlashuv": [
+"py"
+],
+"Shar": [
+"js"
+],
+"Shar hajmi": [
+"js"
+],
+"Shar sirti": [
+"js"
+],
+"Sharik ibn Shayx qo'zg'oloni": [
+"db"
+],
+"Shartlar": [
+"tpl"
+],
+"Shartlar yangilanishi mumkin; muhim o'zgarishlar haqida Platformada xabar beriladi. Savollar: <a href=\"/support\">Yordam</a>.": [
+"tpl"
+],
+"Shartli operatorlar (if/else)": [
+"py"
+],
+"Shartli operatorlar dastur qaysi yo'ldan borishini hal qiladi. `if shart:` bloki shart to'g'ri bo'lsagina bajariladi, aks holda `else:` bloki ishga tushadi.": [
+"py"
+],
+"Shaxsiy mas'uliyat va atrof-muhit": [
+"py"
+],
+"Shaxsiy murakkablik": [
+"tpl"
+],
+"Shaxsiy o'quv rejasi va kengaytirilgan tahlil hisobotlari": [
+"tpl"
+],
+"Shaxsiy o'quv rejimi": [
+"tpl"
+],
+"Shayboniylar davlatining ma'muriy tuzilishi": [
+"db"
+],
+"Shayboniylar sulolasining kuchayishi va Abulxayrxon davlati": [
+"db"
+],
+"Shayboniylarning tugatilishi va Ashtarxoniylar (1601)": [
+"db"
+],
+"Shikoyat": [
+"js",
+"py",
+"tpl"
+],
+"Shikoyat adminlarga yuboriladi va savol tekshirib tuzatiladi. Agar savol xato bo'lsa — natijangiz avtomatik qayta hisoblanadi. Test vaqti to'xtamaydi.": [
+"js"
+],
+"Shikoyatingiz yuborildi. LongoAI savolni hozir o'zi tekshiradi — xato bo'lsa tuzatadi va javobini qo'ng'iroqcha (bildirishnomalar)da ko'rasiz.": [
+"js"
+],
+"Should university education be free for everyone?": [
+"py"
+],
+"Shu hafta ${o.this_week} ta savol ishladingiz. Ustun balandligi — savollar soni, ustidagi son — aniqlik.": [
+"js"
+],
+"Shu hafta hali test yechmadingiz.": [
+"js"
+],
+"Shu mavzulardan siz xato qilgan savollar + yangi savollar · hammaga ochiq": [
+"js"
+],
+"Shu savol bo'yicha shikoyat qilish": [
+"js"
+],
+"Si": [
+"js"
+],
+"Siborgiy": [
+"js"
+],
+"Sifat va sifat darajalari": [
+"db"
+],
+"Sig'im (F)": [
+"js"
+],
+"Sig'im qarshiligi": [
+"js"
+],
+"Siklik jarayonlar va grafik transformatsiya": [
+"db"
+],
+"Sikllar bir xil amalni bir necha marta takrorlash uchun ishlatiladi. `for` — ro'yxat yoki diapazon bo'yicha, `while` — shart to'g'ri bo'lgunicha takrorlaydi.": [
+"py"
+],
+"Sikllar: for va while": [
+"py"
+],
+"Silindr hajmi": [
+"js"
+],
+"Silindr sirti": [
+"js"
+],
+"Silindr, konus va shar": [
+"db"
+],
+"Simob": [
+"js"
+],
+"Sindirish ko'rsatkichi": [
+"js"
+],
+"Sinflar": [
+"tpl"
+],
+"Sinish burchagi (°)": [
+"js"
+],
+"Sinonim va antonimlar": [
+"db"
+],
+"Sinonimlar va antonimlar": [
+"db"
+],
+"Sinuslar teoremasi": [
+"js"
+],
+"Sirkoniy": [
+"js"
+],
+"Sirt": [
+"js"
+],
+"Sirt taranglik, kapillyarlik va Laplas bosimi": [
+"db"
+],
+"Sis": [
+"js"
+],
+"Sistein": [
+"js"
+],
+"Sitemap: {0}/sitemap.xml": [
+"py"
+],
+"Siyosiy tarix": [
+"py"
+],
+"Siyosiy tarix bloki": [
+"js"
+],
+"Siz": [
+"js"
+],
+"Sizga ta'sir qilgan inson (cue card)": [
+"py"
+],
+"Sizni ko'rmaganimizga ancha bo'ldi — yangi mavzular va savollar qo'shildi, qaytib kelganingizdan xursandmiz!": [
+"py"
+],
+"Sizni sog'indik!": [
+"py"
+],
+"Sizning huquqlaringiz": [
+"tpl"
+],
+"Sizning javobingiz: <strong>{{ q.user_text if q.user_text else \"— yozilmagan —\" }}</strong>": [
+"tpl"
+],
+"Skalyar ko'paytma": [
+"js"
+],
+"Skandiy": [
+"js"
+],
+"Sm": [
+"js"
+],
+"Sn": [
+"js"
+],
+"Sn = (2*a1 + (n-1)*d)*n/2": [
+"js"
+],
+"Sn = b1*(q^n - 1)/(q - 1)": [
+"js"
+],
+"Snellius qonuni": [
+"js"
+],
+"So'nggi paleolit davri: Kromanion odami va urug' jamoasi": [
+"db"
+],
+"So'nggi urinishlaringiz (yangilariga ko'proq vazn) asosida taxminiy ball. Ixtisoslik fanlarini tanlang:": [
+"tpl"
+],
+"So'nggi {{ plan_limits.free.ai_window_hours }} soatda {{ plan_limits.free.ai_daily }} ta AI savol": [
+"tpl"
+],
+"So'nggi {{ plan_limits.pro.ai_window_hours }} soatda {{ plan_limits.pro.ai_daily }} ta AI savol": [
+"tpl"
+],
+"So'rov JSON emas.": [
+"py"
+],
+"So'rov rad etildi.": [
+"py"
+],
+"So'z birikmasi va sintaktik aloqa": [
+"db"
+],
+"So'z ko'chirish qoidalari": [
+"db"
+],
+"So'z yasalishi: prefiks va suffikslar": [
+"db"
+],
+"So'z yoki atamani yozing. Katta-kichik harf va apostrof farqi hisobga olinmaydi.": [
+"js"
+],
+"So'zning ma'nolari: monosemiya va polisemiya": [
+"db"
+],
+"Solishtirma erish issiqligi (J/kg)": [
+"js"
+],
+"Solishtirma issiqlik sig'imi (J/kg·°C)": [
+"js"
+],
+"Solishtirma qarshilik (Ω·m)": [
+"js"
+],
+"Somoniylar davlatining boshqaruv tizimi: dargoh va devonlar": [
+"db"
+],
+"Somoniylar davlatining inqirozi va tugatilishi (999)": [
+"db"
+],
+"Somoniylar davlatining tashkil topishi: Nasr ibn Ahmad": [
+"db"
+],
+"Son turkumi": [
+"db"
+],
+"Son yoki formulani yozing; indeks va zaryad uchun belgilar tugmalari bor.": [
+"js"
+],
+"Son, genotip yoki atamani qisqa yozing.": [
+"js"
+],
+"Son, sana va vaqt ifodalari": [
+"db"
+],
+"Sonlar nazariyasi": [
+"js"
+],
+"Sonni yozing; 10ⁿ uchun belgilar tugmalaridan foydalaning. Birlik shart emas.": [
+"js"
+],
+"Sotib olish": [
+"tpl"
+],
+"Sovutkich T (K)": [
+"js"
+],
+"Speaking": [
+"jlit",
+"tpl"
+],
+"Speaking & Writing tarixi": [
+"tpl"
+],
+"Speaking — LongoUZ": [
+"tpl"
+],
+"Spirtlar va fenol": [
+"db"
+],
+"Spitamen qo'zg'oloni; Makedonskiy imperiyasining parchalanishi va Salavkiylar": [
+"db"
+],
+"Sr": [
+"js"
+],
+"Standart testlar": [
+"tpl"
+],
+"Start writing your essay here...": [
+"tpl"
+],
+"Statika va gidrostatika": [
+"js"
+],
+"Statistika": [
+"jlit"
+],
+"Statistika: o'rtacha, mediana, moda": [
+"db"
+],
+"Stefan–Boltsman": [
+"js"
+],
+"Stereometriya": [
+"js"
+],
+"Stereometriya asoslari: hajm va sirt": [
+"db"
+],
+"Streak": [
+"tpl"
+],
+"Strict-Transport-Security": [
+"py"
+],
+"Stronsiy": [
+"js"
+],
+"Suhbat matni": [
+"tpl"
+],
+"Suhbat tugadi. Qayta boshlash uchun tugmani bosing.": [
+"js"
+],
+"Suhbatni boshlash": [
+"tpl"
+],
+"Suhbatni boshlash uchun tugmani bosing": [
+"js"
+],
+"Suhbatni tugatish": [
+"js"
+],
+"Sulfat kislota va kontakt usuli": [
+"db"
+],
+"Sulton Abu Said va Sulton Husayn Boyqaro davri": [
+"db"
+],
+"Summani tanlang": [
+"tpl"
+],
+"Sun'iy intellekt yordamida samaraliroq va tizimli tayyorgarlik.": [
+"tpl"
+],
+"Surma": [
+"js"
+],
+"Sutemizuvchilar sinfi": [
+"db"
+],
+"Suv o'tlari": [
+"db"
+],
+"Suvning ion ko'paytmasi va pH": [
+"db"
+],
+"Suvning solishtirma issiqlik sig'imi": [
+"js"
+],
+"Suyultirish": [
+"js"
+],
+"Suyuqlik": [
+"js"
+],
+"Suyuqlik bosimi": [
+"js"
+],
+"Suyuqlik zichligi (kg/m³)": [
+"js"
+],
+"Suyuqlik, gaz va yarimo'tkazgichlarda tok": [
+"db"
+],
+"T = 2*pi*sqrt(l/g)": [
+"js"
+],
+"T = 2*pi*sqrt(m/k)": [
+"js"
+],
+"T = 2π√(LC)": [
+"js"
+],
+"TO'LIQ ISM": [
+"js",
+"tpl"
+],
+"TRUE / FALSE / NOT GIVEN yoki 1–2 so'z": [
+"js"
+],
+"TURNSTILE_ENABLED": [
+"py"
+],
+"TURNSTILE_FALLBACK": [
+"py"
+],
+"TURNSTILE_MODE": [
+"py"
+],
+"TURNSTILE_SECRET_KEY": [
+"py"
+],
+"TURNSTILE_SITE_KEY": [
+"py"
+],
+"TURNSTILE_SITE_KEY / TURNSTILE_SECRET_KEY .env da yo'q.": [
+"py"
+],
+"Ta": [
+"js"
+],
+"Ta'lim haqida muhokama": [
+"py"
+],
+"Ta'lim — kelajak kaliti": [
+"tpl"
+],
+"Ta'rif": [
+"js"
+],
+"Tabriklaymiz — rasmiy sertifikat generatsiya qilindi!": [
+"tpl"
+],
+"Tafsilotlarni ko'rish uchun jadvaldan elementni tanlang.": [
+"js"
+],
+"Tahlil va prognoz": [
+"jlit"
+],
+"Tahlil va prognoz — LongoUZ": [
+"tpl"
+],
+"Tahlil va sertifikat": [
+"tpl"
+],
+"Tahliliy chatishtirish": [
+"js"
+],
+"Taklif": [
+"py",
+"tpl"
+],
+"Takomillashtirish kerak": [
+"tpl"
+],
+"Takror savol": [
+"py"
+],
+"Takror variantlar": [
+"py"
+],
+"Takrorlang": [
+"tpl"
+],
+"Takrorli o'rinlashtirish nᵏ": [
+"js"
+],
+"Talabaning ID raqami:": [
+"tpl"
+],
+"Talliy": [
+"js"
+],
+"Tangens / kotangens": [
+"js"
+],
+"Tanlangan fan: {{ subject_name }}": [
+"tpl"
+],
+"Tanlangan til qo'llanmaydi. Tilni boshqasiga almashtirib ko'ring (masalan Русский yoki English).": [
+"js"
+],
+"Tanlash": [
+"js"
+],
+"Tanlash →": [
+"tpl"
+],
+"Tantal": [
+"js"
+],
+"Taqqoslanuvchi gaz M": [
+"js"
+],
+"Tarif yangilandi.": [
+"py"
+],
+"Tariflar": [
+"tpl"
+],
+"Tarifni ko'rish": [
+"js"
+],
+"Tarifni o'zgartirish — LongoUZ": [
+"tpl"
+],
+"Tarifni tanlang": [
+"tpl"
+],
+"Tarifni tasdiqlash": [
+"tpl"
+],
+"Tarifni yangilash": [
+"js",
+"tpl"
+],
+"Tarix": [
+"py",
+"tpl"
+],
+"Tarix fani, tarixiy manbalar va xronologiya": [
+"db"
+],
+"Tarix va biologiya: <b>150 ta mavzu</b> — barcha sinflar to'liq": [
+"tpl"
+],
+"Tarix va biologiya: <b>45 ta mavzu</b> (har sinfdan boshlang'ich mavzular)": [
+"tpl"
+],
+"Tarix va biologiya: <b>85 ta mavzu</b>, qiyin savollar ochiladi": [
+"tpl"
+],
+"Tarix — LongoUZ": [
+"tpl"
+],
+"Tarixni esda qol.": [
+"js"
+],
+"Tarixni ko'rish": [
+"tpl"
+],
+"Tasdiqlash so'zini to'g'ri yozing.": [
+"py"
+],
+"Tasdiqlash uchun <b>O'CHIRISH</b> deb yozing": [
+"tpl"
+],
+"Tashqi qarshilik (Ω)": [
+"js"
+],
+"Task 2": [
+"tpl"
+],
+"Tasvirgacha masofa (m)": [
+"js"
+],
+"Taxminiy: {0} / 100 ball · daraja uchun kamida {1} ta savol kerak": [
+"py"
+],
+"Taxminiy: {0} / 93.0 ball": [
+"py"
+],
+"Taxminiy: {0} / {1} ball": [
+"py"
+],
+"Tayanch-harakat tizimi: suyaklar va bo'g'imlar": [
+"db"
+],
+"Tayyorlanmoqda…": [
+"tpl"
+],
+"Tb": [
+"js"
+],
+"Tc": [
+"js"
+],
+"Te": [
+"js"
+],
+"Tebranish konturi (Tomson)": [
+"js"
+],
+"Tebranishlar va to'lqinlar": [
+"js"
+],
+"Tekis harakat va o'rtacha tezlik": [
+"db"
+],
+"Tekis harakat: yo'l": [
+"js"
+],
+"Tekis o'zgaruvchan: yo'l": [
+"js"
+],
+"Tekis tezlanuvchan harakat": [
+"db"
+],
+"Tekshirilmoqda…": [
+"js"
+],
+"Tekshirish": [
+"tpl"
+],
+"Tekshirish ID: NAMUNA-CERT01": [
+"tpl"
+],
+"Tekshirish ID: NAMUNA-DTM01": [
+"tpl"
+],
+"Tekshirish ID: {{ cert.verification_id }}": [
+"tpl"
+],
+"Tekshiruv A+G": [
+"js"
+],
+"Tekshiruv vaqti tugadi.": [
+"js"
+],
+"Tekshiruv vidjeti xato berdi": [
+"js"
+],
+"Tekshiruv yuklanmoqda…": [
+"js"
+],
+"Telefon klaviaturasi (harf/formula yozish uchun)": [
+"js"
+],
+"Tellur": [
+"js"
+],
+"Temir": [
+"js"
+],
+"Temir, xrom va marganets": [
+"db"
+],
+"Temperatura shkalalari": [
+"js"
+],
+"Temperatura va issiqlik uzatish turlari": [
+"db"
+],
+"Temur vafotidan keyingi taxt kurashlari va Shohruh Mirzo": [
+"db"
+],
+"Teng bog'langan qo'shma gaplar": [
+"db"
+],
+"Teng tomonli uchburchak": [
+"js"
+],
+"Tenglama": [
+"js"
+],
+"Tenglamalar va tengsizliklar": [
+"js"
+],
+"Tenglamani tenglashtirib bo'lmadi (formulalarni tekshiring)": [
+"js"
+],
+"Tenglamani yagona usulda tenglashtirib bo'lmadi (bir nechta yechim)": [
+"js"
+],
+"Tenglashtirish": [
+"js"
+],
+"Tengsizlik qo'llab-quvvatlanmaydi": [
+"js"
+],
+"Tennessin": [
+"js"
+],
+"Terbiy": [
+"js"
+],
+"Teri va termoregulyatsiya": [
+"db"
+],
+"Termodinamika": [
+"js"
+],
+"Termodinamikaning 1-qonuni": [
+"js"
+],
+"Termokimyo: issiqlik effekti": [
+"db"
+],
+"Test boshlash": [
+"js",
+"tpl"
+],
+"Test boshlash — LongoUZ": [
+"tpl"
+],
+"Test fani:": [
+"tpl"
+],
+"Test hozircha ishlamayapti. Birozdan so'ng qayta urinib ko'ring.": [
+"js"
+],
+"Test natijasi": [
+"jlit"
+],
+"Test natijasi — LongoUZ": [
+"tpl"
+],
+"Test natijasiga qaytish": [
+"tpl"
+],
+"Test sessiyasi topilmadi yoki muddati o'tgan. Iltimos, testni qaytadan boshlang.": [
+"py"
+],
+"Test shu andozada tuziladi — savollar {{ default_level_name }} daraja bo'yicha tanlanadi.": [
+"tpl"
+],
+"Test tarixi": [
+"tpl"
+],
+"Test tayyorlanmoqda": [
+"tpl"
+],
+"Test topshirishda vaqtni boshqarish": [
+"py"
+],
+"Test turi:": [
+"tpl"
+],
+"Test yechish": [
+"js"
+],
+"Test yuklab bo'lmadi.": [
+"js"
+],
+"Test — LongoUZ": [
+"tpl"
+],
+"Testda 90%+": [
+"py"
+],
+"Testga qaytish": [
+"js"
+],
+"Testlar": [
+"jlit"
+],
+"Testlarni yeching — zaif mavzularni aniqlab beramiz.": [
+"tpl"
+],
+"Testni boshlash →": [
+"tpl"
+],
+"Testni yakunlash": [
+"js",
+"tpl"
+],
+"Texnetsiy": [
+"js"
+],
+"Texnik xato": [
+"py"
+],
+"Texnik xato (sahifa ishlamayapti)": [
+"tpl"
+],
+"Texnik: sahifa ochilishlari soni (shaxsni aniqlamaydigan qisqa xesh ko'rinishida).": [
+"tpl"
+],
+"Texnologiya haqida muhokama": [
+"py"
+],
+"Texnologiya va jamiyat": [
+"py"
+],
+"Tez va aniq javob — Gemini": [
+"tpl"
+],
+"Tezkor javoblar": [
+"tpl"
+],
+"Tezlanish": [
+"js"
+],
+"Tezlanish (m/s²)": [
+"js"
+],
+"Tezlanish: tezlik": [
+"js"
+],
+"Tezlik": [
+"js"
+],
+"Tezlik (m/s)": [
+"js"
+],
+"Tezlik (tekis o'zgaruvchan)": [
+"js"
+],
+"Tezlik kvadrati": [
+"js"
+],
+"Tezlik muhitda (m/s)": [
+"js"
+],
+"Tezlikka bog'liq yo'l": [
+"js"
+],
+"Th": [
+"js"
+],
+"Ti": [
+"js"
+],
+"Til": [
+"tpl"
+],
+"Til: o'zbek (lotin), ingliz va rus tili fanlari o'z tilida": [
+"py"
+],
+"Tinglanmoqda... gapiring.": [
+"js"
+],
+"Tinglayapman...": [
+"js"
+],
+"Tinglayapman... gapiring": [
+"js"
+],
+"Tinish belgilari qoidalari": [
+"db"
+],
+"Tir": [
+"js"
+],
+"Tirozin": [
+"js"
+],
+"Titan": [
+"js"
+],
+"Tizim bilim darajangizni aniqlab, savollar qiyinligini har safar moslaydi: to'g'ri javob bersangiz — qiyinroq, xato qilsangiz — shu mavzudan osonroq savol keladi. Xato qilgan mavzularingiz alohida \"Adaptiv test\" sifatida qayta beriladi.": [
+"tpl"
+],
+"Tl": [
+"js"
+],
+"Tm": [
+"js"
+],
+"To'g'ri chiziq": [
+"js"
+],
+"To'g'ri javob noto'g'ri belgilangan": [
+"js"
+],
+"To'g'ri javob variantlar orasida yo'q": [
+"js"
+],
+"To'g'ri javob: <strong>{{ (q.accept or [])[0] if q.accept else \"\" }}</strong>": [
+"tpl"
+],
+"To'g'ri javobda qiyinroq, xatoda osonroq savol beradi — bilim darajangiz aniq o'lchanadi": [
+"tpl"
+],
+"To'g'ri javoblar": [
+"tpl"
+],
+"To'g'ri javoblar soni:": [
+"tpl"
+],
+"To'g'ri tenglik ✓ (": [
+"js"
+],
+"To'g'ri to'rtburchak yuzi": [
+"js"
+],
+"To'ldirish tarixi": [
+"tpl"
+],
+"To'liq (mavzusiz) mock test faqat Pro yoki Ultra tarifda mavjud.": [
+"py"
+],
+"To'liq DTM/Sertifikat mock testlariga kirish": [
+"tpl"
+],
+"To'liq DTM/Sertifikat/IELTS mock testlari, cheklovsiz": [
+"tpl"
+],
+"To'liq bo'lmagan dominantlik": [
+"js"
+],
+"To'liq ichki qaytish": [
+"js"
+],
+"To'liq imtihon": [
+"js"
+],
+"To'liq imtihon (45 savol) — yo'q": [
+"tpl"
+],
+"To'liq imtihon (rasmiy tuzilma, ball va daraja) Pro yoki Ultra tarifda ochiladi.": [
+"js"
+],
+"To'liq imtihon faqat Pro yoki Ultra tarifda mavjud. Mavzu bo'yicha mashqlar bepul davom etadi.": [
+"py"
+],
+"To'liq imtihon: Milliy sertifikat (45 savol, 90 daq) va DTM": [
+"tpl"
+],
+"To'liq ish (J)": [
+"js"
+],
+"To'liq ko'rish →": [
+"tpl"
+],
+"To'liq mock test": [
+"tpl"
+],
+"To'liq mock test faqat Pro yoki Ultra tarifda mavjud. Mavzu bo'yicha mashqlar bepul davom etadi.": [
+"py"
+],
+"To'liq mock testlar ochiladi!": [
+"tpl"
+],
+"To'liq qarshilik": [
+"js"
+],
+"To'liq zanjir Om qonuni": [
+"js"
+],
+"To'liq zanjir uchun Om qonuni": [
+"js"
+],
+"To'liq zanjir: EYK va ichki qarshilik": [
+"db"
+],
+"To'lov": [
+"py"
+],
+"To'lov / tarif": [
+"tpl"
+],
+"To'lov davri": [
+"tpl"
+],
+"To'lov ma'lumotlari": [
+"tpl"
+],
+"To'lov tizimi hali ulanmagan. Tez orada Click / Payme orqali to'ldirish mumkin bo'ladi.": [
+"py"
+],
+"To'lov va tarifni qanday o'zgartiraman?": [
+"tpl"
+],
+"To'lqin tezligi": [
+"js"
+],
+"To'lqin uzunligi": [
+"js"
+],
+"To'lqin uzunligi (m)": [
+"js"
+],
+"To'plamlar va Venn diagrammasi (chizma)": [
+"db"
+],
+"To'rtburchak, kvadrat": [
+"js"
+],
+"To'rtburchaklar va ularning yuzalari": [
+"db"
+],
+"To'rtburchaklar va ularning yuzalari (chizma)": [
+"db"
+],
+"To'xtash kodoni": [
+"js"
+],
+"To'yingan bug', namlik va qaynash": [
+"db"
+],
+"Tog'ay Murod ijodi": [
+"db"
+],
+"Tohiriylar va Safforiylar davlatlari": [
+"db"
+],
+"Tok (A)": [
+"js"
+],
+"Tok ishi": [
+"js"
+],
+"Tok kuchi": [
+"js"
+],
+"Tomon a": [
+"js"
+],
+"Tomon b": [
+"js"
+],
+"Too / enough / so / such": [
+"db"
+],
+"TopicProgress": [
+"py"
+],
+"Topshiriq": [
+"tpl"
+],
+"Toriy": [
+"js"
+],
+"Toshkent zilzilasi (1966) va qayta tiklash": [
+"db"
+],
+"Tovush": [
+"db"
+],
+"Tozalash": [
+"js"
+],
+"Transformator": [
+"js"
+],
+"Trapetsiya": [
+"js"
+],
+"Tre": [
+"js"
+],
+"Treonin": [
+"js"
+],
+"Tri": [
+"js"
+],
+"Trigonometrik ayniyatlar va keltirish formulalari": [
+"db"
+],
+"Trigonometrik funksiya grafiklari (chizma)": [
+"db"
+],
+"Trigonometrik funksiyalar va asosiy formulalar": [
+"db"
+],
+"Trigonometrik tenglamalar": [
+"db"
+],
+"Trigonometriya": [
+"js"
+],
+"Triptofan": [
+"js"
+],
+"Trp": [
+"js"
+],
+"Ts": [
+"js"
+],
+"Tug'ilgan shahar": [
+"py"
+],
+"Tugallangan": [
+"js"
+],
+"Tugallanmagan testingiz bor — davom ettirasizmi?": [
+"tpl"
+],
+"Tugatish": [
+"tpl"
+],
+"Tuliy": [
+"js"
+],
+"Tungi": [
+"tpl"
+],
+"Tungi yoki kunduzgi rejimni tanlang. Tanlov shu brauzerda eslab qolinadi.": [
+"tpl"
+],
+"Turi": [
+"tpl"
+],
+"Turk xoqonligining barpo etilishi": [
+"db"
+],
+"Turkiston general-gubernatorligining tuzilishi": [
+"db"
+],
+"Turkistonda jadidchilik harakatining vujudga kelishi": [
+"db"
+],
+"Turkistonda temir yo'llar qurilishi": [
+"db"
+],
+"Turnstile site key noto'g'ri.": [
+"js"
+],
+"Tushish burchagi (°)": [
+"js"
+],
+"Tuzilma": [
+"js"
+],
+"Tuzlar gidrolizi": [
+"db"
+],
+"U = (3/2)·νRT": [
+"js"
+],
+"ULTRA": [
+"tpl"
+],
+"Uch xonlikning davlat boshqaruv tizimi": [
+"db"
+],
+"Uchburchak yuzi": [
+"js"
+],
+"Uchburchak: tomonlar, burchaklar va yuza (chizma)": [
+"db"
+],
+"Uchi (x₀; y₀)": [
+"js"
+],
+"Uchrashuv": [
+"js"
+],
+"Uglerod": [
+"js"
+],
+"Uglerod va kremniy birikmalari": [
+"db"
+],
+"Uglevodlar": [
+"db"
+],
+"Uglevodorodlar bo'yicha hisoblash masalalari": [
+"db"
+],
+"Ultra": [
+"js",
+"py",
+"tpl"
+],
+"Ultra (oylik)": [
+"py"
+],
+"Ultra <small class=\"plan-yearly-off\">yillikda −{{ _pp.ultra.discount }}%</small>": [
+"tpl"
+],
+"Ultra — yillik obunada {{ _pp.ultra.discount }}% chegirma": [
+"tpl"
+],
+"Ultra'ga o'tish": [
+"tpl"
+],
+"Umarxon va Muhammad Alixon davrida Qo'qon; Nodira": [
+"db"
+],
+"Umumiy": [
+"py",
+"tpl"
+],
+"Umumiy ball nisbiy foizi:": [
+"tpl"
+],
+"Umumiy hajm 120 MB dan oshdi — qolgan fayllar olinmadi.": [
+"py"
+],
+"Umumiy mavzu": [
+"jlit"
+],
+"Umumiy to'plagan ball:": [
+"tpl"
+],
+"Umumiy va imtihon formatidagi mavzular": [
+"tpl"
+],
+"Umumiy vaqt — 180 daqiqa (3 soat; javoblar varag'ini to'ldirish ham shu vaqtga kiradi). Majburiy fanlarga 60 daqiqa, ikki ixtisoslik fani uchun 120 daqiqa mo'ljallanadi. Milliy sertifikati bor abituriyentlar sertifikat berilgan fandan imtiyoz oladi. Kasbiy yoki ijodiy imtihonli yo'nalishlarda faqat majburiy fanlar (60 daqiqa) topshiriladi. Rasmiy ma'lumotlar o'zgarishi mumkin — <a href=\"https://oliygoh.uz/post/test-savollarini-ishlash-uchun-qancha-vaqt-beriladi-2026-yil-qabul-tartibi\" target=\"_blank\" rel=\"noopener\">oliygoh.uz</a> va <a href=\"https://uzbmb.uz\" target=\"_blank\" rel=\"noopener\">uzbmb.uz</a> saytlarida tekshiring.": [
+"tpl"
+],
+"Umumiy, anorganik va organik kimyo: davriy jadval, kimyoviy bog'lanish, reaksiyalar, eritmalar, hisoblash masalalari — DTM va milliy sertifikat testlari.": [
+"py"
+],
+"Umumta'lim fanini bilish darajasi": [
+"tpl"
+],
+"Umumta'lim fanlaridan (tarix, ona tili, rus tili, matematika, fizika, kimyo, biologiya, geografiya va boshqalar) Bilimni baholash va malakani tasdiqlash agentligi o'tkazadi. Sertifikat berilgan kundan boshlab 3 yil amal qiladi. Sertifikatda 75% va undan yuqori natija olgan abituriyent OTM kirish imtihonida shu fan bo'yicha maksimal ball oladi.": [
+"tpl"
+],
+"Undalma, kiritma va ajratilgan bo'lakli gaplar": [
+"db"
+],
+"Undosh tovushlar tasnifi": [
+"db"
+],
+"Union": [
+"js"
+],
+"UnionPay": [
+"py"
+],
+"Universal gaz doimiysi": [
+"js"
+],
+"Unli tovushlar tasnifi va nutq a'zolari": [
+"db"
+],
+"Unum (%)": [
+"js"
+],
+"Unum (amaliy / nazariy)": [
+"js"
+],
+"Uran": [
+"js"
+],
+"Urinma tenglamasi": [
+"js"
+],
+"Urushdan keyingi yillar va Sharof Rashidov davri": [
+"db"
+],
+"User-agent: *": [
+"py"
+],
+"Ushbu sertifikat LongoUZ ta'lim platformasida o'tkazilgan onlayn test natijasi asosida avtomatik berilgan — rasmiy davlat hujjati emas.": [
+"tpl"
+],
+"Ustuvor AI javoblari": [
+"tpl"
+],
+"Usuli jadid maktablari va milliy matbuot": [
+"db"
+],
+"Uz<span>Card</span>": [
+"js"
+],
+"UzCard": [
+"py",
+"tpl"
+],
+"Uzbekistan": [
+"py"
+],
+"Uzluksizlik tenglamasi": [
+"js"
+],
+"Uzoq sukut. Davom etish uchun mikrofonni yoqing.": [
+"js"
+],
+"Uzoqlashtirish −": [
+"js"
+],
+"Uzunlik": [
+"js"
+],
+"Uzunlik (m)": [
+"js"
+],
+"V (l, n.sh.)": [
+"js"
+],
+"V (n.sh.)": [
+"js"
+],
+"V = 4*pi*r^3/3": [
+"js"
+],
+"V = S(asos)·h, V = πr²h": [
+"js"
+],
+"V = S(asos)·h⁄3, V = πr²h⁄3": [
+"js"
+],
+"V = pi*r^2*h": [
+"js"
+],
+"V = pi*r^2*h/3": [
+"js"
+],
+"V = πh(R² + Rr + r²) ⁄ 3": [
+"js"
+],
+"VARCHAR(10) DEFAULT 'closed'": [
+"py"
+],
+"VARCHAR(12) DEFAULT ''": [
+"py"
+],
+"VARCHAR(20) DEFAULT ''": [
+"py"
+],
+"Vabo isyoni (1892) va Do'kchi eshon qo'zg'oloni (1898)": [
+"db"
+],
+"Val": [
+"js"
+],
+"Valin": [
+"js"
+],
+"Vanadiy": [
+"js"
+],
+"Vaqt": [
+"js"
+],
+"Vaqt (s)": [
+"js"
+],
+"Vaqtni to'g'ri taqsimlash, xato ustida ishlash va stressni boshqarish.": [
+"py"
+],
+"Variantlar noto'g'ri yoki takrorlangan": [
+"js"
+],
+"Variantlar soni 4 emas": [
+"py"
+],
+"Variantlar yetarli emas": [
+"py"
+],
+"Vaznsizlik va o'ta og'irlik (lift masalalari)": [
+"db"
+],
+"Veb-dasturlash asoslari (HTML, CSS)": [
+"py"
+],
+"Vektor uzunligi": [
+"js"
+],
+"Vektorlar va koordinatali geometriya tekislikda": [
+"db"
+],
+"Vercel": [
+"tpl"
+],
+"Viet teoremasi": [
+"js"
+],
+"Visa": [
+"py"
+],
+"Vismut": [
+"js"
+],
+"Vitaminlar": [
+"db"
+],
+"Vitaminlar, gormonlar va dori vositalari": [
+"db"
+],
+"Vm": [
+"js"
+],
+"Vodorod": [
+"js"
+],
+"Vodorod va suv": [
+"db"
+],
+"Volfram": [
+"js"
+],
+"Vyet teoremasi": [
+"db"
+],
+"V–VIII asrlarda mulkchilik munosabatlari va me'morchilik": [
+"db"
+],
+"V₁/T₁ = V₂/T₂ (p=const)": [
+"js"
+],
+"W = CU²/2 = q²/2C": [
+"js"
+],
+"W = LI² / 2": [
+"js"
+],
+"Wb": [
+"js"
+],
+"Web": [
+"py"
+],
+"WebApplication": [
+"py"
+],
+"WebSite": [
+"py"
+],
+"WebUser": [
+"py"
+],
+"Wishes va If only": [
+"db"
+],
+"Write one word or a short phrase. Katta-kichik harf farqi yo'q.": [
+"js"
+],
+"Writing": [
+"jlit",
+"tpl"
+],
+"Writing — LongoUZ": [
+"tpl"
+],
+"X-Accel-Buffering": [
+"py"
+],
+"X-Content-Type-Options": [
+"py"
+],
+"X-Frame-Options": [
+"py"
+],
+"X-Permitted-Cross-Domain-Policies": [
+"py"
+],
+"X-Robots-Tag": [
+"py"
+],
+"XIV asr o'rtalarida Movarounnahrdagi tarqoqlik va inqiroz": [
+"db"
+],
+"XIX asr o'rtalarida xonliklarning zaiflashuvi va Rossiya rejalari": [
+"db"
+],
+"Xabar matni": [
+"tpl"
+],
+"Xabar matni bo'sh bo'lishi mumkin emas.": [
+"py"
+],
+"Xabaringiz yuborildi.": [
+"tpl"
+],
+"Xalkogenlar: ozon, oltingugurt va vodorod sulfid": [
+"db"
+],
+"Xalq og'zaki ijodi janrlari": [
+"db"
+],
+"Xardi–Vaynberg": [
+"js"
+],
+"Xassiy": [
+"js"
+],
+"Xato": [
+"js"
+],
+"Xato qilgan savolingizni bosqichma-bosqich tushuntiradi, mavzu bo'yicha savollaringizga javob beradi va qo'shimcha mashq tavsiya qiladi. Pro va Ultra tariflarida ishlaydi.": [
+"tpl"
+],
+"Xato qilingan savollarni takrorlang": [
+"py"
+],
+"Xato qilingan savolni bosqichma-bosqich tushuntiradi, formulalar va chizmalar bilan javob beradi, mavzu bo'yicha qo'shimcha mashq tavsiya qiladi.": [
+"py"
+],
+"Xato yechgan mavzuni AI o'qituvchi to'liq tushuntiradi — jonli suhbat shaklida.": [
+"tpl"
+],
+"Xato — o'rganishning eng tez yo'li. Uni takrorlang va yeching.": [
+"py"
+],
+"Xatolar ustida ishlash usuli": [
+"py"
+],
+"Xatolarni AI bilan muhokama qilish": [
+"tpl"
+],
+"Xatolarni takrorlash": [
+"tpl"
+],
+"Xatolik yuz berdi, birozdan so'ng qayta urinib ko'ring.": [
+"js"
+],
+"Xatolik yuz berdi. Iltimos, qayta urinib ko'ring.": [
+"js"
+],
+"Xatolik yuz berdi. Qayta urinib ko'ring.": [
+"js"
+],
+"Xatoni bosqichma-bosqich tushuntiradi, formulalar va chizmalar bilan javob beradi, qo'shimcha mashq tavsiya qiladi.": [
+"tpl"
+],
+"Xavfsiz va himoyalangan": [
+"tpl"
+],
+"Xavfsizlik": [
+"tpl"
+],
+"Xavfsizlik tekshiruvi (state) muddati tugagan. Qaytadan \"Google bilan kirish\" ni bosing.": [
+"py"
+],
+"Xayrli kech": [
+"js",
+"py"
+],
+"Xayrli kun": [
+"py"
+],
+"Xayrli tong": [
+"js",
+"py"
+],
+"Xe": [
+"js"
+],
+"Xionitlar va Kidariylar": [
+"db"
+],
+"Xiva xonligiga yurish (1873) va Gandimiyon shartnomasi": [
+"db"
+],
+"Xiva xonligining ajralib chiqishi va Arabshohiylar": [
+"db"
+],
+"Xlor": [
+"js"
+],
+"Xordalilar: nafas, ayirish va boshqa belgilar": [
+"db"
+],
+"Xordalilar: yurak va qon aylanishi": [
+"db"
+],
+"Xrom": [
+"js"
+],
+"Xush kelibsiz!": [
+"py",
+"tpl"
+],
+"Xush kelibsiz, <em>{{ user.first_name or \"do'stim\" }}</em>!": [
+"tpl"
+],
+"Ya": [
+"jlit",
+"py"
+],
+"Yadro fizikasi va nisbiylik": [
+"js"
+],
+"Yadro reaksiyalari, bo'linish va sintez": [
+"db"
+],
+"Yadro tarkibi": [
+"js"
+],
+"Yakuniy summa": [
+"js"
+],
+"Yakunlash": [
+"js",
+"tpl"
+],
+"Yalang'ochurug'lilar (ignabarglilar)": [
+"db"
+],
+"Yana": [
+"js"
+],
+"Yana bir test": [
+"tpl"
+],
+"YandexBot": [
+"py"
+],
+"Yangi O'zbekiston davri: Shavkat Mirziyoyev": [
+"db"
+],
+"Yangi asosga o'tish": [
+"js"
+],
+"Yangi bilimlar sari birinchi qadam!": [
+"tpl"
+],
+"Yangi bilimlar sari ilk qadamingizni qo'ying.": [
+"tpl"
+],
+"Yangi funksiyalarga birinchilardan bo'lib kirish": [
+"tpl"
+],
+"Yangi mavzu": [
+"js"
+],
+"Yangi mavzu qo'shildi": [
+"py"
+],
+"Yangi parol (kamida 8 belgi)": [
+"tpl"
+],
+"Yangi parol eskisidan farq qilishi kerak.": [
+"py"
+],
+"Yangi parollar bir xil emas": [
+"js"
+],
+"Yangi parolni takrorlang": [
+"tpl"
+],
+"Yangi savollar qo'shildi": [
+"py"
+],
+"Yangi xabar yozish": [
+"tpl"
+],
+"Yangilanish": [
+"py"
+],
+"Yangilik": [
+"py"
+],
+"Yangiliklar": [
+"js",
+"tpl"
+],
+"Yangiliklar va e'lonlar": [
+"tpl"
+],
+"Yangiliklar — LongoUZ": [
+"tpl"
+],
+"Yaqinlashtirish +": [
+"js"
+],
+"Yarim metallar": [
+"js"
+],
+"Yarim perimetr": [
+"js"
+],
+"Yarim yemirilish davri": [
+"js"
+],
+"Yaxshi natija": [
+"js"
+],
+"Yaxshilash kerak:": [
+"js"
+],
+"Yb": [
+"js"
+],
+"Yechilgan testlar": [
+"tpl"
+],
+"Yechim topilmadi (qiymatlarni tekshiring)": [
+"js"
+],
+"Yechim yo'q": [
+"js"
+],
+"Yechish": [
+"js"
+],
+"Yer egaligi shakllari va soliqlar (XVI–XVIII asrlar)": [
+"db"
+],
+"Yer massasi": [
+"js"
+],
+"Yer radiusi": [
+"js"
+],
+"Yer yuzida ilk odamlarning paydo bo'lishi va evolyutsiyasi": [
+"db"
+],
+"Yevropiy": [
+"js"
+],
+"Yig'indi ehtimoli": [
+"js"
+],
+"Yig'indi kosinusi": [
+"js"
+],
+"Yig'indi kubi": [
+"js"
+],
+"Yig'indi kvadrati": [
+"js"
+],
+"Yig'indi sinusi": [
+"js"
+],
+"Yil, nom yoki atamani qisqa yozing. Katta-kichik harf va apostrof farqi hisobga olinmaydi.": [
+"js"
+],
+"Yillar soni": [
+"js"
+],
+"Yillik <em>{{ _pp.max_discount }}% gacha chegirma</em>": [
+"tpl"
+],
+"Yillik <span class=\"billing-toggle-save\">{{ _pp.max_discount }}% gacha chegirma</span>": [
+"tpl"
+],
+"Yo'l": [
+"js",
+"tpl"
+],
+"Yo'l (m)": [
+"js"
+],
+"Yo'q": [
+"jlit"
+],
+"Yo'q. Shu Gmail bilan avval ro'yxatdan o'tgan bo'lsangiz — o'sha akkauntingizga kirasiz. Bo'lmasa, avtomatik yangi akkaunt ochiladi. Keyingi safar ham shu tugma bilan kirasiz.": [
+"tpl"
+],
+"Yod": [
+"js"
+],
+"Yoki boshqa summa (so'm)": [
+"tpl"
+],
+"Yonilg'i issiqligi": [
+"js"
+],
+"Yonish issiqligi": [
+"js"
+],
+"Yonish issiqligi (J/kg)": [
+"js"
+],
+"Yonish reaksiyalari bo'yicha hisoblash": [
+"db"
+],
+"Yonish, erish va bug'lanish issiqliklari": [
+"db"
+],
+"Yopiq test (№1–32)": [
+"py"
+],
+"Yopiq testlar (+1)": [
+"py"
+],
+"Yopiq testning har biri (xom ball)": [
+"py"
+],
+"Yopish": [
+"js",
+"tpl"
+],
+"Yordam": [
+"jlit",
+"js",
+"tpl"
+],
+"Yordam so'roviga javob keldi": [
+"py"
+],
+"Yordam — LongoUZ": [
+"tpl"
+],
+"Yordamchi": [
+"js"
+],
+"Yorug'lik sindirish ko'rsatkichi": [
+"js"
+],
+"Yorug'lik tezligi": [
+"js"
+],
+"YouBot": [
+"py"
+],
+"Yozuv topilmadi.": [
+"py"
+],
+"Yuborib bo'lmadi": [
+"js"
+],
+"Yuborilgan ma'lumot noto'g'ri.": [
+"py"
+],
+"Yuborilmoqda…": [
+"js"
+],
+"Yuborish": [
+"js",
+"tpl"
+],
+"Yuborishda+xatolik+bo%27ldi%2C+keyinroq+qayta+urinib+ko%27ring.": [
+"py"
+],
+"Yuklanmoqda...": [
+"js"
+],
+"Yuksak ball,<br>yorqin kelajak": [
+"tpl"
+],
+"Yunon-Baqtriya podsholigi va ellinistik madaniyat": [
+"db"
+],
+"Yupqa linza formulasi": [
+"js"
+],
+"Yupqa linzalar": [
+"db"
+],
+"Yuqori": [
+"jlit",
+"py",
+"tpl"
+],
+"Yuqoriga otilganda maks. balandlik": [
+"js"
+],
+"Yurak sikli": [
+"db"
+],
+"Yutuqlar": [
+"jlit"
+],
+"Yuza": [
+"js"
+],
+"Yuza (m²)": [
+"js"
+],
+"Zahiriddin Muhammad Bobur va «Boburnoma»": [
+"db"
+],
+"Zahiriddin Muhammad Boburning kurashi va Hindistonga yurishi": [
+"db"
+],
+"Zaif mavzu yo'q — hammasi 80% dan yuqori!": [
+"tpl"
+],
+"Zaif mavzular": [
+"tpl"
+],
+"Zaif mavzuni yenggan kishi imtihonni yengadi.": [
+"py"
+],
+"Zarbalar: elastik va noelastik to'qnashuvlar": [
+"db"
+],
+"Zardushtiylik dini va «Avesto»": [
+"db"
+],
+"Zarrachalar soni": [
+"js"
+],
+"Zaryad (C)": [
+"js"
+],
+"Zaryad aylana radiusi": [
+"js"
+],
+"Zaryad va tok": [
+"js"
+],
+"Zichlik": [
+"js"
+],
+"Zichlik (g/ml)": [
+"js"
+],
+"Zichlik (kg/m³)": [
+"js"
+],
+"Zn": [
+"js"
+],
+"Zr": [
+"js"
+],
+"[Ar] 3d¹⁰ 4s¹": [
+"js"
+],
+"[Ar] 3d⁵ 4s¹": [
+"js"
+],
+"[H⁺] (mol/l)": [
+"js"
+],
+"[Kr] 4d¹⁰": [
+"js"
+],
+"[Kr] 4d¹⁰ 5s¹": [
+"js"
+],
+"[Kr] 4d⁴ 5s¹": [
+"js"
+],
+"[Kr] 4d⁵ 5s¹": [
+"js"
+],
+"[Kr] 4d⁷ 5s¹": [
+"js"
+],
+"[Kr] 4d⁸ 5s¹": [
+"js"
+],
+"[Rn] 5f² 6d¹ 7s²": [
+"js"
+],
+"[Rn] 5f³ 6d¹ 7s²": [
+"js"
+],
+"[Rn] 5f¹⁴ 7s² 7p¹": [
+"js"
+],
+"[Rn] 5f⁴ 6d¹ 7s²": [
+"js"
+],
+"[Rn] 5f⁷ 6d¹ 7s²": [
+"js"
+],
+"[Rn] 6d² 7s²": [
+"js"
+],
+"[Rn] 6d¹ 7s²": [
+"js"
+],
+"[Turnstile]": [
+"js"
+],
+"[Xe] 4f¹ 5d¹ 6s²": [
+"js"
+],
+"[Xe] 4f¹⁴ 5d¹⁰ 6s¹": [
+"js"
+],
+"[Xe] 4f¹⁴ 5d⁹ 6s¹": [
+"js"
+],
+"[Xe] 4f⁷ 5d¹ 6s²": [
+"js"
+],
+"[Xe] 5d¹ 6s²": [
+"js"
+],
+"[data-f=\"M\"]": [
+"js"
+],
+"^(chat|ielts)$": [
+"py"
+],
+"^(uz|ru|en)-[A-Z]{2}$": [
+"py"
+],
+"a ≠ 0 bo'lgan a, b, c kiriting": [
+"js"
+],
+"a/sin(A) = b/sin(B)": [
+"js"
+],
+"aminokislotalar = mRNK nukleotidlari ÷ 3 (stop-kodonsiz)": [
+"js"
+],
+"application/javascript; charset=utf-8": [
+"py"
+],
+"application/json; charset=utf-8": [
+"py"
+],
+"attachment; filename=\"LongoUZ-sertifikat-{0}.pdf\"": [
+"py"
+],
+"attachment; filename=\"longouz_malumotlarim.json\"": [
+"py"
+],
+"attachment; filename=longouz_users.csv": [
+"py"
+],
+"a⁄sinA = b⁄sinB = c⁄sinC = 2R": [
+"js"
+],
+"barcha variantlarni to'ldiring": [
+"py"
+],
+"bugun hali test yo'q": [
+"js"
+],
+"bugun —": [
+"tpl"
+],
+"c^2 = a^2 + b^2 - 2*a*b*cos(C)": [
+"js"
+],
+"chat-msg chat-msg-ai": [
+"js"
+],
+"chat-msg chat-msg-user": [
+"js"
+],
+"chat-msg chat-system-note": [
+"js"
+],
+"c² = a² + b² − 2ab·cosC": [
+"js"
+],
+"d = |Ax₀+By₀+C| ⁄ √(A²+B²)": [
+"js"
+],
+"dan keyin avtomatik ochiladi": [
+"js"
+],
+"daraja yo'q": [
+"py"
+],
+"deg) rotateY(": [
+"js"
+],
+"deg) translateY(-6px) scale(1.06)": [
+"js"
+],
+"do'st": [
+"js"
+],
+"do'stim": [
+"jlit"
+],
+"eta = (T1 - T2)/T1*100": [
+"js"
+],
+"eta = Af/Ao*100": [
+"js"
+],
+"fanidan bu savolda men xato qildim: \"": [
+"js"
+],
+"fanidan bu savolni chuqurroq tushuntirib bering: \"": [
+"js"
+],
+"fanidan yechgan testimda barcha savollarga to'g'ri javob berdim —": [
+"js"
+],
+"fanidan yechgan testimda quyidagi savollarda xato qildim:": [
+"js"
+],
+"faqat juftlik hosil qilish": [
+"py"
+],
+"faqat yopiq test": [
+"py"
+],
+"g = GM / R²": [
+"js"
+],
+"h*f = A + Ek": [
+"js"
+],
+"hali yo'q — test yeching": [
+"tpl"
+],
+"har biri {0} ball · {1} daqiqa": [
+"py"
+],
+"har keyingi bosqichga ≈ 10% o'tadi (Lindeman qoidasi)": [
+"js"
+],
+"hozir saytda": [
+"tpl"
+],
+"hν = A_chiq + mv²/2": [
+"js"
+],
+"iRNK (transkripsiya)": [
+"js"
+],
+"ifoda noto'g'ri": [
+"js"
+],
+"ildiz ostida $1": [
+"js"
+],
+"input[name=\"lzr-cat\"]:checked": [
+"js"
+],
+"irsiyat, o'zgaruvchanlik, tabiiy tanlanish, kurash": [
+"js"
+],
+"ishlab chiqaruvchi → iste'molchi → parchalovchi": [
+"js"
+],
+"ishlangan savol": [
+"js"
+],
+"jami ishlangan testlar": [
+"tpl"
+],
+"kalit yo'q": [
+"py"
+],
+"kalitlar bor, lekin lokal manzilda o'chirilgan (haqiqiy domenda yoqiladi)": [
+"py"
+],
+"katta yoki teng": [
+"js"
+],
+"keyingi bosqichda nimalarga e'tibor qaratsam, bilimimni yanada mustahkamlay olaman?": [
+"js"
+],
+"kichik yoki teng": [
+"js"
+],
+"kishi kirgan": [
+"tpl"
+],
+"ko'paytirilgan": [
+"js"
+],
+"kunlik streak": [
+"tpl"
+],
+"lz-sheet fs-drawer lz-sheet-wide": [
+"js"
+],
+"lz-sheet lz-report": [
+"js"
+],
+"lz-sheet lzc-sheet": [
+"js"
+],
+"m va M, yoki V, yoki N, yoki n ni kiriting": [
+"js"
+],
+"m2 = m1 + mS": [
+"js"
+],
+"mRNK kodonlari (5′→3′). Chap — 1-asos, tepada — 2-asos, o'ngda — 3-asos. Kodon bosilsa aminokislota ko'rsatiladi.": [
+"js"
+],
+"masalan: 150000": [
+"tpl"
+],
+"masalan: LZ-2026-AB12CD": [
+"tpl"
+],
+"masalan: To'lov bo'yicha savol": [
+"tpl"
+],
+"matn juda uzun": [
+"py"
+],
+"max-age=63072000; includeSubDomains": [
+"py"
+],
+"n va k ni kiriting": [
+"js"
+],
+"n! faqat n ≥ 0 uchun": [
+"js"
+],
+"nashr qilindi": [
+"py"
+],
+"ni nazarda tutdingizmi?": [
+"js"
+],
+"noto'g'ri": [
+"py"
+],
+"o'quvchi": [
+"tpl"
+],
+"o'rta": [
+"py"
+],
+"o'rtacha aniqlik": [
+"js"
+],
+"o'rtacha natija": [
+"tpl"
+],
+"o'rtacha to'g'rilik": [
+"tpl"
+],
+"o'ylamoqda": [
+"js"
+],
+"ona tili va adabiyot": [
+"py"
+],
+"options_json o'qilmadi": [
+"py"
+],
+"oqsil sintezi / tashish / modifikatsiya va ajratish": [
+"js"
+],
+"oxirgi 5 daqiqa": [
+"tpl"
+],
+"oxirgi ikki raqam 4 ga bo'linadi": [
+"js"
+],
+"p = nkT, k = 1,38·10⁻²³": [
+"js"
+],
+"pH (kuchli kislota)": [
+"js"
+],
+"pH + pOH = 14": [
+"js"
+],
+"pH = -log(H)": [
+"js"
+],
+"pH va pOH": [
+"js"
+],
+"pV = νRT = (m/M)RT, R = 8,31": [
+"js"
+],
+"perspective(700px) rotateX(": [
+"js"
+],
+"private (qoralama) holatda saqlandi": [
+"py"
+],
+"p₁/T₁ = p₂/T₂ (V=const)": [
+"js"
+],
+"p₁V₁ = p₂V₂ (T=const)": [
+"js"
+],
+"qaysi biri emas": [
+"py"
+],
+"q² (retsessiv fenotip ulushi, 0–1)": [
+"js"
+],
+"q² 0 dan 1 gacha bo'lsin": [
+"js"
+],
+"raqamlar yig'indisi 3 (9) ga bo'linadi": [
+"js"
+],
+"rho = m/V": [
+"js"
+],
+"rotate(0deg) translateY(${6 + tilt}px)": [
+"js"
+],
+"rotate(0deg) translateY(6px)": [
+"js"
+],
+"savol / mavzu": [
+"tpl"
+],
+"savol bazada": [
+"tpl"
+],
+"savol matni yoki chizma kerak": [
+"py"
+],
+"savol o'chirildi": [
+"py"
+],
+"savol yangilandi": [
+"py"
+],
+"scaleY(": [
+"js"
+],
+"scaleY(.25)": [
+"js"
+],
+"scaleY(.3)": [
+"js"
+],
+"scaleY(.35)": [
+"js"
+],
+"scaleY(.4)": [
+"js"
+],
+"scaleY(.55)": [
+"js"
+],
+"scaleY(.9)": [
+"js"
+],
+"scaleY(.95)": [
+"js"
+],
+"scaleY(0)": [
+"js"
+],
+"scaleY(1)": [
+"js"
+],
+"shu hafta savollar": [
+"js"
+],
+"shu manzilda FAOL": [
+"py"
+],
+"so'm": [
+"js"
+],
+"so'nggi ${usage.window_hours} soatda": [
+"js"
+],
+"ta raqam).": [
+"js"
+],
+"ta tashrif": [
+"js"
+],
+"tashrif": [
+"tpl"
+],
+"teng emas": [
+"js"
+],
+"test yakunlangan": [
+"tpl"
+],
+"text/csv; charset=utf-8": [
+"py"
+],
+"to'g'ri javob ko'rsatilmagan": [
+"py"
+],
+"to'g'ri javoblar": [
+"tpl"
+],
+"to'g'risida sertifikat": [
+"tpl"
+],
+"to'liq mock testlar": [
+"tpl"
+],
+"topics fetch failed": [
+"js"
+],
+"translateX(": [
+"js"
+],
+"translateY(": [
+"js"
+],
+"translateY(-58px) rotate(-12deg)": [
+"js"
+],
+"translateY(-58px) rotate(12deg)": [
+"js"
+],
+"translateY(0)": [
+"js"
+],
+"translateY(0) rotate(0deg)": [
+"js"
+],
+"tuzilishi bir, vazifasi har xil (qush qanoti — odam qo'li)": [
+"js"
+],
+"v = √(gR) = √(GM/R)": [
+"js"
+],
+"v(o'rt) = s(butun) ⁄ t(butun)": [
+"js"
+],
+"variantsiz, faqat raqamli javob, har biri +3 xom ball": [
+"py"
+],
+"variantsiz: hisoblash natijasi (massa, hajm, foiz, oksidlanish darajasi)": [
+"py"
+],
+"variantsiz: imlo xatosini to'g'rilash, gap turi, qahramon ismi": [
+"py"
+],
+"variantsiz: so'z shaklini yoki imloni yozing": [
+"py"
+],
+"variantsiz: son yoki atama (nukleotidlar soni, ehtimol, foiz va h.k.)": [
+"py"
+],
+"vazifasi bir, tuzilishi har xil (hasharot va qush qanoti)": [
+"js"
+],
+"x = A·cos(ωt + φ₀)": [
+"js"
+],
+"xMidYMid meet": [
+"js"
+],
+"yangi savol qo'shildi": [
+"py"
+],
+"yechilgan test": [
+"js",
+"tpl"
+],
+"yoki": [
+"tpl"
+],
+"yoki email bilan": [
+"tpl"
+],
+"yoki email orqali": [
+"tpl"
+],
+"yoki hamkorlarimiz orqali": [
+"tpl"
+],
+"{0} ({1}) tarifingiz faollashdi. Karta: {2}. Omadli o'qishlar!": [
+"py"
+],
+"{0} / 100 ball · daraja yo'q": [
+"py"
+],
+"{0} daqiqadan keyin yana yozishingiz mumkin bo'ladi.": [
+"py"
+],
+"{0} so'm/oy": [
+"py"
+],
+"{0} so'm/yil": [
+"py"
+],
+"{0} soat {1} daqiqadan keyin yana yozishingiz mumkin bo'ladi.": [
+"py"
+],
+"{0} soatdan keyin yana yozishingiz mumkin bo'ladi.": [
+"py"
+],
+"{0} ta": [
+"py"
+],
+"{0} ta savol o'chirildi.": [
+"py"
+],
+"{0} ta savol {1}.": [
+"py"
+],
+"{0} ta xato": [
+"py"
+],
+"{0} tarifi ochildi": [
+"py"
+],
+"{0} | LongoUz": [
+"py"
+],
+"{0} — DTM 2026 va milliy sertifikatga tayyorgarlik": [
+"py"
+],
+"{0}-nazorat testi: xatolar ustida ishlash": [
+"py"
+],
+"{0}/import?message=Noto'g'ri so'rov.": [
+"py"
+],
+"{0}/questions?message=Savol qo'shildi.": [
+"py"
+],
+"{0}/questions?message=Savol topilmadi.": [
+"py"
+],
+"{0}/topics?message=Fan, rejim va mavzu nomini kiriting.": [
+"py"
+],
+"{0}/topics?message=Mavzu va {1} ta savol o'chirildi.": [
+"py"
+],
+"{0}/topics?message=Noto'g'ri so'rov.": [
+"py"
+],
+"{0}/topics?subject={1}&mode={2}&message=Bu nomdagi mavzu allaqachon bor.": [
+"py"
+],
+"{0}/users?message=Foydalanuvchi topilmadi.": [
+"py"
+],
+"{0}/{1}/{2} ({3} savol)": [
+"py"
+],
+"{0}/{1}/{2}: {3} tahrir, {4} yangi, {5} o'chirildi": [
+"py"
+],
+"{0}: bunday savol matni allaqachon mavjud": [
+"py"
+],
+"{0}: fayl juda katta (25 MB dan oshmasin).": [
+"py"
+],
+"{0}: matn juda uzun": [
+"py"
+],
+"{0}: savol topilmadi (allaqachon o'chirilgan)": [
+"py"
+],
+"{0}: savol va 4 ta variant to'ldirilishi shart": [
+"py"
+],
+"{0}{1}message=Savollar tanlanmadi.": [
+"py"
+],
+"{0}{1}message={2} ta savol ko'chirildi.": [
+"py"
+],
+"{{ '▲' if d.delta_last > 0 else '▼' if d.delta_last < 0 else '•' }} {{ d.delta_last|abs }}% oldingi natijaga nisbatan": [
+"tpl"
+],
+"{{ _pp.pro.monthly_num }} <span>so'm / oy</span>": [
+"tpl"
+],
+"{{ _pp.pro.monthly_num }} <span>so'm/oy</span>": [
+"tpl"
+],
+"{{ _pp.pro.monthly_num }} so'm / oy": [
+"tpl"
+],
+"{{ _pp.pro.monthly_num }} so'm/oy": [
+"tpl"
+],
+"{{ _pp.pro.yearly_num }} so'm / yil": [
+"tpl"
+],
+"{{ _pp.pro.yearly_num }} so'm/yil": [
+"tpl"
+],
+"{{ _pp.ultra.monthly_num }} <span>so'm / oy</span>": [
+"tpl"
+],
+"{{ _pp.ultra.monthly_num }} <span>so'm/oy</span>": [
+"tpl"
+],
+"{{ _pp.ultra.monthly_num }} so'm / oy": [
+"tpl"
+],
+"{{ _pp.ultra.monthly_num }} so'm/oy": [
+"tpl"
+],
+"{{ _pp.ultra.yearly_num }} so'm / yil": [
+"tpl"
+],
+"{{ _pp.ultra.yearly_num }} so'm/yil": [
+"tpl"
+],
+"{{ cert.issued_at.strftime(\"%d.%m.%Y\") }} · ID: {{ cert.verification_id }}": [
+"tpl"
+],
+"{{ certificate.score_label }} · Tekshirish ID: {{ certificate.verification_id }}": [
+"tpl"
+],
+"{{ d.achievements_done }}/{{ d.achievements|length }} · Barcha yutuqlar →": [
+"tpl"
+],
+"{{ d.streak if d else (stats.streak_days or 0) }} kun": [
+"tpl"
+],
+"{{ d.streak }} kun": [
+"tpl"
+],
+"{{ e.points }} <small>ball</small>": [
+"tpl"
+],
+"{{ g }}-sinf": [
+"tpl"
+],
+"{{ g.grade }}-sinf": [
+"tpl"
+],
+"{{ items|length }} mavzu": [
+"tpl"
+],
+"{{ m.attempts }} ta urinish, {{ m.questions }} ta savol": [
+"tpl"
+],
+"{{ m.mode_name }} · {{ m.topics_total }} mavzu": [
+"tpl"
+],
+"{{ m.questions }} savol": [
+"tpl"
+],
+"{{ plan_limits[user.plan].ai_window_hours }} soat": [
+"tpl"
+],
+"{{ plan|upper }} rejasi tanlandi": [
+"tpl"
+],
+"{{ q_total_label or \"Minglab\" }} savol": [
+"tpl"
+],
+"{{ s.name }} testlari": [
+"tpl"
+],
+"{{ s.name }} testlari — DTM va milliy sertifikatga tayyorgarlik": [
+"tpl"
+],
+"{{ s.name }}: mavzular ro'yxati": [
+"tpl"
+],
+"{{ s.name }}dan bepul test yechish": [
+"tpl"
+],
+"{{ subject_name }} o'rtacha": [
+"tpl"
+],
+"{{ subject_name }} · {{ quiz.correct_count }}/{{ quiz.total_count }} to'g'ri · {{ quiz.created_at.strftime(\"%d.%m.%Y %H:%M\") }}": [
+"tpl"
+],
+"{{ t.count }} savol": [
+"tpl"
+],
+"{{ t.questions|length }} ta savol": [
+"tpl"
+],
+"{{ title }} — LongoUZ": [
+"tpl"
+],
+"{{ topic.title_uz }} — Speaking — LongoUZ": [
+"tpl"
+],
+"{{ topic.title_uz }} — Writing — LongoUZ": [
+"tpl"
+],
+"{{ usage.used }}/{{ usage.limit }} savol · so'nggi {{ usage.window_hours }} soatda": [
+"tpl"
+],
+"«Alpomish» va «Go'ro'g'li» dostonlari": [
+"db"
+],
+"«Katta terror» va siyosiy qatag'onlar": [
+"db"
+],
+"«O'zbekiston – 2030» strategiyasi": [
+"db"
+],
+"«Paxta ishi» yoki «O'zbeklar ishi» qatag'onlari": [
+"db"
+],
+"«Qiyin savollar» mashqi (faqat Ultra)": [
+"tpl"
+],
+"«Qiyin savollar» mashqi faqat Ultra tarifda mavjud.": [
+"py"
+],
+"«Qutadg'u bilig» va qadimgi adabiy yodgorliklar": [
+"db"
+],
+"«Sho'roi Islomiya», «Sho'roi Ulamo» va ilk milliy partiyalar": [
+"db"
+],
+"«Temur tuzuklari»: davlat boshqaruvi va qo'shin tuzilishi": [
+"db"
+],
+"«{0}» faylidan kelgan {1} ta savol o'chirildi.": [
+"py"
+],
+"«{0}»: {1} ta savol {2}.": [
+"py"
+],
+"· AI qiyinlikni moslaydi": [
+"js"
+],
+"· IELTS": [
+"tpl"
+],
+"· boshlangan": [
+"js"
+],
+"· {{ g.count }} mavzu": [
+"tpl"
+],
+"×1,1 = 33 ball": [
+"tpl"
+],
+"×2,1 = 63 ball": [
+"tpl"
+],
+"×3,1 = 93 ball": [
+"tpl"
+],
+"Ēk = (3/2)·kT": [
+"js"
+],
+"ΔH (kJ/mol)": [
+"js"
+],
+"Δm = Z·mₚ + N·mₙ − m(yadro)": [
+"js"
+],
+"Φ = B·S·cosα": [
+"js"
+],
+"ε = B·l·v·sinα": [
+"js"
+],
+"η = A(foydali) / A(sarflangan) × 100%": [
+"js"
+],
+"ν_min = A_chiq / h": [
+"js"
+],
+"φ = ρ / ρ(to'yingan) × 100%": [
+"js"
+],
+"Русская литература XIX века: авторы и герои": [
+"db"
+],
+"Русский": [
+"tpl"
+],
+"— (f-elementlar)": [
+"js"
+],
+"— sizning javobingiz": [
+"tpl"
+],
+"— to'g'ri javob": [
+"tpl"
+],
+"№{0}: obyekt emas": [
+"py"
+],
+"№{0}: savol yoki 4 ta turli variant noto'g'ri": [
+"py"
+],
+"← Boshqa formula": [
+"js"
+],
+"∑ Belgilar": [
+"js"
+],
+"∫dx⁄x = ln|x| + C": [
+"js"
+],
+"∫eˣdx = eˣ + C": [
+"js"
+],
+"∫sin x dx = −cos x + C, ∫cos x dx = sin x + C": [
+"js"
+],
+"∫xⁿdx = xⁿ⁺¹⁄(n+1) + C (n≠−1)": [
+"js"
+],
+"∫ₐᵇ f(x)dx = F(b) − F(a)": [
+"js"
+],
+"⌨ Klaviatura": [
+"js"
+],
+"⏹ To'xtatish": [
+"js"
+],
+"★ Mashhur": [
+"tpl"
+],
+"✓ Email bo'sh — yangi hisob ochiladi.": [
+"js"
+],
+"✓ Haqiqiy sertifikat": [
+"tpl"
+],
+"✓ Hisob topildi — parolingizni kiriting.": [
+"js"
+],
+"✓ Tekshiruv o'tdi": [
+"js"
+],
+"✓ Yangi hisob ochiladi": [
+"js"
+],
+"✕ Topilmadi": [
+"tpl"
+],
+"＋ ${sym} ni formulaga qo'shish": [
+"js"
+],
+"＋ Qo'shish": [
+"js"
+],
+"🎤 Gapirish (ovoz orqali)": [
+"js",
+"tpl"
+],
+"🔊 Savolni tinglash": [
+"js",
+"tpl"
+]
+}

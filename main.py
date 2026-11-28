@@ -8,6 +8,7 @@ Hozircha mavjud: /register, /login, /logout, /dashboard
 Keyingi qadamlarda qo'shiladi: Gemini/Claude AI, testlar, baholash.
 """
 
+import json
 import os
 import uuid
 import secrets
@@ -208,7 +209,7 @@ async def inject_fx_middleware(request: Request, call_next):
     response = await call_next(request)
     try:
         path = request.url.path
-        if (request.method != "GET" or response.status_code != 200
+        if (request.method not in ("GET", "POST") or response.status_code != 200
                 or "text/html" not in response.headers.get("content-type", "")
                 or path.startswith(("/static/", "/api/")) or path.startswith(ADMIN_PREFIX)):
             return response
@@ -225,10 +226,22 @@ async def inject_fx_middleware(request: Request, call_next):
         if j > 0 and k > j:
             pre = f'<script src="/static/splash.js?v={v}"></script>'.encode()
             post = (f'<link rel="stylesheet" href="/static/fx.css?v={v}">'
-                    f'<script src="/static/fx.js?v={v}" defer></script>').encode()
+                    f'<script src="/static/fx.js?v={v}" defer></script>'
+                    f'<link rel="stylesheet" href="/static/lz-lang.css?v={v}">'
+                    f'<script src="/static/lz-lang.js?v={v}" defer></script>').encode()
             body = body[:j] + pre + body[j:k] + post + body[k:]
     except Exception:  # noqa: BLE001
         logger.exception("FX qo'shishda xato")
+    # v275: tanlangan til — bazadan kelgan o'zbekcha matnlar tarjimasi va JS fayllarning tarjima qilingan nusxasi
+    _lg = i18n.lang_from_request(request)
+    if _lg != i18n.DEFAULT:
+        try:
+            html = body.decode("utf-8")
+            html = i18n.rewrite_scripts(html, _lg)
+            html = await i18n.translate_html(html, _lg, budget=4.0)
+            body = html.encode("utf-8")
+        except Exception:  # noqa: BLE001
+            logger.exception("Sahifa tarjimasida xato")
     new = Response(content=body, status_code=200, media_type="text/html")
     new.raw_headers = [(a, b) for a, b in response.raw_headers if a.lower() != b"content-length"] + [(b"content-length", str(len(body)).encode())]
     return new
@@ -348,6 +361,55 @@ async def security_headers_middleware(request: Request, call_next):
     return response
 
 
+_I18N_MSG_KEYS = ("detail", "message", "error", "hint", "msg", "reason", "warning", "info")
+
+
+@app.middleware("http")
+async def i18n_middleware(request: Request, call_next):
+    """v275: so'rov tilini aniqlaydi (lz_ln cookie). API xabarlari (detail/message/error) tanlangan tilga o'giriladi."""
+    lang = i18n.lang_from_request(request)
+    tok = i18n.current.set(lang)
+    try:
+        response = await call_next(request)
+        path = request.url.path
+        if (lang != i18n.DEFAULT and path.startswith("/api/") and not path.startswith("/api/i18n/")
+                and response.headers.get("content-type", "").startswith("application/json")):
+            chunks = [c async for c in response.body_iterator]
+            body = b"".join(c if isinstance(c, bytes) else c.encode() for c in chunks)
+            try:
+                if len(body) < 300_000:
+                    data = json.loads(body)
+                    if isinstance(data, dict) and isinstance(data.get("questions"), list) \
+                            and any(isinstance(q, dict) and "_s" in q for q in data["questions"]):
+                        qs = await i18n.translate_questions(data["questions"], None, lang, budget=20.0)
+                        for q in qs:
+                            if isinstance(q, dict):
+                                q.pop("_s", None)
+                        data["questions"] = qs
+                        if isinstance(data.get("topic"), str) and i18n.looks_uzbek(data["topic"]):
+                            data["topic"] = (await i18n.translate_texts([data["topic"]], lang, "ui", budget=3.0)).get(data["topic"], data["topic"])
+                        body = json.dumps(data, ensure_ascii=False).encode("utf-8")
+                    if isinstance(data, dict):
+                        texts = [data[k] for k in _I18N_MSG_KEYS if isinstance(data.get(k), str) and i18n.looks_uzbek(data[k])]
+                        if isinstance(data.get("errors"), list):
+                            texts += [e["message"] for e in data["errors"] if isinstance(e, dict) and isinstance(e.get("message"), str)]
+                        if texts:
+                            tr = await i18n.translate_texts(texts, lang, "ui", budget=3.0)
+                            for k in _I18N_MSG_KEYS:
+                                if isinstance(data.get(k), str) and data[k] in tr:
+                                    data[k] = tr[data[k]]
+                            body = json.dumps(data, ensure_ascii=False).encode("utf-8")
+            except Exception:  # noqa: BLE001
+                logger.debug("API xabari tarjima qilinmadi", exc_info=True)
+            headers = [(a, b) for a, b in response.raw_headers if a.lower() != b"content-length"]
+            new = Response(content=body, status_code=response.status_code, media_type="application/json")
+            new.raw_headers = headers + [(b"content-length", str(len(body)).encode())]
+            return new
+        return response
+    finally:
+        i18n.current.reset(tok)
+
+
 # ---------------------------------------------------------------------------
 # GLOBAL XATOLIK USHLAGICH — xavfsizlik uchun MUHIM: kutilmagan xato
 # (masalan dasturdagi bug, DB uzilishi) yuz bersa, foydalanuvchiga Python
@@ -401,6 +463,65 @@ templates.env.globals["turnstile_site_key"] = turnstile.site_key
 import seo as _seo  # noqa: E402  (v248: Google, Bing, Yandex va AI qidiruvlari uchun)
 templates.env.globals["seo_meta"] = _seo.meta
 app.include_router(_seo.router)
+import i18n  # noqa: E402  (v275: til tizimi — uz, ўз, ru, en, tr)
+i18n.install(templates)
+# ---------------------------------------------------------------------------
+# v275: TIL TANLASH VA TARJIMA MANZILLARI
+# ---------------------------------------------------------------------------
+@app.get("/lang/{code}")
+async def set_language(request: Request, code: str):
+    lang = i18n.norm_lang(code)
+    nxt = request.query_params.get("next") or ""
+    if not nxt:
+        from urllib.parse import urlsplit
+        ref = request.headers.get("referer") or ""
+        host = (request.headers.get("host") or "").lower()
+        sp = urlsplit(ref)
+        if sp.netloc.lower() == host:
+            nxt = sp.path + (("?" + sp.query) if sp.query else "")
+    if not nxt.startswith("/") or nxt.startswith("//") or nxt.startswith("/lang/") or "\\" in nxt:
+        nxt = "/"
+    resp = RedirectResponse(nxt, status_code=303)
+    resp.set_cookie(i18n.COOKIE, lang, max_age=365 * 24 * 3600, path="/", samesite="lax",
+                    secure=runtime.IS_VERCEL or os.getenv("WEB_COOKIE_SECURE", "").lower() == "true")
+    return resp
+
+
+@app.get("/i18n/{lang}/dict.json")
+async def i18n_dict(lang: str):
+    lg = i18n.norm_lang(lang)
+    return JSONResponse(i18n.client_dict(lg), headers={"Cache-Control": "public, max-age=3600"})
+
+
+@app.get("/i18n/{lang}/{name}")
+async def i18n_js_file(lang: str, name: str):
+    lg = i18n.norm_lang(lang)
+    if not i18n.js_translatable(name):
+        raise HTTPException(status_code=404)
+    src = i18n.translated_js(name, lg)
+    if src is None:
+        return RedirectResponse(f"/static/{name}", status_code=302)
+    return Response(src, media_type="application/javascript; charset=utf-8",
+                    headers={"Cache-Control": "public, max-age=3600, stale-while-revalidate=86400"})
+
+
+class I18nFillRequest(BaseModel):
+    items: list[str] = Field(default_factory=list, max_length=60)
+    kind: str = Field("ui", pattern="^(ui|question)$")
+
+
+@app.post("/api/i18n/fill")
+@limiter.limit("40/minute")
+async def i18n_fill(request: Request, body: I18nFillRequest):
+    """Sahifada JS orqali paydo bo'lgan, hali tarjima qilinmagan o'zbekcha matnlar (mijoz yuboradi)."""
+    lang = i18n.lang_from_request(request)
+    items = [x for x in body.items if isinstance(x, str) and 0 < len(x) <= 3000 and i18n.looks_uzbek(x)]
+    if lang == i18n.DEFAULT or not items or sum(len(x) for x in items) > 40000:
+        return JSONResponse({"t": {}})
+    tr = await i18n.translate_texts(items, lang, body.kind, budget=10.0)
+    return JSONResponse({"t": tr})
+
+
 @app.get("/static/qfig/{name}")
 async def serve_qfig(name: str):
     """Admin yuklagan chizmalar: avval baza, keyin (lokal) disk."""
@@ -3198,7 +3319,7 @@ async def api_profile_export(request: Request):
 async def api_profile_delete(request: Request, body: AccountDeleteRequest):
     user = await require_user(request)
     _require_fetch_header(request)
-    if body.confirm != "O'CHIRISH":
+    if (body.confirm or "").strip().upper().replace("ʻ", "'").replace("‘", "'").replace("’", "'") not in ("O'CHIRISH", "ЎЧИРИШ"):
         raise HTTPException(status_code=400, detail="Tasdiqlash so'zini to'g'ri yozing.")
     if not verify_password(body.password, user.password_hash):
         raise HTTPException(status_code=400, detail="Parol noto'g'ri.")
@@ -3240,6 +3361,7 @@ async def quiz_review_page(request: Request, quiz_id: int):
         questions = []
 
     certificate = await db.get_certificate_by_quiz_log_id(quiz.id)
+    questions = await i18n.translate_questions(questions, quiz.subject)   # v275: tanlangan tilda
 
     return templates.TemplateResponse(request, "quiz_review.html", {
         "user": user,
@@ -3613,10 +3735,13 @@ async def _tiered_topics_payload(user, subject: str, mode: str) -> dict:
 
 def _public_question(q: dict) -> dict:
     """Brauzerga FAQAT savol, variantlar va ko'rinish ma'lumotlari yuboriladi (to'g'ri javobsiz)."""
-    return {
+    out = {
         "question": q["question"], "options": q.get("options") or [], "style": q.get("style") or {},
         "figure": q.get("figure") or {}, "type": q.get("qtype") or "closed", "section": q.get("section") or "",
     }
+    if i18n.current.get() != i18n.DEFAULT:
+        out["_s"] = q.get("subject") or ""      # v275: tarjima uchun (i18n_middleware olib tashlaydi)
+    return out
 
 
 @app.get("/api/exam-info")
@@ -4272,7 +4397,13 @@ async def api_tts(request: Request, body: TtsRequest):
         raise HTTPException(status_code=401, detail="Avval tizimga kiring.")
 
     clean_text = prompt_safety.sanitize_user_text(body.text, tts_module.MAX_TTS_TEXT_LENGTH)
-    got = await tts_module.synthesize_any(clean_text, lang=body.lang, voice_gender=body.voice, rate=body.rate)
+    tts_lang = body.lang
+    _site = i18n.current.get()
+    if _site in ("ru", "en", "tr") and body.lang == "uz":
+        tts_lang = _site                      # v275: javob sayt tilida — ovoz ham shu tilda
+    elif _site == "uzc" and body.lang == "uz":
+        clean_text = i18n.to_latin(clean_text)   # o'zbek ovozi lotin yozuvini aniq o'qiydi
+    got = await tts_module.synthesize_any(clean_text, lang=tts_lang, voice_gender=body.voice, rate=body.rate)
     audio_bytes, audio_mime = got if got else (None, "audio/mpeg")
     if audio_bytes is None:
         # Zaxira: server tomonida ovoz generatsiya qilinmadi (masalan internet

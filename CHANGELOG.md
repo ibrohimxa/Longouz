@@ -1,3 +1,12 @@
+## v275 — 2026-11-28
+- **Til tanlash**: saytda 5 til — O'zbekcha (asosiy), Ўзбекча (kirill), Русский, English, Türkçe. Tepadagi menyuda bayroq rangli UZ · ЎЗ · RU · EN · TR tugmasi; tanlov eslab qolinadi. Admin panel o'zgarmaydi (doim o'zbekcha).
+- Saytdagi barcha matnlar tanlangan tilga o'giriladi: sahifalar, menyular, tugmalar, xabarlar, mavzu nomlari, formulalar varag'i, davriy jadval, brauzer oynalari.
+- **Savollar** ham tanlangan tilda (matematika, fizika, kimyo, biologiya, tarix). Ingliz, rus va ona tili savollari o'girilmaydi — ular shu tilning o'zini tekshiradi. Bazadagi yangi matnlar Gemini orqali bir marta tarjima qilinib, bazada saqlanadi (i18n_cache).
+- **AI ustoz** va IELTS baholashlari tanlangan tilda javob beradi; ovoz ham shu tilda.
+- **Telefonlar** (J1 mini 320px dan Redmi Note 8 393px gacha): sarlavha tugmalari sig'adi, hech narsa ekrandan chiqmaydi; pastki menyuda nomlar "..." bilan kesilmaydi, ikki qatorga o'raladi.
+- **Logotip**: boyqush va "LongoUZ" yozuvi yaqinlashtirildi, yozuv biroz kichikroq.
+- Lug'atlar: i18n/*.json; yangi matn qo'shilsa — `python tools/i18n_extract.py`, tarjimani i18n/src/*.tsv ga yozib `python tools/i18n_build.py`.
+
 ## v274 — 2026-11-28
 - Tarif oynasidagi karta: turi raqam boshidan jonli aniqlanadi va karta rangi/belgisi o'zgaradi. Boshida UzCard; 8600/5614 UzCard, 9860 HUMO, 4 Visa, 51–55 va 2221–2720 Mastercard, 2200–2204 Mir, 62 UnionPay, 34/37 American Express (15 xona), 35 JCB, 50/56–69 Maestro, boshqasi — "Karta".
 - Server ham shu turlarni taniydi (xarid yozuvida to'g'ri tur saqlanadi).

@@ -28,9 +28,9 @@
           </h1>
           {% set _lv = {"boshlangich": "Boshlang'ich", "ortacha": "O'rtacha", "yuqori": "Yuqori"} %}
           {% set _parts = [] %}
-          {% if subject_name and subject_name|string not in ("None", "") %}{% set _ = _parts.append(subject_name) %}{% endif %}
-          {% if stats.level %}{% set _ = _parts.append((_lv.get(stats.level) or stats.level|capitalize) ~ " daraja") %}{% endif %}
-          {% if stats.certificate_type and stats.certificate_type != 'none' %}{% set _ = _parts.append(stats.certificate_type|upper ~ " tayyorgarligi") %}{% endif %}
+          {% if subject_name and subject_name|string not in ("None", "") %}{% set _ = _parts.append(lz_t(subject_name)) %}{% endif %}
+          {% if stats.level %}{% set _ = _parts.append(lz_t((_lv.get(stats.level) or stats.level|capitalize) ~ " daraja")) %}{% endif %}
+          {% if stats.certificate_type and stats.certificate_type != 'none' %}{% set _ = _parts.append(lz_t(stats.certificate_type|upper ~ " tayyorgarligi")) %}{% endif %}
           <p>{{ _parts|join(" · ") if _parts else "Fan va darajani pastdagi bo'limda tanlang" }}</p>
         </div>
       </div>

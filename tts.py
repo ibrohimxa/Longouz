@@ -40,6 +40,7 @@ VOICES = {
     ("uz", "male"): "uz-UZ-SardorNeural", ("uz", "female"): "uz-UZ-MadinaNeural",
     ("ru", "male"): "ru-RU-DmitryNeural", ("ru", "female"): "ru-RU-SvetlanaNeural",
     ("en", "male"): "en-US-AndrewNeural", ("en", "female"): "en-US-AvaNeural",
+    ("tr", "male"): "tr-TR-AhmetNeural", ("tr", "female"): "tr-TR-EmelNeural",
 }
 
 MAX_TTS_TEXT_LENGTH = 800  # bitta javobni ovozga aylantirish uchun yetarli, ammo cheklangan
@@ -53,6 +54,7 @@ _TTS_STYLE = {
     "uz": "O'zbek tilida, tabiiy, iliq va xotirjam o'qituvchi ovozida, ravon va aniq talaffuz bilan o'qing:",
     "ru": "Прочитай по-русски естественным, тёплым и спокойным голосом учителя:",
     "en": "Read in a natural, warm, calm and clear teacher voice:",
+    "tr": "Doğal, sıcak, sakin ve net bir öğretmen sesiyle Türkçe oku:",
 }
 _TTS_BAD_MODEL: dict = {}
 

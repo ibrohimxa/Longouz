@@ -21,3 +21,4 @@ deploy_config.txt
 
 # lokal HTTPS sertifikatlari
 certs/
+i18n/missing_*.txt

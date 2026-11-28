@@ -50,6 +50,18 @@ def _get_client() -> genai.Client | None:
     return _client
 
 
+def _lang_sys(text: str) -> str:
+    """v275: sayt tili o'zbekcha bo'lmasa — izoh/feedback matnlari shu tilda yozilsin (JSON kalitlari o'zgarmaydi)."""
+    try:
+        import i18n
+        rule = i18n.ai_rule()
+    except Exception:  # noqa: BLE001
+        rule = ""
+    if not rule:
+        return text
+    return text.replace(", o'zbek tilida.", ".") + " JSON kalitlari o'zgarmaydi, lekin ichidagi izoh/feedback matnlari: " + rule
+
+
 def is_gemini_configured() -> bool:
     return _get_client() is not None
 
@@ -477,7 +489,7 @@ async def evaluate_free_answer(question: str, user_answer: str, subject: str, le
             model=ai_keys.get("GEMINI_MODEL", GEMINI_MODEL),
             contents=prompt,
             config={
-                "system_instruction": "Siz adolatli o'qituvchisiz. Faqat JSON qaytaring.",
+                "system_instruction": _lang_sys("Siz adolatli o'qituvchisiz. Faqat JSON qaytaring."),
                 "max_output_tokens": 400,
                 "automatic_function_calling": _NO_AFC_CONFIG,
             },
@@ -513,7 +525,7 @@ async def evaluate_speaking(topic_title: str, qa_pairs: list[dict], level: str =
             model=ai_keys.get("GEMINI_MODEL", GEMINI_MODEL),
             contents=prompt,
             config={
-                "system_instruction": "Siz IELTS Speaking baholovchisisiz. Faqat JSON qaytaring, o'zbek tilida.",
+                "system_instruction": _lang_sys("Siz IELTS Speaking baholovchisisiz. Faqat JSON qaytaring, o'zbek tilida."),
                 "max_output_tokens": 700,
                 "automatic_function_calling": _NO_AFC_CONFIG,
             },
@@ -545,7 +557,7 @@ async def evaluate_writing(topic_title: str, prompt_en: str, essay_text: str) ->
             model=ai_keys.get("GEMINI_MODEL", GEMINI_MODEL),
             contents=prompt,
             config={
-                "system_instruction": "Siz IELTS Writing baholovchisisiz. Faqat JSON qaytaring, o'zbek tilida.",
+                "system_instruction": _lang_sys("Siz IELTS Writing baholovchisisiz. Faqat JSON qaytaring, o'zbek tilida."),
                 "max_output_tokens": 700,
                 "automatic_function_calling": _NO_AFC_CONFIG,
             },

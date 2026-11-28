@@ -832,6 +832,56 @@ class QFigure(Base):
     created_at: Mapped[datetime] = mapped_column(DateTime, default=datetime.utcnow)
 
 
+class I18nCache(Base):
+    """v275: tarjima keshi — bazadan kelgan matnlar (mavzular, savollar, xabarlar) tanlangan tilga bir marta
+    tarjima qilinadi va shu yerda saqlanadi (keyingi safar Gemini chaqirilmaydi)."""
+    __tablename__ = "i18n_cache"
+    key: Mapped[str] = mapped_column(String(50), primary_key=True)   # "<til>:<sha1>"
+    src: Mapped[str] = mapped_column(Text, default="")
+    dst: Mapped[str] = mapped_column(Text, default="")
+    created_at: Mapped[datetime] = mapped_column(DateTime, default=datetime.utcnow)
+
+
+async def i18n_cache_get(lang: str, hashes: list[str]) -> dict:
+    if not hashes:
+        return {}
+    keys = [f"{lang}:{h}" for h in hashes]
+    out = {}
+    async with async_session() as session:
+        for i in range(0, len(keys), 400):
+            rows = (await session.execute(select(I18nCache.key, I18nCache.dst).where(I18nCache.key.in_(keys[i:i + 400])))).all()
+            for k, d in rows:
+                out[k.split(":", 1)[1]] = d
+    return out
+
+
+async def i18n_cache_put(lang: str, items: dict) -> None:
+    """items: {sha1: (asl, tarjima)}"""
+    if not items:
+        return
+    async with async_session() as session:
+        keys = [f"{lang}:{h}" for h in items]
+        have = set((await session.execute(select(I18nCache.key).where(I18nCache.key.in_(keys)))).scalars().all())
+        for h, (src, dst) in items.items():
+            k = f"{lang}:{h}"
+            if k not in have:
+                session.add(I18nCache(key=k, src=src[:20000], dst=dst[:20000]))
+        try:
+            await session.commit()
+        except Exception:  # noqa: BLE001  (boshqa instans bir vaqtda yozgan bo'lsa)
+            await session.rollback()
+
+
+async def i18n_cache_stats() -> dict:
+    async with async_session() as session:
+        rows = (await session.execute(select(I18nCache.key))).scalars().all()
+    out: dict = {}
+    for k in rows:
+        lg = k.split(":", 1)[0]
+        out[lg] = out.get(lg, 0) + 1
+    return out
+
+
 # ---------------- MOCK-VARIANTLAR ----------------
 async def create_mock(subject: str, mode: str, name: str, variant_no: int, ids: list[int], min_plan: int,
                       created_by: str = "", time_minutes: int = 0) -> "MockTest":
@@ -2416,13 +2466,14 @@ def _question_to_dict(q: "Question") -> dict:
     if (q.qtype or "closed") == "open":
         accept = [str(a) for a in _json.loads(q.options_json or "[]")]
         return {
-            "id": q.id, "mock_test": q.mock_test, "topic": q.topic, "question": q.question,
+            "id": q.id, "subject": q.subject, "mock_test": q.mock_test, "topic": q.topic, "question": q.question,
             "options": [], "accept": accept, "answer_text": accept[0] if accept else "", "correct_index": -1,
             "explanation": q.explanation, "style": _parse_style(q.style_json), "figure": _parse_figures(q.figure_json),
             "difficulty": q.difficulty or 0, "block": q.block or "", "qtype": "open", "grade": q.grade or 0,
         }
     return {
         "id": q.id,
+        "subject": q.subject,
         "mock_test": q.mock_test,
         "topic": q.topic,
         "question": q.question,
