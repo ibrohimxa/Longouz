@@ -1426,6 +1426,9 @@
 "Bilim sari keyingi <span>qadamingiz</span>": [
 "tpl"
 ],
+"Bilimingizni oshiring va maqsadlaringizga yaqinlashing.": [
+"tpl"
+],
 "Bingbot": [
 "py"
 ],
@@ -6866,6 +6869,9 @@
 "Qon tarkibi va qon hujayralari": [
 "db"
 ],
+"Qor yog'ishini yoqish yoki o'chirish": [
+"tpl"
+],
 "Qoraxoniylar davlatining barpo etilishi": [
 "db"
 ],
@@ -9058,6 +9064,12 @@
 "Yangi xabar yozish": [
 "tpl"
 ],
+"Yangi yil —<br>yangi yutuqlar!": [
+"tpl"
+],
+"Yangi yil<br>muborak!": [
+"tpl"
+],
 "Yangilanish": [
 "py"
 ],
@@ -10160,6 +10172,9 @@
 "tpl"
 ],
 "— to'g'ri javob": [
+"tpl"
+],
+"“Yangi yil — yangi imkoniyatlar!”": [
 "tpl"
 ],
 "№{0}: obyekt emas": [

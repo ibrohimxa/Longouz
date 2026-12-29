@@ -1,3 +1,12 @@
+## v277 — 2026-12-29
+- **Qishki / Yangi yil ko'rinishi** butun ommaviy saytda: bosh sahifa, kirish, ro'yxatdan o'tish, kabinet, testlar, AI repetitor, tariflar, profil, yordam va boshqa barcha sahifalar. Admin panel o'zgarmadi.
+- Yog'ayotgan qor animatsiyasi (oldingi va orqa qatlam), kartalar ustida qor qirralari, archa chiroqlari, qor odam, sovg'alar, LongoUZ kitobini o'qiyotgan robot, uycha manzarasi, Qorbobo banneri.
+- Tungi rejim — oydin kecha, kunduzgi rejim — quyoshli qishki kun (alohida rasmlar).
+- Kabinet tepasida va kirish sahifalarida qor tugmasi: yog'ayotgan qorni yoqadi/o'chiradi, tanlov eslab qolinadi. "Harakatni kamaytirish" yoqilgan qurilmada qor qimirlamaydi. Test ishlash sahifasida qor faqat fonda.
+- AI chat oynasi tepasidagi yumaloq nur o'rniga avvalgidek boyqush logotipi qaytarildi. Boyqush logotipining o'zi hech qayerda o'zgarmadi.
+- Yangi matnlar 5 tilda (i18n/src/winter.tsv).
+- Bayramdan keyin o'chirish: Vercel'da `LZ_WINTER=0` muhit sozlamasi — sayt avvalgi ko'rinishiga qaytadi. Fayllar: static/winter.css, static/winter.js, static/winter/*.webp.
+
 ## v276 — 2026-11-29
 - Bosh sahifada (telefonda) til menyusi ochilganda tillar ko'rinmay qolardi — tuzatildi: UZ tugmasini bosganda 5 til pastga ochiladi va istalganini tanlash mumkin.
 

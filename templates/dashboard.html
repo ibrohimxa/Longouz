@@ -72,11 +72,13 @@
 {% if d %}
       <!-- HERO -->
       <section class="dash-hero lz-rise">
+        {% if winter_on() %}<i class="wn-heroimg" aria-hidden="true"></i>{% endif %}
         <div class="dash-hero-text">
           <span class="dash-hero-chip">LONGOUZ · {{ subject_name|upper }} · {{ (user.certificate_type or 'dtm')|upper }}</span>
           <h1>Xush kelibsiz, <em>{{ user.first_name or "do'stim" }}</em>!</h1>
-          <p class="dash-quote">“{{ quote }}”</p>
-          <p class="dash-sub">Bugun ham o'zingizning eng yaxshi versiyangiz sari bir qadam tashlang.</p>
+          {% if winter_on() %}<p class="dash-quote">“Yangi yil — yangi imkoniyatlar!”</p>
+          <p class="dash-sub">Bilimingizni oshiring va maqsadlaringizga yaqinlashing.</p>{% else %}<p class="dash-quote">“{{ quote }}”</p>
+          <p class="dash-sub">Bugun ham o'zingizning eng yaxshi versiyangiz sari bir qadam tashlang.</p>{% endif %}
           <div class="dash-hero-cta">
             <a href="/tests" class="dash-btn dash-btn-primary"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg> Testni boshlash →</a>
             <a href="#today-plan" class="dash-btn dash-btn-ghost"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg> Bugungi rejani ochish</a>
@@ -151,6 +153,8 @@
           <div><span class="dash-kpi-label">Streak</span><strong>{{ d.streak }} kun</strong><small>{{ "Ajoyib davom eting!" if d.streak else "Bugun boshlang!" }}</small></div>
         </article>
       </section>
+
+      {% if winter_on() %}<section class="wn-banner"><i class="g" aria-hidden="true"></i><i class="t" aria-hidden="true"></i><i class="s" aria-hidden="true"></i><strong>Yangi yil —<br>yangi yutuqlar!</strong><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v20M3.34 7l17.32 10M20.66 7L3.34 17"/><path d="M9.5 3.8L12 6.3l2.5-2.5M9.5 20.2l2.5-2.5 2.5 2.5M3.6 10.7l3.4-.9-.9-3.4M20.4 13.3l-3.4.9.9 3.4M6.1 17.6l.9-3.4-3.4-.9M17.9 6.4l-.9 3.4 3.4.9"/></svg></section>{% endif %}
 
       <div class="nz-strip" data-news-strip data-title="Yangiliklar" data-limit="6" hidden></div>
 

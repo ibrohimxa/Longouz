@@ -229,6 +229,9 @@ async def inject_fx_middleware(request: Request, call_next):
                     f'<script src="/static/fx.js?v={v}" defer></script>'
                     f'<link rel="stylesheet" href="/static/lz-lang.css?v={v}">'
                     f'<script src="/static/lz-lang.js?v={v}" defer></script>').encode()
+            if winter_on():
+                post += (f'<link rel="stylesheet" href="/static/winter.css?v={v}">'
+                         f'<script src="/static/winter.js?v={v}" defer></script>').encode()
             body = body[:j] + pre + body[j:k] + post + body[k:]
     except Exception:  # noqa: BLE001
         logger.exception("FX qo'shishda xato")
@@ -458,6 +461,14 @@ templates.env.globals["plan_prices"] = _payments.price_info
 # ko'rinishi/yashirinishi uchun — har bir route'da alohida uzatish o'rniga
 # global sifatida bir marta qo'shildi.
 templates.env.globals["google_enabled"] = oauth_google.is_enabled
+
+
+def winter_on() -> bool:
+    """v277: qishki / yangi yil ko'rinishi. O'chirish uchun muhit sozlamasida LZ_WINTER=0."""
+    return os.getenv("LZ_WINTER", "1").strip().lower() not in ("0", "off", "false", "no")
+
+
+templates.env.globals["winter_on"] = winter_on
 templates.env.globals["turnstile_active"] = turnstile.is_active_for_request
 templates.env.globals["turnstile_site_key"] = turnstile.site_key
 import seo as _seo  # noqa: E402  (v248: Google, Bing, Yandex va AI qidiruvlari uchun)

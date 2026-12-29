@@ -52,7 +52,7 @@
         <div class="hm-hero-text">
           <span class="hm-pill" data-reveal><i style="width:7px;height:7px;border-radius:50%;background:currentColor"></i>DTM · IELTS · va boshqa imtihonlar</span>
           <div class="typewriter-wrap" data-reveal data-reveal-delay="1">
-            <span class="typewriter-brand">LongoUZ</span>
+            {% if winter_on() %}<span class="typewriter-brand" translate="no">Longo<b>UZ</b><i class="wn-hat" aria-hidden="true"></i></span>{% else %}<span class="typewriter-brand">LongoUZ</span>{% endif %}
             <span class="typewriter-divider"></span>
             <span class="typewriter-text-wrap"><span id="typewriter-text"></span></span>
           </div>
@@ -64,6 +64,7 @@
           <div class="hm-proof" data-reveal data-reveal-delay="4">
             <div><b>{{ q_total_label or "Minglab" }} savol</b><small>8 ta fan bo'yicha bazada tayyor</small></div>
           </div>
+          {% if winter_on() %}<i class="wn-robot" aria-hidden="true"></i>{% endif %}
         </div>
 
         <div class="hm-stage" data-stage data-reveal data-reveal-delay="1">
@@ -88,10 +89,10 @@
     <section class="hm-live" id="live" aria-label="LongoUZ raqamlarda">
       <div class="hm-wrap">
         <div class="hm-live-grid" id="hm-live-grid">
-          <div class="hm-live-card" data-k="users"><b data-v="0">0</b><span>o'quvchi</span></div>
-          <div class="hm-live-card" data-k="tests"><b data-v="0">0</b><span>yechilgan test</span></div>
-          <div class="hm-live-card" data-k="questions"><b data-v="0">0</b><span>savol bazada</span></div>
-          <div class="hm-live-card" data-k="accuracy" data-suffix="%"><b data-v="0">0%</b><span>o'rtacha natija</span></div>
+          <div class="hm-live-card" data-k="users">{% if winter_on() %}<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 12a4 4 0 100-8 4 4 0 000 8z" fill="currentColor"/><path d="M5.5 20a6.5 6.5 0 0113 0z" fill="currentColor"/><path d="M4 11.5a2.6 2.6 0 01.6-4.7M20 11.5a2.6 2.6 0 00-.6-4.7M1.5 18.5a4 4 0 012.3-4M22.5 18.5a4 4 0 00-2.3-4"/></svg>{% endif %}<b data-v="0">0</b><span>o'quvchi</span></div>
+          <div class="hm-live-card" data-k="tests">{% if winter_on() %}<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11v8a2 2 0 01-2 2H6a2 2 0 01-2-2V5a2 2 0 012-2h9"/><path d="M8.5 11.5l3.5 3.5L21.5 5"/><path d="M8 7h4"/></svg>{% endif %}<b data-v="0">0</b><span>yechilgan test</span></div>
+          <div class="hm-live-card" data-k="questions">{% if winter_on() %}<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="5" rx="8" ry="2.8"/><path d="M4 5v4.7c0 1.5 3.6 2.8 8 2.8s8-1.3 8-2.8V5M4 9.7v4.7c0 1.5 3.6 2.8 8 2.8s8-1.3 8-2.8V9.7M4 14.4V19c0 1.5 3.6 2.8 8 2.8s8-1.3 8-2.8v-4.6"/></svg>{% endif %}<b data-v="0">0</b><span>savol bazada</span></div>
+          <div class="hm-live-card" data-k="accuracy" data-suffix="%">{% if winter_on() %}<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17v-3M10.5 17V10.5M16 17V7M20.5 17V3" stroke-width="3.4"/><path d="M3 21h19"/></svg>{% endif %}<b data-v="0">0%</b><span>o'rtacha natija</span></div>
           <div class="hm-live-card live" data-k="online"><b data-v="0">0</b><span><i></i>hozir saytda</span></div>
         </div>
         <div class="hm-ticker" id="hm-ticker" hidden><span class="hm-ticker-lbl"><i></i>Jonli natijalar</span><div class="hm-ticker-track"><div class="hm-ticker-run" id="hm-ticker-run"></div></div></div>
@@ -135,6 +136,7 @@
           <p>Oddiy savollaringizga tezkor javob, murakkab mavzularga esa chuqur va aniq tushuntirish. IELTS Speaking'da esa AI haqiqiy imtihonchidek jonli suhbatlashadi — siz esa faqat natijani ko'rasiz.</p>
         </div>
         <div class="hm-feats" data-reveal data-reveal-delay="1">
+          {% if winter_on() %}<i class="wn-robot" aria-hidden="true"></i>{% endif %}
           <div class="hm-feat"><span class="hm-ic" style="background:rgba(80,150,255,.15);color:#4a8bff"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg></span><span><b>Tezkor javoblar</b><small>Aniq, qisqa va amaliy javoblar</small></span></div>
           <div class="hm-feat"><span class="hm-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 016.5 17H20V3H6.5A2.5 2.5 0 004 5.5z"/></svg></span><span><b>Chuqur tushuntirish va testlar</b><small>Mavzuni bosqichma-bosqich tushuntiradi, misollar va testlar bilan mustahkamlaydi.</small></span></div>
           <i class="hm-glass"></i><i class="hm-glass b"></i>
