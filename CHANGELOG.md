@@ -1,3 +1,6 @@
+## v278 — 2026-12-29
+- Kabinetdagi yon panel yana qotib turadi: sahifa pastga tushirilganda tepaga ko'tarilib ketmaydi (v277 dagi qor qirrasi uni bekor qilib qo'ygan edi).
+
 ## v277 — 2026-12-29
 - **Qishki / Yangi yil ko'rinishi** butun ommaviy saytda: bosh sahifa, kirish, ro'yxatdan o'tish, kabinet, testlar, AI repetitor, tariflar, profil, yordam va boshqa barcha sahifalar. Admin panel o'zgarmadi.
 - Yog'ayotgan qor animatsiyasi (oldingi va orqa qatlam), kartalar ustida qor qirralari, archa chiroqlari, qor odam, sovg'alar, LongoUZ kitobini o'qiyotgan robot, uycha manzarasi, Qorbobo banneri.

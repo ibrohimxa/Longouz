@@ -34,7 +34,6 @@ html.wn-still .wn-front{display:none}
 .wn-capf{left:-4px;right:-4px;top:-13px;height:30px;background:url(winter/cap-full.webp) center top/100% 100% no-repeat}
 .wn-corner{position:absolute;left:0;bottom:0;width:150px;height:46px;pointer-events:none;background:url(winter/corner-bl.webp) left bottom/contain no-repeat;filter:var(--wn-capsh)}
 .wn-corner.r{left:auto;right:0;transform:scaleX(-1)}
-.wn-host{position:relative}
 .wn-host.wn-ov{overflow:visible!important}
 
 /* ---------- manzara: archa, sovg'alar, qor odam, o'rmon ---------- */
