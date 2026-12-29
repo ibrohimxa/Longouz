@@ -8,3 +8,22 @@ yangi yutuqlar!	новые победы!	new achievements!	yeni başarılar!
 Yangi yil	С Новым	Happy	Mutlu
 muborak!	годом!	New Year!	yıllar!
 Qor yog'ishini yoqish yoki o'chirish	Включить или выключить снег	Turn the snow on or off	Karı aç veya kapat
+Yangi yil sovg'asi: Pro tarifi 2 oy bepul	Новогодний подарок: тариф Pro 2 месяца бесплатно	New Year gift: 2 months of Pro free	Yılbaşı hediyesi: Pro 2 ay ücretsiz
+Karta kerak emas. 2 oydan keyin hisobingiz o'zi Free tarifga qaytadi, hech qanday pul yechilmaydi.	Карта не нужна. Через 2 месяца аккаунт сам вернётся на тариф Free, деньги не списываются.	No card needed. After 2 months your account returns to Free by itself, and nothing is charged.	Kart gerekmez. 2 ay sonra hesabınız kendiliğinden Free tarifesine döner, hiçbir ücret alınmaz.
+2 oy bepul olish	Получить 2 месяца бесплатно	Get 2 months free	2 ay ücretsiz al
+2 oy bepul	2 месяца бесплатно	2 months free	2 ay ücretsiz
+Pro tarifingiz faol — Yangi yil muborak!	Ваш тариф Pro активен — с Новым годом!	Your Pro plan is active. Happy New Year!	Pro tarifeniz etkin. Mutlu yıllar!
+Bepul muddat: {{ gift.active_until }} gacha. Keyin hisobingiz o'zi Free tarifga qaytadi.	Бесплатно до {{ gift.active_until }}. Затем аккаунт сам вернётся на тариф Free.	Free until {{ gift.active_until }}. After that your account returns to Free by itself.	{{ gift.active_until }} tarihine kadar ücretsiz. Sonra hesabınız kendiliğinden Free tarifesine döner.
+Yangi yil: 2 oy bepul	Новый год: 2 месяца бесплатно	New Year: 2 months free	Yılbaşı: 2 ay ücretsiz
+Karta kerak emas · taklif {{ promo().until }} gacha	Карта не нужна · предложение до {{ promo().until }}	No card needed · offer ends {{ promo().until }}	Kart gerekmez · teklif {{ promo().until }} tarihine kadar
+Bepul olish →	Получить →	Get it free →	Ücretsiz al →
+Pro 2 oy bepul	Pro 2 месяца бесплатно	Pro free for 2 months	Pro 2 ay ücretsiz
+Yangi yil sovg'asi, karta kerak emas	Новогодний подарок, карта не нужна	New Year gift, no card needed	Yılbaşı hediyesi, kart gerekmez
+Yangi yil bayramingiz bilan!	С Новым годом!	Happy New Year!	Yeni yılınız kutlu olsun!
+Sizga sovg'a: <b>2 oy bepul Pro</b>	Вам подарок: <b>2 месяца Pro бесплатно</b>	A gift for you: <b>2 free months of Pro</b>	Size hediye: <b>2 ay ücretsiz Pro</b>
+Pro tarifi bugundan ochildi va {{ _gift }} gacha bepul. Karta kerak emas, muddat tugagach hech qanday pul yechilmaydi.	Тариф Pro открыт с сегодняшнего дня и бесплатен до {{ _gift }}. Карта не нужна, по окончании срока деньги не списываются.	Pro is active from today and free until {{ _gift }}. No card needed, and nothing is charged when it ends.	Pro bugünden itibaren açık ve {{ _gift }} tarihine kadar ücretsiz. Kart gerekmez, süre bitince ücret alınmaz.
+Har {{ _gl.ai_window_hours }} soatda {{ _gl.ai_daily }} ta AI savol	{{ _gl.ai_daily }} вопросов к AI каждые {{ _gl.ai_window_hours }} часов	{{ _gl.ai_daily }} AI questions every {{ _gl.ai_window_hours }} hours	Her {{ _gl.ai_window_hours }} saatte {{ _gl.ai_daily }} AI sorusu
+To'liq imtihon va DTM blok mock	Полный экзамен и блочный мок ДТМ	Full exams and the DTM block mock	Tam sınav ve DTM blok denemesi
+Rahmat, boshladik!	Спасибо, начинаем!	Thanks, let's start!	Teşekkürler, başlayalım!
+Yangi yil sovg'asi: ro'yxatdan o'ting va 2 oy bepul Pro oling	Новогодний подарок: зарегистрируйтесь и получите 2 месяца Pro бесплатно	New Year gift: sign up and get 2 free months of Pro	Yılbaşı hediyesi: kaydolun, 2 ay ücretsiz Pro kazanın
+<strong>Pro 2 oy bepul</strong> Yangi yil sovg'asi, karta kerak emas	<strong>Pro 2 месяца бесплатно</strong> Новогодний подарок, карта не нужна	<strong>Pro free for 2 months</strong> New Year gift, no card needed	<strong>Pro 2 ay ücretsiz</strong> Yılbaşı hediyesi, kart gerekmez

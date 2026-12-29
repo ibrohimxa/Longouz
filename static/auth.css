@@ -150,3 +150,7 @@ html[data-theme="light"] .au-wave .w1{fill:rgba(0, 211, 77,.14)}html[data-theme=
 .au-hint-fix{margin-left:6px;padding:3px 10px;border-radius:999px;border:1px solid currentColor;background:transparent;color:inherit;font:inherit;font-size:.8rem;cursor:pointer}
 html[data-theme="light"] .au-email-hint.is-ok{color:#00b843}
 html[data-theme="light"] .au-email-hint.is-warn{color:#a8650a}
+
+/* v279: ro'yxatdan o'tish kartasidagi sovg'a yozuvi */
+.au-gift{margin:12px 0 0;padding:9px 14px;border-radius:12px;background:rgba(226,59,59,.16);border:1px solid rgba(255,110,110,.45);color:#ffd9a0;font-weight:700;font-size:.9rem;line-height:1.4}
+html[data-theme="light"] .au-gift{background:#fdeceb;border-color:#f0aaa6;color:#9c1f1f}

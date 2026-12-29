@@ -8,12 +8,14 @@
      o'ting" kartasi ko'rsatilar edi).
      ============================================================================ -->
 {% if user and user.plan == 'free' %}
-<a href="/plans" class="sidebar-pro-card">
+<a href="/plans{{ '?gift=1' if promo() else '' }}" class="sidebar-pro-card">
   <span class="sidebar-pro-badge">PRO</span>
   <span class="sidebar-pro-text">
-    <strong>Pro'ga o'ting</strong>
+    {% if promo() %}<strong>Pro 2 oy bepul</strong>
+    Yangi yil sovg'asi, karta kerak emas
+    {% else %}<strong>Pro'ga o'ting</strong>
     Barcha fanlar, cheksiz AI va batafsil statistika
-  </span>
+    {% endif %}  </span>
   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="sidebar-pro-arrow"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
 </a>
 {% include "_pro_lock_modal.html" %}

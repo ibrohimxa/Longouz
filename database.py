@@ -162,11 +162,11 @@ PLAN_LIMITS = {
     #
     # ULTRA = ANIQ PRO'NING 3 BAROBARI (foydalanuvchi qat'iy talabi: "hammasi
     # 3x bo'lsin") — ilgari "cheksiz" edi, endi aniq raqam: 35*3=105 savol/
-    # mavzu, 30*3=90 kunlik AI savol. Mavzular soni ham xuddi shunday (pastga,
+    # mavzu, 60*3=180 AI savol (v279: Pro 30 dan 60 ga, Ultra 90 dan 180 ga oshirildi). Mavzular soni ham xuddi shunday (pastga,
     # get_topic_unlock_count'ga qarang: 100*3=300).
     "free":  {"ai_daily": 15, "full_mock_access": False, "topic_question_count": 25, "ai_window_hours": 3},
-    "pro":   {"ai_daily": 30, "full_mock_access": True, "topic_question_count": 60, "ai_window_hours": 5},
-    "ultra": {"ai_daily": 90, "full_mock_access": True, "topic_question_count": 125, "ai_window_hours": 5},
+    "pro":   {"ai_daily": 60, "full_mock_access": True, "topic_question_count": 60, "ai_window_hours": 5},
+    "ultra": {"ai_daily": 180, "full_mock_access": True, "topic_question_count": 125, "ai_window_hours": 5},
 }
 
 

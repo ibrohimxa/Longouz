@@ -1,3 +1,10 @@
+## v279 — 2026-12-29
+- **Yangi yil sovg'asi: Pro 2 oy bepul.** Free hisob kabinetga kirganda (yangi yoki eski, email yoki Google orqali) Pro o'zi ochiladi va ekranda bir marta tabrik oynasi chiqadi. Muddat kirgan kundan 2 oy; tugagach hisob o'zi Free'ga qaytadi. Har hisobga bir marta. Pro/Ultra hisoblarga tegilmaydi.
+- Sovg'a 31.01.2027 gacha beriladi. Vercel sozlamalari: `LZ_PROMO=0` — o'chirish, `LZ_PROMO_UNTIL=2027-02-15` — oxirgi kunni o'zgartirish. Berilgan sovg'alar admin paneldagi to'lovlar ro'yxatida "Sovg'a (bepul)" deb ko'rinadi.
+- **AI limitlari oshirildi:** Pro 30 dan 60 ga, Ultra 90 dan 180 ga (5 soatda). Free o'zgarmadi.
+- Bosh sahifa, ro'yxatdan o'tish, tariflar va Pro oynasida sovg'a haqida yozuv (5 tilda).
+- Boyqush logotipiga kichik, qiyshiq yangi yil qalpoqchasi — barcha joyda. Boyqushning o'lchami va joyi o'zgarmadi.
+
 ## v278 — 2026-12-29
 - Kabinetdagi yon panel yana qotib turadi: sahifa pastga tushirilganda tepaga ko'tarilib ketmaydi (v277 dagi qor qirrasi uni bekor qilib qo'ygan edi).
 

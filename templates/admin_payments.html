@@ -43,7 +43,7 @@
               <td>{{ p.card_exp }}</td>
               <td>{{ p.valid_until.strftime('%d.%m.%Y') if p.valid_until else '—' }}</td>
               <td>{{ p.created_at.strftime('%d.%m.%Y %H:%M') if p.created_at else '' }}</td>
-              <td><span class="plan-badge plan-badge-{{ p.plan }}">{{ 'Faol' if p.status == 'demo' else p.status }}</span></td>
+              <td><span class="plan-badge plan-badge-{{ p.plan }}">{{ {'demo': 'Faol', 'promo': "Sovg'a (bepul)", 'promo_end': "Sovg'a tugagan"}.get(p.status, p.status) }}</span></td>
             </tr>
           {% else %}
             <tr><td colspan="10" style="text-align:center;opacity:.7;padding:24px">Hali xarid yo'q.</td></tr>

@@ -457,6 +457,9 @@ templates = Jinja2Templates(directory=os.path.join(BASE_DIR, "templates"))
 templates.env.globals["admin_prefix"] = ADMIN_PREFIX
 import payments as _payments  # noqa: E402  (v244: tarif narxlari — yagona manba)
 templates.env.globals["plan_prices"] = _payments.price_info
+templates.env.globals["promo"] = _payments.promo_info   # v279: yangi yil sovg'asi — Pro 2 oy bepul
+templates.env.globals["gift_new"] = lambda request: getattr(request.state, "gift_new", "")
+templates.env.globals["gift_limits"] = lambda: db.get_plan_limits(_payments.PROMO_PLAN)
 # Google tugmasi barcha login/register sahifalarida (xato holatlarida ham)
 # ko'rinishi/yashirinishi uchun — har bir route'da alohida uzatish o'rniga
 # global sifatida bir marta qo'shildi.
@@ -766,8 +769,25 @@ async def get_current_user(request: Request) -> db.WebUser | None:
     user = await db.get_user_by_id(user_id)
     if user is None:
         request.state.drop_session = True
+    elif user.plan == _payments.PROMO_PLAN:
+        try:
+            if await _payments.expire_promo(user):   # bepul Pro muddati tugagan bo'lsa — Free
+                user = await db.get_user_by_id(user_id)
+        except Exception:  # noqa: BLE001
+            logger.exception("Sovg'a muddatini tekshirib bo'lmadi")
+    elif user.plan == "free" and request.method == "GET" and request.url.path in GIFT_PATHS:
+        try:
+            until = await _payments.auto_gift(user)     # v279: kabinetga kirganda Pro 2 oy bepul
+            if until:
+                request.state.gift_new = until          # shu sahifada tabrik oynasi chiqadi (_gift_modal.html)
+                user = await db.get_user_by_id(user_id)
+        except Exception:  # noqa: BLE001
+            logger.exception("Yangi yil sovg'asini berib bo'lmadi")
     return user
 
+
+# Yangi yil sovg'asi o'zi beriladigan sahifalar — hammasida yon panel va tabrik oynasi bor
+GIFT_PATHS = {"/dashboard", "/tests", "/tutor", "/plans", "/profile", "/block-test", "/analytics", "/billing", "/guide", "/support"}
 
 KNOWN_COOKIE = "lz_known"  # v242: bu brauzerdan avval hisobga kirilganmi (faqat belgi, maxfiy emas)
 
@@ -3186,18 +3206,35 @@ LOCKED_REASON_MESSAGES = {
 async def upgrade_page(request: Request, locked: str | None = None, plan: str | None = None, auto: str | None = None):
     user = await get_current_user(request)
     if user is None:
+        if request.query_params.get("gift") == "1" and _payments.promo_info():
+            return RedirectResponse("/register?next=/plans%3Fgift%3D1", status_code=302)
         return RedirectResponse("/register?plan=pro", status_code=302)
+    gift = await _payments.promo_state(user)
     plan_limits = {p: db.get_plan_limits(p) for p in ("free", "pro", "ultra")}
     # Ro'yxatdan o'tishda Pro/Ultra tanlangan bo'lsa, onboarding tugagach shu
     # yerga "auto=1" bilan tushadi — karta kiritish oynasi darhol ochiladi.
     auto_open_plan = plan if (auto == "1" and plan in ("pro", "ultra") and user.plan != plan) else None
+    if auto_open_plan == "pro" and gift["can_claim"]:
+        auto_open_plan = None   # bepul olish mumkin — karta oynasini ochmaymiz
     return templates.TemplateResponse(request, "upgrade.html", {
         "user": user,
         "plan_limits": plan_limits,
         "locked_message": LOCKED_REASON_MESSAGES.get(locked or ""),
         "auto_open_plan": auto_open_plan,
+        "gift": gift,
         "card_error": (request.query_params.get("card_error") or "")[:160],
     })
+
+
+@app.post("/plans/gift", response_class=HTMLResponse)
+@limiter.limit("10/minute")
+async def claim_gift(request: Request):
+    """v279: yangi yil sovg'asi — Pro 2 oy bepul, kartasiz, har hisobga bir marta."""
+    user = await get_current_user(request)
+    if user is None:
+        return RedirectResponse("/register?next=/plans%3Fgift%3D1", status_code=302)
+    await _payments.claim_promo(user)
+    return RedirectResponse("/plans?gift=1", status_code=302)
 
 
 @app.post("/plans", response_class=HTMLResponse)

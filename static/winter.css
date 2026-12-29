@@ -268,3 +268,8 @@ html[data-theme="light"] .au-reg-right::before{display:none}
 .site-footer>.wn-scene{bottom:calc(100% - 4px);--H:clamp(200px,28vw,470px);z-index:-1}
 html[data-theme="light"] #lz-resume-banner,html[data-theme="light"] #lz-resume-banner button{color:#fff!important}
 html[data-theme="light"] #lz-resume-btn{background:#fff!important;color:#0b6b30!important}
+
+/* v279: boyqush logotipi — kichik, qiyshiq qalpoqcha bilan (asl boyqush o'lchami va joyi o'zgarmaydi, qalpoq tepaga chiqib turadi) */
+img[src*="logo-owl"]{content:url(winter/owl-hat.webp);object-fit:contain;object-position:50% 100%}
+.lg-owl,.au-log-brand img,.living-owl-img{scale:1.0976;transform-origin:50% 100%;overflow:visible}
+.au-log-brand img{aspect-ratio:482/369}

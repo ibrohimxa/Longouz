@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&family=Caveat:wght@600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/static/style.css?v=273">
-  <link rel="stylesheet" href="/static/purchase.css?v=274">
+  <link rel="stylesheet" href="/static/purchase.css?v=279">
   <script src="/static/theme-init.js?v=247"></script>
 </head>
 <body data-logged-in="true">
@@ -36,6 +36,21 @@
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width:20px;height:20px;flex-shrink:0;color:#e6a028;"><path d="M12 9v4"/><path d="M12 17h.01"/><path d="M10.29 3.86L1.82 18a2 2 0 001.71 3h16.94a2 2 0 001.71-3L13.71 3.86a2 2 0 00-3.42 0z"/></svg>
         <span>{{ locked_message }}</span>
       </div>
+      {% endif %}
+
+      {% if gift.can_claim %}
+      <section class="gift-card" id="gift">
+        <span class="gift-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12v9H4v-9M2 7h20v5H2zM12 21V7M12 7H7.5a2.5 2.5 0 110-5C11 2 12 7 12 7zM12 7h4.5a2.5 2.5 0 100-5C13 2 12 7 12 7z"/></svg></span>
+        <div class="gift-txt"><b>Yangi yil sovg'asi: Pro tarifi 2 oy bepul</b>
+          <small>Karta kerak emas. 2 oydan keyin hisobingiz o'zi Free tarifga qaytadi, hech qanday pul yechilmaydi.</small></div>
+        <form method="post" action="/plans/gift"><button type="submit" class="gift-btn">2 oy bepul olish</button></form>
+      </section>
+      {% elif gift.active_until %}
+      <section class="gift-card is-on" id="gift">
+        <span class="gift-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12v9H4v-9M2 7h20v5H2zM12 21V7M12 7H7.5a2.5 2.5 0 110-5C11 2 12 7 12 7zM12 7h4.5a2.5 2.5 0 100-5C13 2 12 7 12 7z"/></svg></span>
+        <div class="gift-txt"><b>Pro tarifingiz faol — Yangi yil muborak!</b>
+          <small>Bepul muddat: {{ gift.active_until }} gacha. Keyin hisobingiz o'zi Free tarifga qaytadi.</small></div>
+      </section>
       {% endif %}
 
       {% set _pp = plan_prices() %}
@@ -78,6 +93,9 @@
           </ul>
           {% if user.plan == 'pro' %}
           <span class="plan-btn plan-btn-primary plan-btn-current">Joriy tarifingiz</span>
+          {% elif gift.can_claim %}
+          <p class="gift-line">Yangi yil: 2 oy bepul</p>
+          <form method="post" action="/plans/gift"><button type="submit" class="plan-btn plan-btn-primary" style="width:100%;">2 oy bepul olish</button></form>
           {% else %}
           <button type="button" class="plan-btn plan-btn-primary checkout-open-btn" style="width:100%;"
                   data-plan="pro" data-plan-name="Pro"

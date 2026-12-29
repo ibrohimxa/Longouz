@@ -199,3 +199,14 @@ html[data-theme="light"] .pm-submit{box-shadow:0 8px 20px rgba(20,160,75,.3),ins
 .pm-card[data-card-type="amex"]{background:radial-gradient(90% 120% at 85% 20%,rgba(120,200,255,.35),transparent 60%),linear-gradient(135deg,#0f4a80,#1f72cd 50%,#0d3d6e);border-color:rgba(160,210,255,.75)}
 .pm-card[data-card-type="jcb"]{background:radial-gradient(90% 120% at 85% 20%,rgba(0,159,77,.3),transparent 60%),linear-gradient(135deg,#0e2c5a,#173f7e 50%,#0f3b2a);border-color:rgba(140,200,255,.6)}
 .pm-card[data-card-type="karta"]{background:linear-gradient(135deg,#1c2a24,#2a3a33 50%,#16211c);border-color:rgba(200,220,210,.45);box-shadow:none}
+
+/* v279: sovg'a — Pro 2 oy bepul */
+.gift-card{position:relative;display:flex;align-items:center;gap:16px;margin:18px 0 4px;padding:18px 20px;border-radius:18px;border:1.5px solid rgba(29,239,106,.6);background:linear-gradient(120deg,rgba(29,239,106,.16),rgba(255,190,60,.10)),var(--bg-elevated);color:var(--ink)}
+.gift-ico{flex:none;width:48px;height:48px;border-radius:14px;display:grid;place-items:center;background:#e23b3b;color:#fff}.gift-ico svg{width:26px;height:26px}
+.gift-txt{flex:1;min-width:0}.gift-txt b{display:block;font-size:1.08rem;margin-bottom:3px}.gift-txt small{color:var(--ink-soft);font-size:.86rem;line-height:1.45}
+.gift-btn{border:0;border-radius:12px;padding:13px 22px;font:700 .95rem Inter,sans-serif;cursor:pointer;background:linear-gradient(135deg,#4fef8a,#1def6a);color:#041209;white-space:nowrap}
+.gift-btn:hover{filter:brightness(1.06)}.gift-btn:focus-visible{outline:2px solid #fff;outline-offset:2px}
+.gift-line{margin:0 0 10px;padding:7px 10px;border-radius:10px;text-align:center;font-weight:700;font-size:.86rem;background:rgba(226,59,59,.14);color:#ff8f8f}
+[data-theme="light"] .gift-line{background:#fde8e6;color:#a81f1f}
+.hm-gift .hm-promo-ico{background:#e23b3b;color:#fff}
+@media (max-width:640px){.gift-card{flex-wrap:wrap}.gift-txt{flex:1 1 60%}.gift-card form,.gift-btn{width:100%}}

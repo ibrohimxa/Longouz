@@ -12,10 +12,12 @@ Bazaga faqat: karta turi (UzCard/HUMO/Visa/Mastercard), niqoblangan raqam (8600 
 """
 from __future__ import annotations
 
+import os
 import re
+import time
 from datetime import date, datetime, timedelta
 
-from sqlalchemy import Date, DateTime, Integer, String, desc, func, select
+from sqlalchemy import Date, DateTime, Integer, String, desc, func, select, update
 from sqlalchemy.orm import Mapped, mapped_column
 
 import database as db
@@ -145,6 +147,147 @@ async def record_purchase(user_id: int, plan: str, cycle: str, card_number: str,
     except Exception:  # noqa: BLE001
         pass
     return p
+
+
+# ---------------------------------------------------------------------------
+# v279: YANGI YIL SOVG'ASI — Pro 2 oy bepul (karta kerak emas, har hisobga bir marta).
+# Olish muddati PROMO_LAST_DAY gacha; muddati tugagach hisob o'zi Free'ga qaytadi.
+# Muhit sozlamasi: LZ_PROMO=0 — o'chiradi; LZ_PROMO_UNTIL=2027-02-15 — oxirgi kunni o'zgartiradi.
+# ---------------------------------------------------------------------------
+PROMO_PLAN = "pro"
+PROMO_MONTHS = 2
+PROMO_LAST_DAY = date(2027, 1, 31)
+_promo_cache: dict[int, tuple[float, date | None]] = {}
+
+
+def _today() -> date:
+    return (datetime.utcnow() + timedelta(hours=5)).date()   # Toshkent vaqti
+
+
+def _promo_last_day() -> date:
+    try:
+        return date.fromisoformat((os.getenv("LZ_PROMO_UNTIL") or "").strip())
+    except ValueError:
+        return PROMO_LAST_DAY
+
+
+def _add_months(d: date, n: int) -> date:
+    y, m = divmod(d.month - 1 + n, 12)
+    y, m = d.year + y, m + 1
+    last = (date(y + (m == 12), m % 12 + 1, 1) - timedelta(days=1)).day
+    return date(y, m, min(d.day, last))
+
+
+def promo_info() -> dict | None:
+    """Shablonlar uchun: taklif ochiq bo'lsa {'until': '31.01.2027', 'months': 2}, aks holda None."""
+    if os.getenv("LZ_PROMO", "1").strip().lower() in ("0", "off", "false", "no") or _today() > _promo_last_day():
+        return None
+    return {"until": _promo_last_day().strftime("%d.%m.%Y"), "months": PROMO_MONTHS}
+
+
+async def _promo_row(s, user_id: int):
+    return (await s.execute(select(PlanPurchase).where(PlanPurchase.user_id == user_id, PlanPurchase.status.in_(("promo", "promo_end")))
+                            .order_by(desc(PlanPurchase.id)).limit(1))).scalar_one_or_none()
+
+
+async def promo_state(user) -> dict:
+    """{'can_claim': bool, 'active_until': '..' yoki ''} — tariflar sahifasi uchun."""
+    await _ensure()
+    async with db.async_session() as s:
+        row = await _promo_row(s, user.id)
+    live = bool(row and row.status == "promo" and row.valid_until and row.valid_until >= _today())
+    return {"can_claim": user.plan == "free" and (live or (row is None and promo_info() is not None)),
+            "active_until": row.valid_until.strftime("%d.%m.%Y") if live and user.plan == PROMO_PLAN else ""}
+
+
+async def _grant(user_id: int) -> date | None:
+    """Sovg'ani BIR MARTA beradi. Tarif va xarid yozuvi bitta tranzaksiyada: faqat Free hisobni Pro qilgan so'rov yozuv qo'shadi,
+    shu sababli bir vaqtda kelgan ikki so'rov sovg'ani ikki marta bermaydi."""
+    until = _add_months(_today(), PROMO_MONTHS)
+    async with db.async_session() as s:
+        res = await s.execute(update(db.WebUser).where(db.WebUser.id == user_id, db.WebUser.plan == "free").values(plan=PROMO_PLAN))
+        if res.rowcount != 1:
+            await s.rollback()
+            return None
+        s.add(PlanPurchase(user_id=user_id, plan=PROMO_PLAN, cycle="monthly", amount=0, card_holder="Yangi yil sovg'asi",
+                           status="promo", valid_until=until))
+        await s.commit()
+    db._cache_invalidate(user_id)
+    _promo_cache.pop(user_id, None)
+    try:
+        await db.create_notification(user_id, "plan", title="Yangi yil sovg'asi: Pro ochildi",
+                                     body=f"Pro tarifi sizga {until.strftime('%d.%m.%Y')} gacha bepul. Muddat tugagach hisobingiz "
+                                          "o'zi Free tarifga qaytadi, hech qanday pul yechilmaydi. Yangi yil muborak!")
+    except Exception:  # noqa: BLE001
+        pass
+    return until
+
+
+_no_gift: dict[int, float] = {}   # sovg'asini avval olgan Free hisoblar (har sahifada bazaga bormaslik uchun)
+
+
+async def auto_gift(user) -> str:
+    """Kabinetga kirgan Free hisobga sovg'ani o'zi beradi. Berilsa — tugash sanasi ('28.02.2027'), aks holda ''."""
+    if user.plan != "free" or not user.onboarding_done or promo_info() is None:
+        return ""
+    now = time.monotonic()
+    if now - _no_gift.get(user.id, -1e9) < 600:
+        return ""
+    await _ensure()
+    async with db.async_session() as s:
+        row = await _promo_row(s, user.id)
+    if row is not None:                      # sovg'a har hisobga bir marta
+        if len(_no_gift) > 5000:
+            _no_gift.clear()
+        _no_gift[user.id] = now
+        return ""
+    until = await _grant(user.id)
+    return until.strftime("%d.%m.%Y") if until else ""
+
+
+async def claim_promo(user) -> bool:
+    """Tariflar sahifasidagi tugma: hali olinmagan bo'lsa beradi, muddati tugamagan bo'lsa qayta yoqadi (muddat uzaymaydi)."""
+    if not (await promo_state(user))["can_claim"]:
+        return False
+    async with db.async_session() as s:
+        row = await _promo_row(s, user.id)
+    if row is None:
+        return await _grant(user.id) is not None
+    await db.admin_set_user_plan(user.id, PROMO_PLAN)
+    _promo_cache.pop(user.id, None)
+    return True
+
+
+async def expire_promo(user) -> bool:
+    """Sovg'a muddati tugagan bo'lsa hisobni Free'ga qaytaradi (True). Karta bilan olingan yoki admin bergan tarifga tegmaydi."""
+    if user.plan != PROMO_PLAN:
+        return False
+    now = time.monotonic()
+    hit = _promo_cache.get(user.id)
+    if hit is None or now - hit[0] > 600:
+        await _ensure()
+        async with db.async_session() as s:
+            row = (await s.execute(select(PlanPurchase).where(PlanPurchase.user_id == user.id)
+                                   .order_by(desc(PlanPurchase.id)).limit(1))).scalar_one_or_none()
+        if len(_promo_cache) > 5000:
+            _promo_cache.clear()
+        hit = (now, row.valid_until if row is not None and row.status == "promo" else None)
+        _promo_cache[user.id] = hit
+    if hit[1] is None or hit[1] >= _today():
+        return False
+    async with db.async_session() as s:
+        row = await _promo_row(s, user.id)
+        if row is not None and row.status == "promo":
+            row.status = "promo_end"
+            await s.commit()
+    _promo_cache.pop(user.id, None)
+    await db.admin_set_user_plan(user.id, "free")
+    try:
+        await db.create_notification(user.id, "plan", title="Bepul Pro muddati tugadi",
+                                     body="Yangi yil sovg'asi muddati tugadi va hisobingiz Free tarifga qaytdi. Natijalaringiz saqlanib qoldi.")
+    except Exception:  # noqa: BLE001
+        pass
+    return True
 
 
 async def list_purchases(limit: int = 200) -> dict:

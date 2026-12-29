@@ -6,8 +6,8 @@
     <h3 id="plock-title"><span data-plock-feature>AI repetitor</span> — Pro va Ultra tariflarida</h3>
     <p class="plock-sub">Jonli AI o'qituvchi xatolaringizni tushuntiradi, savollaringizga javob beradi va mavzuni bosqichma-bosqich o'rgatadi.</p>
     <div class="plock-plans">
-      <a class="plock-plan" href="/plans?plan=pro&auto=1">
-        <b>Pro</b><span>{{ plan_prices().pro.monthly_label }}</span>
+      <a class="plock-plan" href="/plans?{{ 'gift=1' if promo() else 'plan=pro&auto=1' }}">
+        <b>Pro</b><span>{% if promo() %}2 oy bepul{% else %}{{ plan_prices().pro.monthly_label }}{% endif %}</span>
         <small>AI repetitor, barcha fanlar, batafsil statistika</small>
       </a>
       <a class="plock-plan best" href="/plans?plan=ultra&auto=1">
@@ -17,7 +17,7 @@
     </div>
     <div class="plock-actions">
       <button type="button" class="plock-cancel" data-plock-close>Bekor qilish</button>
-      <a class="plock-buy" href="/plans?plan=pro&auto=1">Sotib olish</a>
+      {% if promo() %}<a class="plock-buy" href="/plans?gift=1">2 oy bepul olish</a>{% else %}<a class="plock-buy" href="/plans?plan=pro&auto=1">Sotib olish</a>{% endif %}
     </div>
   </div>
 </div>

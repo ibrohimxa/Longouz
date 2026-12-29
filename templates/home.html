@@ -14,7 +14,7 @@
   <link rel="stylesheet" href="/static/home-v246.css?v=246">
   <link rel="stylesheet" href="/static/partners.css?v=266">
   <link rel="stylesheet" href="/static/news.css?v=246">
-  <link rel="stylesheet" href="/static/purchase.css?v=274">
+  <link rel="stylesheet" href="/static/purchase.css?v=279">
   <script src="/static/theme-init.js?v=247"></script>
 </head>
 <body class="home" data-logged-in="false">
@@ -293,12 +293,21 @@
     <!-- ===================== v246: REKLAMA / TAKLIF ===================== -->
     <section class="hm-promo-sec" aria-label="Maxsus taklif">
       <div class="hm-wrap">
+        {% if promo() %}
+        <a class="hm-promo hm-gift" href="/plans?gift=1" data-reveal>
+          <span class="hm-promo-glow" aria-hidden="true"></span>
+          <span class="hm-promo-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12v9H4v-9M2 7h20v5H2zM12 21V7M12 7H7.5a2.5 2.5 0 110-5C11 2 12 7 12 7zM12 7h4.5a2.5 2.5 0 100-5C13 2 12 7 12 7z"/></svg></span>
+          <span class="hm-promo-txt"><b>Yangi yil sovg'asi: Pro tarifi 2 oy bepul</b><small>Karta kerak emas · taklif {{ promo().until }} gacha</small></span>
+          <span class="hm-promo-cta">Bepul olish →</span>
+        </a>
+        {% else %}
         <a class="hm-promo" href="#plans" data-reveal>
           <span class="hm-promo-glow" aria-hidden="true"></span>
           <span class="hm-promo-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12l4 6-10 12L2 9z"/><path d="M2 9h20"/></svg></span>
           <span class="hm-promo-txt"><b>Ultra — yillik obunada {{ _pp.ultra.discount }}% chegirma</b><small>AI repetitor, barcha mavzular, cheksiz mock testlar · {{ _pp.ultra.yearly_label }}</small></span>
           <span class="hm-promo-cta">Tanlash →</span>
         </a>
+        {% endif %}
       </div>
     </section>
 
@@ -320,7 +329,10 @@
             <div class="ph"><span class="pi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7l4 4 5-7 5 7 4-4-2 12H5z"/></svg></span><div><h3>Pro</h3><small>Jiddiy tayyorgarlik uchun · yillikda −{{ _pp.pro.discount }}%</small></div></div>
             <div class="hp-price" data-monthly-label="{{ _pp.pro.monthly_num }} so'm / oy" data-yearly-label="{{ _pp.pro.yearly_num }} so'm / yil">{{ _pp.pro.monthly_num }} <span>so'm / oy</span></div>
             <ul><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg>Barcha fanlar to'liq savollar banki</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg>AI repetitor bilan jonli suhbat</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg>Batafsil statistika va diagrammalar</li></ul>
+            {% if promo() %}<p class="gift-line">Yangi yil: 2 oy bepul</p>
+            <a href="/plans?gift=1" class="hm-pbtn main">2 oy bepul olish</a>{% else %}
             <button type="button" class="hm-pbtn main checkout-open-btn" data-plan="pro" data-plan-name="Pro" data-monthly-price="{{ _pp.pro.monthly_label }}" data-yearly-price="{{ _pp.pro.yearly_label }}">Pro'ga o'tish</button>
+            {% endif %}
           </div>
           <div class="hm-plan" data-reveal data-reveal-delay="3">
             <div class="ph"><span class="pi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12l4 6-10 12L2 9z"/><path d="M2 9h20M12 21L8 9l4-6 4 6z"/></svg></span><div><h3>Ultra</h3><small>Maksimal imkoniyatlar · yillikda −{{ _pp.ultra.discount }}%</small></div></div>

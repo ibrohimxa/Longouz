@@ -277,6 +277,12 @@
 "1924-yilgi milliy-davlat chegaralanishi va O'zbekiston SSR": [
 "db"
 ],
+"2 oy bepul": [
+"tpl"
+],
+"2 oy bepul olish": [
+"tpl"
+],
 "2+2 nechiga teng? Bir so'z bilan javob ber.": [
 "py"
 ],
@@ -594,6 +600,9 @@
 "tpl"
 ],
 "<span id=\"word-count\">0</span> so'z": [
+"tpl"
+],
+"<strong>Pro 2 oy bepul</strong> Yangi yil sovg'asi, karta kerak emas": [
 "tpl"
 ],
 "<strong>Pro'ga o'ting</strong> Barcha fanlar, cheksiz AI va batafsil statistika": [
@@ -1368,7 +1377,16 @@
 "Bepul": [
 "py"
 ],
+"Bepul Pro muddati tugadi": [
+"py"
+],
 "Bepul boshlash": [
+"tpl"
+],
+"Bepul muddat: {{ gift.active_until }} gacha. Keyin hisobingiz o'zi Free tarifga qaytadi.": [
+"tpl"
+],
+"Bepul olish →": [
 "tpl"
 ],
 "Bepul ro'yxatdan o'tish": [
@@ -3472,6 +3490,9 @@
 "Har qatorga bitta funksiya: <code>y = x^2 - 4</code>, <code>y = 2x + 1</code>, <code>y = sin(x)</code>. Oraliq: <code>x: -5..5</code>. Nuqta ustiga barmoq/sichqoncha — koordinata.": [
 "js"
 ],
+"Har {{ _gl.ai_window_hours }} soatda {{ _gl.ai_daily }} ta AI savol": [
+"tpl"
+],
 "Harakat grafiklari (v–t, x–t)": [
 "db"
 ],
@@ -4321,6 +4342,12 @@
 "py"
 ],
 "Karta egasi": [
+"tpl"
+],
+"Karta kerak emas · taklif {{ promo().until }} gacha": [
+"tpl"
+],
+"Karta kerak emas. 2 oydan keyin hisobingiz o'zi Free tarifga qaytadi, hech qanday pul yechilmaydi.": [
 "tpl"
 ],
 "Karta raqami": [
@@ -6573,6 +6600,15 @@
 "Pro tarif": [
 "js"
 ],
+"Pro tarifi bugundan ochildi va {{ _gift }} gacha bepul. Karta kerak emas, muddat tugagach hech qanday pul yechilmaydi.": [
+"tpl"
+],
+"Pro tarifi sizga {0} gacha bepul. Muddat tugagach hisobingiz o'zi Free tarifga qaytadi, hech qanday pul yechilmaydi. Yangi yil muborak!": [
+"py"
+],
+"Pro tarifingiz faol — Yangi yil muborak!": [
+"tpl"
+],
 "Pro'dagi barcha imkoniyatlar": [
 "tpl"
 ],
@@ -6952,6 +6988,9 @@
 ],
 "Rahmat!": [
 "js"
+],
+"Rahmat, boshladik!": [
+"tpl"
 ],
 "Rang saqlandi": [
 "js"
@@ -7612,6 +7651,9 @@
 ],
 "Siz": [
 "js"
+],
+"Sizga sovg'a: <b>2 oy bepul Pro</b>": [
+"tpl"
 ],
 "Sizga ta'sir qilgan inson (cue card)": [
 "py"
@@ -8355,6 +8397,9 @@
 "To'liq imtihon faqat Pro yoki Ultra tarifda mavjud. Mavzu bo'yicha mashqlar bepul davom etadi.": [
 "py"
 ],
+"To'liq imtihon va DTM blok mock": [
+"tpl"
+],
 "To'liq imtihon: Milliy sertifikat (45 savol, 90 daq) va DTM": [
 "tpl"
 ],
@@ -9064,7 +9109,28 @@
 "Yangi xabar yozish": [
 "tpl"
 ],
+"Yangi yil bayramingiz bilan!": [
+"tpl"
+],
+"Yangi yil sovg'asi": [
+"py"
+],
+"Yangi yil sovg'asi muddati tugadi va hisobingiz Free tarifga qaytdi. Natijalaringiz saqlanib qoldi.": [
+"py"
+],
+"Yangi yil sovg'asi: Pro ochildi": [
+"py"
+],
+"Yangi yil sovg'asi: Pro tarifi 2 oy bepul": [
+"tpl"
+],
+"Yangi yil sovg'asi: ro'yxatdan o'ting va 2 oy bepul Pro oling": [
+"tpl"
+],
 "Yangi yil —<br>yangi yutuqlar!": [
+"tpl"
+],
+"Yangi yil: 2 oy bepul": [
 "tpl"
 ],
 "Yangi yil<br>muborak!": [
